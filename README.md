@@ -37,7 +37,7 @@ npm test
 | 檔案 | 內容 |
 | --- | --- |
 | `js/model.js` | 資料模型、匯入驗證、身分合併與劇透檢視 |
-| `js/layout.js` | 依世代自動排版 |
+| `js/layout.js` | 自動排版：各家依世代排好，再拼成一張圖 |
 | `js/render.js` | SVG 繪圖與匯出 |
 | `js/app.js` | 介面 |
 | `js/samples.js` | 內建範例 |

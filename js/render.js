@@ -83,7 +83,7 @@ export function unionGeometry(view) {
     let y = top - 26;
     if (r - l > 2) {
       let guard = 0;
-      while (guard++ < 12 && lanes.some((q) => Math.abs(q.y - y) < 8 && q.l < r + 6 && q.r > l - 6)) y -= 10;
+      while (guard++ < 12 && lanes.some((q) => Math.abs(q.y - y) < 12 && q.l < r + 6 && q.r > l - 6)) y -= 14;
       lanes.push({ y, l, r });
     }
     if (top > g.m.y + 20) y = Math.max(y, g.m.y + 12);
@@ -150,7 +150,7 @@ export function regions(view) {
     if (!f.box) continue;
     const own = (n) => (f.wide ? n.families.some((q) => q.id === f.id) : n.families[0]?.id === f.id);
     const rest = nodes.filter((n) => !own(n)).map((n) => box(n));
-    let list = nodes.filter(own).map((n) => box(n));
+    let list = nodes.filter(own).map((n) => ({ ...box(n), size: 1 }));
     for (;;) {
       let best = null;
       for (let i = 0; i < list.length; i++) for (let j = i + 1; j < list.length; j++) {
@@ -158,9 +158,11 @@ export function regions(view) {
         if ((!best || size < best.size) && !rest.some((q) => hit(q, m))) best = { i, j, m, size };
       }
       if (!best) break;
-      list = list.filter((_, k) => k !== best.i && k !== best.j).concat(best.m);
+      list = list.filter((_, k) => k !== best.i && k !== best.j).concat({ ...best.m, size: list[best.i].size + list[best.j].size });
     }
-    for (const q of list) out.push({ f, l: q.l - 18, r: q.r + 18, t: q.t - 36, b: q.b + 16 });
+    // 拆成多塊時，只有一個人的小塊不重複寫標題
+    const big = list.some((q) => q.size > 1);
+    for (const q of list) out.push({ f, title: !big || q.size > 1, l: q.l - 18, r: q.r + 18, t: q.t - 36, b: q.b + 16 });
   }
   return out;
 }
@@ -183,7 +185,7 @@ export function drawGraph(view, theme, sel = {}) {
   for (const r of regions(view)) {
     R.append(s('g', { 'data-sel': 'family:' + r.f.id },
       s('rect', { x: r.l, y: r.t, width: r.r - r.l, height: r.b - r.t, rx: 6, fill: r.f.color, 'fill-opacity': c.region, stroke: r.f.color, 'stroke-width': isSel('family', r.f.id) ? 4 : 1.2 }),
-      s('text', { x: r.l + 12, y: r.t + 22, 'font-size': 14, 'font-weight': 700, 'font-family': FONT, fill: c.text }, r.f.name)));
+      s('text', { x: r.l + 12, y: r.t + 22, 'font-size': 14, 'font-weight': 700, 'font-family': FONT, fill: c.text }, r.title ? r.f.name : '')));
   }
 
   // 親子線、伴侶線

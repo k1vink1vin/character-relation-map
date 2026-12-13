@@ -97,3 +97,25 @@ test('家族底色不會圈到不屬於該家族的人', () => {
     }
   }
 });
+
+test('自動排版品質：梅茵三家緊湊、金線不拉長、長幼順序不顛倒', () => {
+  const v = M.buildView(sample('bookworm')), pos = autoLayout(v), X = (i) => pos.get(i).x;
+  const xs = [...pos.values()].map((p) => p.x), ys = [...pos.values()].map((p) => p.y);
+  const W = Math.max(...xs) - Math.min(...xs), H = Math.max(...ys) - Math.min(...ys);
+  assert.ok(W < 1700 && W / H < 3, `${W}x${H}`);
+  for (const l of v.links) { const a = pos.get(l.from), b = pos.get(l.to); assert.ok(Math.hypot(a.x - b.x, a.y - b.y) < 950, l.label); }
+  for (const l of [['eck', 'lam', 'cor'], ['wil', 'cha', 'mel'], ['tuuli', 'myne', 'kamil']]) assert.ok(l.every((i, k) => !k || X(l[k - 1]) < X(i)), l.join('<'));
+});
+
+test('自動排版：黑衣組織待在同一排', () => {
+  const pos = autoLayout(M.buildView(sample('conan')));
+  assert.equal(new Set(['gin', 'sherry', 'rye', 'bourbon'].map((i) => pos.get(i).y)).size, 1);
+});
+
+test('自動排版：大量人物仍在合理時間內完成', () => {
+  const d = M.emptyDoc(), n = Array.from({ length: 240 }, (_, i) => M.addIdentity(d, { name: '人' + i }).id);
+  for (let i = 0; i < 60; i++) { const u = M.addUnion(d, [n[i * 4], n[i * 4 + 1]]); M.addChild(d, n[i * 4], n[i * 4 + 2], 'blood', u.id); M.addRelation(d, n[i * 4 + 2], n[(i * 7 + 8) % 240]); }
+  const t = Date.now();
+  assert.equal(autoLayout(M.buildView(d)).size, 240);
+  assert.ok(Date.now() - t < 4000, `${Date.now() - t}ms`);
+});
