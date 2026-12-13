@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>人物關係圖工坊</title>
+<meta name="description" content="用滑鼠畫出族譜式人物關係圖：支援跨家族聯姻、過繼收養、一人多重身分。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%233a5178'/%3E%3Cpath d='M8 9h16M16 9v8M8 24v-7h16v7' fill='none' stroke='%23ffd66b' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header id="bar">
+  <input id="title" aria-label="關係圖標題" maxlength="80">
+  <div class="tools">
+    <button id="b-undo" title="復原 (Ctrl+Z)" aria-label="復原">↶</button>
+    <button id="b-redo" title="重做 (Ctrl+Shift+Z)" aria-label="重做">↷</button>
+    <button id="b-add" class="strong">＋ 人物</button>
+    <button id="b-layout" title="依世代自動排列">自動排版</button>
+    <span class="seg" role="group" aria-label="多重身分顯示方式">
+      <button id="b-split" title="每個身分各一張卡">身分分開</button><button id="b-merge" title="同一人收成一張卡">合併成一人</button>
+    </span>
+    <label class="check"><input type="checkbox" id="c-spoil"> 顯示劇透</label>
+    <button id="b-file">檔案 ▾</button>
+    <button id="b-help" aria-label="使用說明">？</button>
+  </div>
+</header>
+<main>
+  <div id="stage">
+    <svg id="svg" aria-label="人物關係圖畫布"></svg>
+    <svg id="legend" aria-label="圖例"></svg>
+    <div id="zoom"><button id="z-in" aria-label="放大">＋</button><button id="z-out" aria-label="縮小">－</button><button id="z-fit">全圖</button></div>
+    <div id="hint" hidden></div>
+  </div>
+  <aside id="panel" aria-label="編輯面板"></aside>
+</main>
+<dialog id="dlg"></dialog>
+<input type="file" id="file" accept=".json,application/json" hidden>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
