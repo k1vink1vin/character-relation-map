@@ -110,7 +110,7 @@ test('自動排版品質：梅茵三家緊湊、金線不拉長、長幼順序�
 test('自動排版：黑衣組織聚成一塊', () => {
   const v = M.buildView(sample('conan'));
   for (const [id, p] of autoLayout(v)) Object.assign(v.nodes.get(id), p);
-  assert.equal(regions(v).filter((r) => r.f.id === 'org').length, 1);
+  assert.equal(new Set(regions(v).filter((r) => r.f.id === 'org').map((r) => r.group)).size, 1);
 });
 
 test('上下屬：舊檔自動升級，並逐層往下畫成組織圖', () => {
@@ -124,6 +124,19 @@ test('上下屬：舊檔自動升級，並逐層往下畫成組織圖', () => {
   const y = n.map((i) => v.nodes.get(i).y);
   assert.ok(y[0] < y[1] && y[1] < y[2] && y[2] === y[3], y.join());
   assert.equal(unionGeometry(v).filter((g) => g.boss).flatMap((g) => g.kids).length, 3);
+});
+
+test('自動排版：同一所屬只有一整塊，跨校戀人、外人配偶都切不開', () => {
+  const d = M.emptyDoc(), N = (name, f) => M.addIdentity(d, { name, families: f ? [{ id: f, kind: 'member' }] : [] }).id;
+  for (const id of ['A', 'B', 'C']) d.families.push({ id, name: id, color: '#336699', box: true, wide: true });
+  const [a, b, c] = ['A', 'B', 'C'].map((f) => Array.from({ length: 7 }, (_, i) => N(f + i, f)));
+  for (let i = 1; i < 4; i++) M.addRelation(d, a[i], a[0], { kind: 'boss' });
+  for (let i = 0; i < 5; i++) { const u = M.addUnion(d, [a[i], N('配偶' + i)]); M.addChild(d, a[i], (i % 2 ? b : c)[i], 'blood', u.id); }
+  M.addUnion(d, [b[5], c[5]], 'lovers'); M.addUnion(d, [b[6], a[6]], 'lovers');
+  const v = M.buildView(d);
+  for (const [id, p] of autoLayout(v)) Object.assign(v.nodes.get(id), p);
+  assert.deepEqual(collisions(v), []);
+  for (const f of ['A', 'B', 'C']) assert.equal(new Set(regions(v).filter((r) => r.f.id === f).map((r) => r.group)).size, 1, f);
 });
 
 test('上下屬互為上司（循環）不會讓排版卡死', () => {

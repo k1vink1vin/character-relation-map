@@ -1,33 +1,83 @@
 // 自動排版，回傳 Map(nodeId -> {x,y})
-// 1. 分群：家庭（婚姻、親子）與組織樹（上下屬）各成一塊，同陣營沒有階層的人排成方陣
-// 2. 各塊自己排好：有階層的用世代分列，方陣用多列
-// 3. 同陣營的塊先拼成一區，再把各區拼成整張圖，讓連線短、少穿過別人的卡片
+// 1. 有所屬（學校、警隊、組織…）的人先依所屬分區，同一所屬一定排成一整塊；
+//    沒有所屬的父母、配偶自成小家，落單的就近放在最親的人那一區
+// 2. 區內：家庭與組織樹用世代分列，其餘排成方陣
+// 3. 把各區當拼圖拼起來，讓父母在子女上方、連線短、少穿過別人的卡片
+import { blobs, box, isOrg } from './region.js';
+
 export function autoLayout(view) {
-  const parts = clusters(view).map((c) => {
-    const own = new Set(c.ids), inside = (e) => own.has(e.from) && own.has(e.to);
-    const sub = {
-      nodes: new Map(c.ids.map((i) => [i, view.nodes.get(i)])),
-      unions: view.unions.filter((u) => u.partners.every((p) => own.has(p))).map((u) => ({ ...u, children: u.children.filter((k) => own.has(k.node)) })),
-      orgs: view.orgs.filter((o) => own.has(o.partners[0])).map((o) => ({ ...o, children: o.children.filter((k) => own.has(k.node)) })),
-      links: view.links.filter(inside), relations: view.relations.filter(inside),
-    };
-    if (c.grid) return { ids: c.ids, ...gridOrder(view, sub) };
-    const pos = layered(sub);
-    closeGaps(view, pos);
-    return { ids: c.ids, pos };
+  const { zones, rest } = homes(view), parts = [];
+  const arrange = (v) => clusters(v).map((c) => {
+    const s = subView(v, c.ids), p = c.grid ? { ids: c.ids, guests: v.main && c.ids.some((i) => !v.main.has(i)), ...gridOrder(v, s) } : { ids: c.ids, pos: layered(s) };
+    if (!c.grid) closeGaps(v, p.pos);
+    parts.push(p);
+    return p;
   });
-  // 同陣營先拼
-  const zones = new Map();
-  for (const p of parts) {
+  const blocks = [], TIGHT = { x: 24, t: 44, b: 30 };
+  for (const z of zones) {
+    const fit = (ids) => { const list = arrange(subView(view, ids, z.main)).map((p) => ({ pos: p.pos })); return list.length > 1 ? packParts(view, list, TIGHT) : list[0].pos; };
+    const grow = (q, t, b) => ({ l: q.l - 26, r: q.r + 26, t: q.t - t, b: q.b + b });
+    const look = (pos) => {
+      const at = (i) => ({ id: i, ...box({ ...view.nodes.get(i), ...pos.get(i) }) }), guests = [...pos.keys()].filter((i) => !z.main.has(i)).map(at);
+      const own = blobs([...z.main].map(at), guests);
+      return { pos, n: own.length, rects: [...own.flatMap((g) => g.rects).map((q) => grow(q, 26, 26)), ...guests.map((q) => grow(q, 40, 30))] };
+    };
+    const keep = parts.length;
+    let best = look(fit(z.ids));
+    // 借住的人把底色切開了 → 自己人先排好，借住的人放到外圍
+    if (best.n > 1) {
+      parts.length = keep;
+      const core = look(fit([...z.main])), guests = z.ids.filter((i) => !z.main.has(i));
+      best = look(packParts(view, [core, ...guests.map((i) => ({ pos: new Map([[i, { x: 0, y: 0 }]]) }))], { x: 30, t: 34, b: 30 }));
+    }
+    blocks.push(best);
+  }
+  // 沒有所屬的家庭：同家族的先拼在一起
+  const houses = new Map();
+  for (const p of rest.length ? arrange(subView(view, rest)) : []) {
     const n = new Map();
     for (const i of p.ids) for (const f of view.nodes.get(i).families) n.set(f.id, (n.get(f.id) || 0) + 1);
     const top = [...n].sort((a, b) => b[1] - a[1])[0]?.[0] ?? p;
-    zones.has(top) ? zones.get(top).push(p.pos) : zones.set(top, [p.pos]);
+    houses.has(top) ? houses.get(top).push(p) : houses.set(top, [p]);
   }
-  const blocks = [...zones.values()].map((z) => (z.length > 1 ? packParts(view, z, { x: 24, t: 44, b: 30 }) : z[0]));
-  const pos = packParts(view, blocks, { x: 56, t: 70, b: 50 });
+  for (const z of houses.values()) blocks.push({ pos: z.length > 1 ? packParts(view, z.map((p) => ({ pos: p.pos })), TIGHT) : z[0].pos });
+  const pos = packParts(view, blocks, zones.length ? { x: 40, t: 56, b: 44 } : { x: 56, t: 70, b: 50 });
   polishGrids(view, parts, pos);
   return pos;
+}
+
+function subView(view, ids, main = view.main) {
+  const own = new Set(ids), inside = (e) => own.has(e.from) && own.has(e.to);
+  return {
+    main, nodes: new Map(ids.map((i) => [i, view.nodes.get(i)])),
+    unions: view.unions.map((u) => ({ ...u, partners: u.partners.filter((p) => own.has(p)), children: u.children.filter((k) => own.has(k.node)) })).filter((u) => u.partners.length && u.partners.length + u.children.length > 1),
+    orgs: view.orgs.filter((o) => own.has(o.partners[0])).map((o) => ({ ...o, children: o.children.filter((k) => own.has(k.node)) })),
+    links: view.links.filter(inside), relations: view.relations.filter(inside),
+  };
+}
+
+// 每個人住哪一區
+function homes(view) {
+  const orgs = new Set(view.families.filter((f) => isOrg(view, f)).map((f) => f.id)), home = new Map(), N = (i) => view.nodes.get(i);
+  const ids = [...view.nodes.keys()];
+  for (const i of ids) { const f = N(i).families[0]?.id; if (orgs.has(f)) home.set(i, f); }
+  if (!home.size) return { zones: [], rest: ids };
+  const main = new Set(home.keys());
+  for (const e of view.links) if (!home.has(e.to) && !N(e.to).families.length && home.has(e.from)) home.set(e.to, home.get(e.from));
+  // 落單的人跟著最親的人；兩人以上的家庭自成一區
+  const left = ids.filter((i) => !home.has(i)), v = subView(view, left);
+  v.relations = v.relations.filter((e) => e.r.kind === 'kin');
+  const ties = [...view.links.map((e) => [e.from, e.to, 6]), ...view.unions.filter((u) => u.partners.length > 1).map((u) => [...u.partners, 5]),
+    ...view.orgs.flatMap((o) => o.children.map((c) => [o.partners[0], c.node, 4])), ...view.unions.flatMap((u) => u.children.flatMap((c) => u.partners.map((p) => [p, c.node, 3]))), ...view.relations.map((e) => [e.from, e.to, 1])];
+  const single = new Set(left.length ? clusters(v).filter((c) => c.ids.length === 1 && !N(c.ids[0]).families.length).map((c) => c.ids[0]) : []);
+  for (let k = 0; k < 3; k++) for (const i of single) {
+    if (home.has(i)) continue;
+    const best = ties.filter(([a, b]) => a === i || b === i).map(([a, b, w]) => [a === i ? b : a, w]).filter(([o]) => home.has(o)).sort((a, b) => b[1] - a[1])[0];
+    if (best) home.set(i, home.get(best[0]));
+  }
+  const zones = new Map();
+  for (const [i, f] of home) zones.has(f) ? zones.get(f).push(i) : zones.set(f, [i]);
+  return { zones: [...zones.values()].map((z) => { const own = new Set(z); return { ids: ids.filter((i) => own.has(i)), main: new Set(z.filter((i) => main.has(i))) }; }), rest: ids.filter((i) => !home.has(i)) };
 }
 
 const sharesFamily = (a, b) => a.families.some((f) => b.families.some((g) => g.id === f.id));
@@ -120,9 +170,10 @@ function swapSearch(units, cost, ok = () => true) {
 }
 const length = (pos, list) => list.reduce((s, [a, b, k]) => { const p = pos(a), q = pos(b); return s + k * Math.hypot(p.x - q.x, p.y - q.y); }, 0);
 const wires = (view) => [
-  ...view.links.map((e) => [e.from, e.to, 1]), ...view.relations.map((e) => [e.from, e.to, e.r.kind === 'boss' ? 0.9 : 0.4]),
+  // [a, b, 權重, a 應在 b 上方的程度]
+  ...view.links.map((e) => [e.from, e.to, 0.8]), ...view.relations.map((e) => (e.r.kind === 'boss' ? [e.to, e.from, 0.9, 0.6] : [e.from, e.to, e.r.kind === 'kin' ? 0.5 : 0.3])),
   ...view.unions.filter((u) => u.partners.length > 1).map((u) => [...u.partners, 0.7]),
-  ...view.unions.flatMap((u) => u.children.map((c) => [u.partners[0], c.node, 0.9])),
+  ...view.unions.flatMap((u) => u.children.flatMap((c) => u.partners.map((p) => [p, c.node, 1.6 / u.partners.length, 1 / u.partners.length]))),
 ];
 function gridOrder(view, sub) {
   const unit = new Map([...sub.nodes.keys()].map((i) => [i, { ids: [i], gap: 64 }]));
@@ -148,7 +199,7 @@ function polishGrids(view, parts, pos) {
     const own = new Set(p.ids), mine = all.filter(([a, b]) => own.has(a) || own.has(b)), was = spanOf(view, new Map(p.ids.map((i) => [i, pos.get(i)])));
     const put = (t) => { const g = gridPlace(view, t, p.width), s = spanOf(view, g); for (const q of g.values()) { q.x = Math.round(q.x + (was.l + was.r - s.l - s.r) / 2); q.y = Math.round(q.y + was.t - s.t); } return { g, s }; };
     const fits = (t) => { const { s } = put(t); return s.w <= was.w + 2 && s.h <= was.h + 2; };
-    if (!fits(p.units)) continue;
+    if (!fits(p.units) || p.guests) continue;
     const units = swapSearch(p.units, (t) => { const { g } = put(t); return length((i) => g.get(i) || pos.get(i), mine); }, fits);
     for (const [i, q] of put(units).g) pos.set(i, q);
   }
@@ -180,10 +231,12 @@ function through(a, b, c, w, h) {
 }
 
 // 拼圖：逐一嘗試貼在已放好的區塊四周（必要時才左右鏡射，因為會讓長幼順序顛倒），取代價最低的位置
+// 每塊可以是多個矩形組成的形狀，小家庭能塞進大區塊的缺角
 function packParts(view, parts, PAD) {
-  const boxes = parts.map((pos) => {
-    const s = spanOf(view, pos);
-    return { pos, l: s.l - PAD.x, t: s.t - PAD.t, w: s.w + 2 * PAD.x, h: s.h + PAD.t + PAD.b, x: 0, y: 0, flip: false, on: false };
+  const boxes = parts.map(({ pos, rects }) => {
+    const s = spanOf(view, pos), list = rects || [{ l: s.l - PAD.x, r: s.r + PAD.x, t: s.t - PAD.t, b: s.b + PAD.b }];
+    const l = Math.min(...list.map((q) => q.l)), t = Math.min(...list.map((q) => q.t)), r = Math.max(...list.map((q) => q.r)), b = Math.max(...list.map((q) => q.b));
+    return { pos, l, t, w: r - l, h: b - t, shape: list.map((q) => ({ l: q.l - l, r: q.r - l, t: q.t - t, b: q.b - t })), x: 0, y: 0, flip: false, on: false };
   });
   const owner = new Map(boxes.flatMap((q) => [...q.pos.keys()].map((id) => [id, q])));
   const nodes = [...owner.keys()].map((i) => view.nodes.get(i));
@@ -194,60 +247,103 @@ function packParts(view, parts, PAD) {
     return m.slice(1).filter((n) => owner.get(n.id) !== owner.get(m[0].id)).map((n) => [m[0].id, n.id, 0.12]);
   });
   const at = (id) => { const q = owner.get(id), p = q.pos.get(id), dx = p.x - q.l; return { x: q.x + (q.flip ? q.w - dx : dx), y: q.y + p.y - q.t }; };
-  const overlap = (a, b) => a.x < b.x + b.w - 1 && a.x + a.w > b.x + 1 && a.y < b.y + b.h - 1 && a.y + a.h > b.y + 1;
+  const shape = (q) => (q.flip ? q.shape.map((s) => ({ l: q.w - s.r, r: q.w - s.l, t: s.t, b: s.b })) : q.shape);
+  const overlap = (a, sa, b, sb) => a.x < b.x + b.w - 1 && a.x + a.w > b.x + 1 && a.y < b.y + b.h - 1 && a.y + a.h > b.y + 1
+    && sa.some((p) => sb.some((q) => a.x + p.l < b.x + q.r - 1 && a.x + p.r > b.x + q.l + 1 && a.y + p.t < b.y + q.b - 1 && a.y + p.b > b.y + q.t + 1));
   const live = ([a, b]) => owner.get(a).on && owner.get(b).on;
-  const cost = (limit = Infinity) => {
-    const on = boxes.filter((q) => q.on);
-    const W = Math.max(...on.map((q) => q.x + q.w)) - Math.min(...on.map((q) => q.x)), H = Math.max(...on.map((q) => q.y + q.h)) - Math.min(...on.map((q) => q.y));
-    const wires = edges.filter(live);
-    let c = 1.5 * Math.max(W / 1.7, H) + 0.3 * (W / 1.7 + H) + 700 * on.filter((q) => q.flip).length + length(at, wires) + length(at, pull.filter(live));
-    if (c >= limit || nodes.length > 170) return c;
+  // 尺寸＋連線長度＋輩分（父母應在子女上方、上司應在下屬上方）
+  const rough = (on, list, soft) => {
+    let L = Infinity, R = -Infinity, T = Infinity, B = -Infinity, c = 0;
+    for (const q of on) { L = Math.min(L, q.x); R = Math.max(R, q.x + q.w); T = Math.min(T, q.y); B = Math.max(B, q.y + q.h); if (q.flip) c += 700; }
+    const W = R - L, H = B - T;
+    c += 2.4 * Math.max(W / 1.7, H) + 0.4 * (W / 1.7 + H) + length(at, soft);
+    for (const [i, j, k, down] of list) {
+      const a = at(i), b = at(j);
+      c += k * Math.hypot(a.x - b.x, a.y - b.y);
+      if (down && b.y - a.y < 130) c += down * (700 + Math.min(900, 130 - b.y + a.y));
+    }
+    return c;
+  };
+  // 只移動 q 時：q 自己的線要檢查所有卡片，其他線只需檢查 q 的卡片
+  const crossMove = (q, mine, others, spots, c, limit) => {
+    if (nodes.length > 170) return c;
+    const own = [...q.pos.keys()].map((i) => [view.nodes.get(i), at(i)]), all = [...spots, ...own];
+    for (const [i, j, k] of mine) {
+      const a = at(i), b = at(j);
+      for (const [n, p] of all) if (n.id !== i && n.id !== j && through(a, b, p, n.w, n.h)) c += 140 * k;
+      if (c >= limit) return c;
+    }
+    for (const [a, b, k] of others) for (const [n, p] of own) if (through(a, b, p, n.w, n.h)) c += 140 * k;
+    return c;
+  };
+  const cross = (on, list, c, limit) => {
+    if (nodes.length > 170) return c;
     const spots = nodes.filter((n) => owner.get(n.id).on).map((n) => [n, at(n.id)]);
-    for (const [i, j, k] of wires) {
+    for (const [i, j, k] of list) {
       const a = at(i), b = at(j);
       for (const [n, p] of spots) if (n.id !== i && n.id !== j && through(a, b, p, n.w, n.h)) c += 140 * k;
       if (c >= limit) return c;
     }
     return c;
   };
+  const cost = () => { const on = boxes.filter((q) => q.on), list = edges.filter(live); return cross(on, list, rough(on, list, pull.filter(live)), Infinity); };
   const place = (q) => {
-    const others = boxes.filter((o) => o.on && o !== q);
+    const others = boxes.filter((o) => o.on && o !== q), shapes = others.map(shape);
     q.on = true;
     if (!others.length) return;
-    let best = { c: Infinity };
-    const mine = edges.filter(([a, b]) => owner.get(a) === q || owner.get(b) === q);
+    const mine = edges.filter(([a, b]) => owner.get(a) === q || owner.get(b) === q), on = boxes.filter((o) => o.on), tries = [];
+    const touches = ([a, b]) => owner.get(a) === q || owner.get(b) === q;
+    const list = mine.filter(live), soft = pull.filter((e) => live(e) && touches(e));
+    const fixed = edges.filter((e) => live(e) && !touches(e)).map(([a, b, k]) => [at(a), at(b), k]), spots = nodes.filter((n) => owner.get(n.id).on && owner.get(n.id) !== q).map((n) => [n, at(n.id)]);
     for (const flip of q.pos.size > 1 ? [false, true] : [false]) {
-      q.flip = flip;
+      q.flip = flip; q.x = q.y = 0;
+      const mySelf = shape(q), own = [{ l: 0, r: q.w, t: 0, b: q.h }, ...(mySelf.length > 1 && mySelf.length <= 12 ? mySelf : [])];
       // 對齊相連的人：讓線盡量垂直或水平
-      q.x = q.y = 0;
       const al = mine.map(([a, b]) => (owner.get(a) === q ? [a, b] : [b, a])).filter(([, o]) => owner.get(o).on)
         .map(([i, o]) => { const a = at(i), b = at(o); return { x: b.x - a.x, y: b.y - a.y }; });
-      for (const o of others) {
-        const xs = [o.x, o.x + o.w - q.w, o.x + (o.w - q.w) / 2, ...al.map((a) => a.x)], ys = [o.y, o.y + o.h - q.h, ...al.map((a) => a.y)];
-        for (const [x, y] of [...ys.flatMap((y) => [[o.x + o.w, y], [o.x - q.w, y]]), ...xs.flatMap((x) => [[x, o.y + o.h], [x, o.y - q.h]])]) {
-          q.x = x; q.y = y;
-          if (others.some((p) => overlap(q, p))) continue;
-          const c = cost(best.c);
-          if (c < best.c - 0.01) best = { c, x, y, flip };
+      const seen = new Set();
+      others.forEach((o, k) => {
+        const around = [{ l: 0, r: o.w, t: 0, b: o.h }, ...(shapes[k].length > 1 ? shapes[k] : [])];
+        for (const e of around) for (const s of own) {
+          const E = { l: o.x + e.l, r: o.x + e.r, t: o.y + e.t, b: o.y + e.b };
+          const xs = [E.l - s.l, E.r - s.r, (E.l + E.r - s.l - s.r) / 2, ...al.map((a) => a.x)], ys = [E.t - s.t, E.b - s.b, ...al.map((a) => a.y)];
+          for (const [x, y] of [...ys.flatMap((y) => [[E.r - s.l, y], [E.l - s.r, y]]), ...xs.flatMap((x) => [[x, E.b - s.t], [x, E.t - s.b]])]) {
+            const key = Math.round(x / 4) + ',' + Math.round(y / 4);
+            if (seen.has(key)) continue;
+            seen.add(key); q.x = x; q.y = y;
+            if (others.some((p, m) => overlap(q, mySelf, p, shapes[m]))) continue;
+            tries.push({ x, y, flip, c: rough(on, list, soft) });
+          }
         }
-      }
+      });
+    }
+    tries.sort((a, b) => a.c - b.c);
+    let best = { c: Infinity };
+    for (const t of tries) {
+      if (t.c >= best.c) break;
+      Object.assign(q, { x: t.x, y: t.y, flip: t.flip });
+      const c = crossMove(q, list, fixed, spots, t.c, best.c);
+      if (c < best.c) best = { ...t, c };
     }
     Object.assign(q, { x: best.x, y: best.y, flip: best.flip });
   };
   const tied = new Set(edges.flatMap(([a, b]) => [owner.get(a), owner.get(b)]));
   const big = boxes.filter((q) => tied.has(q) || q.pos.size > 1).sort((a, b) => b.w * b.h - a.w * a.h);
-  // 另一種順序：每次放與已放好的人連線最多的那塊
-  const near = [], rest = [...big];
-  while (rest.length) {
-    const n = (q) => edges.filter(([a, b]) => (owner.get(a) === q && near.includes(owner.get(b))) || (owner.get(b) === q && near.includes(owner.get(a)))).length;
-    const k = rest.reduce((m, q) => (n(q) > n(m) ? q : m), rest[0]);
-    near.push(k); rest.splice(rest.indexOf(k), 1);
-  }
+  // 其他順序：從不同的大區塊出發，每次放與已放好的人連線最多的那塊
+  const linkedFrom = (first) => {
+    const near = [first], rest = big.filter((q) => q !== first);
+    while (rest.length) {
+      const n = (q) => edges.filter(([a, b]) => (owner.get(a) === q && near.includes(owner.get(b))) || (owner.get(b) === q && near.includes(owner.get(a)))).length;
+      const k = rest.reduce((m, q) => (n(q) > n(m) ? q : m), rest[0]);
+      near.push(k); rest.splice(rest.indexOf(k), 1);
+    }
+    return near;
+  };
   let win = null;
-  for (const order of big.length > 2 && big.length <= 20 ? [big, near] : [big]) {
+  for (const order of big.length > 2 && big.length <= 24 ? [big, ...big.slice(0, 5).map(linkedFrom)] : [big]) {
     boxes.forEach((q) => Object.assign(q, { on: false, flip: false, x: 0, y: 0 }));
     order.forEach(place);
-    if (order.length > 1 && order.length <= 20) for (let k = 0, last = Infinity; k < 5; k++) {
+    if (order.length > 1 && order.length <= 24) for (let k = 0, last = Infinity; k < 5; k++) {
       for (const q of order) { q.on = false; place(q); }
       const c = cost(); if (c > last - 1) break; last = c;
     }
@@ -373,6 +469,11 @@ function layered(view, { gapX = 64, gapY = 120 } = {}) {
       row.sort((a, b) => t.get(a) - t.get(b));
       pack(row); row.forEach(flip);
     }
+  }
+  // 借住的配偶放在最外側，陣營底色才不會被切開
+  if (view.main) for (const row of usedRows) for (const b of row) {
+    const l = blocks.get(b), g = l.map((i) => !view.main.has(i));
+    if (l.length === 2 && g[0] !== g[1] && g[b === row[0] && row.length > 1 ? 1 : 0]) { const c = centerOf(b); blocks.set(b, [l[1], l[0]]); setBlock(b, c); }
   }
   // 5. 座標：在不重疊、不換序的前提下靠向理想位置
   for (let k = 0; k < 60; k++) for (const row of k % 2 ? [...usedRows].reverse() : usedRows) {

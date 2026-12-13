@@ -1,5 +1,7 @@
 // SVG 繪圖。全部用 createElementNS + textContent，使用者輸入不會被當成 HTML。
 import { UNION_KINDS } from './model.js';
+import { blobs, box, hit, isOrg } from './region.js';
+import { createRouter, rounded } from './route.js';
 
 const NS = 'http://www.w3.org/2000/svg';
 export function s(tag, attrs = {}, ...kids) {
@@ -20,9 +22,7 @@ const relColor = (c, k) => ({ hate: c.hate, love: c.love, bond: c.bond, boss: c.
 const CHILD_DASH = { blood: null, adopted: '8 5', nominal: '2 5', step: '12 4 2 4', illegit: '4 3' };
 const UNION_DASH = { engaged: '6 5', lovers: '2 5' };
 
-const box = (n, p = 0) => ({ l: n.x - n.w / 2 - p, r: n.x + n.w / 2 + p, t: n.y - n.h / 2 - p, b: n.y + n.h / 2 + p });
 const inside = (p, b) => p.x > b.l && p.x < b.r && p.y > b.t && p.y < b.b;
-const hit = (a, b) => a.l < b.r && a.r > b.l && a.t < b.b && a.b > b.t;
 const textW = (t, size) => [...t].reduce((w, c) => w + (c.charCodeAt(0) < 0x2000 ? 0.56 : 1), 0) * size;
 
 // ---- 伴侶線與子女匯流線 ----
@@ -104,9 +104,44 @@ export function unionGeometry(view) {
       lanes.push({ y, l, r });
     }
     if (top > g.m.y + 20) y = Math.max(y, g.m.y + 12);
-    g.kids = ends.map((e) => ({ ...e, bus: y }));
+    g.kids = ends.map((e) => ({ ...e, bus: y, pts: [g.m, { x: g.m.x, y }, { x: e.x, y }, { x: e.x, y: e.y }] }));
   }
   return geo;
+}
+
+// 直角繞線：同一人的金線、會穿過別人卡片的親子線、分處兩地的上下屬與戀人。結果依位置快取
+let cache = { key: '', map: new Map() };
+const turns = (pts) => pts.slice(1).map((p, i) => ({ l: Math.min(p.x, pts[i].x) - 3, r: Math.max(p.x, pts[i].x) + 3, t: Math.min(p.y, pts[i].y) - 3, b: Math.max(p.y, pts[i].y) + 3 }));
+export function routes(view, geo) {
+  const nodes = [...view.nodes.values()];
+  const key = JSON.stringify([nodes.map((n) => [n.id, n.x, n.y, n.w, n.h]), view.unions.map((u) => [u.id, u.partners, u.children.map((c) => c.node)]), view.links.map((e) => [e.id, !!e.bend]), view.relations.map((e) => [e.id, e.from, e.to, e.r.kind, !!e.bend])]);
+  if (cache.key === key) return cache.map;
+  const map = new Map(), router = nodes.length ? createRouter(view) : null, go = router?.route;
+  cache = { key, map };
+  if (!go) return map;
+  let group = 0;
+  const N = (i) => view.nodes.get(i);
+  for (const g of geo) if (g.boss) { group++; for (const k of g.kids) router.mark(k.pts, group); }
+  const late = [];
+  for (const g of geo) if (!g.boss) {
+    group++;
+    for (const k of g.kids) {
+      const kid = N(k.c.node), segs = turns(k.pts);
+      const bad = k.y < g.m.y + 20 || nodes.some((n) => { const b = box(n); return segs.some((q, i) => hit(q, b) && !(n === kid && i === segs.length - 1) && !(g.P.includes(n) && i === 0)); });
+      if (bad) late.push({ g, k, kid, group }); else router.mark(k.pts, group);
+    }
+  }
+  for (const { g, k, kid, group: q } of late) { const p = go(g.P.length > 1 && g.halves.length ? g.m : g.P[0], kid, q, { out: [9, 0, 9, 12], into: [7, 14, 7, 0] }); if (p) map.set(g.v.id + '|' + k.c.node, p); }
+  const drawn = new Set(geo.filter((g) => g.boss).flatMap((g) => g.kids.map((k) => k.c.rel)));
+  const sup = new Map(); // 同一位上司的線可以共用
+  for (const e of view.relations) if (e.r.kind === 'boss' && !drawn.has(e.id) && !e.bend) {
+    if (!sup.has(e.to)) sup.set(e.to, ++group);
+    const p = go(N(e.from), N(e.to), sup.get(e.to), { out: [4, 9, 4, 0], into: [4, 0, 4, 9] }); if (p) map.set('relation:' + e.id, p);
+  }
+  const far = (e) => Math.abs(N(e.from).x - N(e.to).x) + Math.abs(N(e.from).y - N(e.to).y);
+  for (const e of [...view.links].sort((a, b) => far(a) - far(b))) if (!e.bend) { const p = go(N(e.from), N(e.to), ++group); if (p) map.set('link:' + e.id, p); }
+  for (const g of geo) if (g.far) { const p = go(g.P[0], g.P[1], ++group); if (p) map.set('union:' + g.v.id, p); }
+  return map;
 }
 
 const path = (pts) => pts.map((p, i) => `${i ? 'L' : 'M'}${p.x.toFixed(1)} ${p.y.toFixed(1)}`).join('');
@@ -153,6 +188,24 @@ function route(view, e, label, taken) {
   if (label) taken.push(best.lb);
   return { ...best, mid };
 }
+// 直角線的標籤：放在較長、不壓到卡片與其他標籤的那一段
+const SAME = '同一人・';
+function along(view, pts, label, taken) {
+  const A = pts[0], B = pts[pts.length - 1], mid = { x: (A.x + B.x) / 2, y: (A.y + B.y) / 2 }, lw = label ? textW(label, 12) + 14 : 0;
+  let M = mid, score = Infinity, lb;
+  const cards = [...view.nodes.values()].map((n) => box(n, 2));
+  for (let i = 1; i < pts.length; i++) {
+    const a = pts[i - 1], b = pts[i], len = Math.hypot(a.x - b.x, a.y - b.y);
+    for (const t of [0.5, 0.3, 0.7, 0.15, 0.85]) {
+      const p = { x: a.x + (b.x - a.x) * t, y: a.y + (b.y - a.y) * t }, q = { l: p.x - lw / 2, r: p.x + lw / 2, t: p.y - 10, b: p.y + 10 };
+      const k = (label ? 12 * cards.filter((c) => hit(c, q)).length + 9 * taken.filter((c) => hit(c, q)).length : 0) - Math.min(len, 400) / 80 + Math.abs(t - 0.5);
+      if (k < score) { score = k; M = p; lb = q; }
+    }
+  }
+  if (label && score > 7 && label.startsWith(SAME)) return along(view, pts, label.slice(SAME.length), taken); // 空隙太窄就用短標籤
+  if (label) taken.push(lb);
+  return { A, B, c: M, M, mid, label };
+}
 function arrow(tip, from, color) {
   const d = Math.atan2(tip.y - from.y, tip.x - from.x), p = (r, o) => `${(tip.x - r * Math.cos(d + o)).toFixed(1)},${(tip.y - r * Math.sin(d + o)).toFixed(1)}`;
   return s('polygon', { points: `${tip.x.toFixed(1)},${tip.y.toFixed(1)} ${p(11, 0.42)} ${p(11, -0.42)}`, fill: color });
@@ -163,31 +216,21 @@ function tag(x, y, text, c, color, size = 12) {
     s('text', { x, y: y + size * 0.36, 'text-anchor': 'middle', 'font-size': size, 'font-family': SANS, fill: color }, text));
 }
 
-// 家族範圍：合併成員的外框，但只要會圈進外人就拆成多塊，避免誤導
+// 家族／陣營範圍：一個陣營盡量是一整塊；離本隊太遠的次要成員改掛小名牌，不另開一塊
 export function regions(view) {
   const nodes = [...view.nodes.values()], out = [];
-  const merge = (a, b) => ({ l: Math.min(a.l, b.l), r: Math.max(a.r, b.r), t: Math.min(a.t, b.t), b: Math.max(a.b, b.b) });
   for (const f of view.families) {
     if (!f.box) continue;
-    const own = (n) => (f.wide ? n.families.some((q) => q.id === f.id) : n.families[0]?.id === f.id);
+    const prime = (n) => n.families[0]?.id === f.id, own = (n) => (f.wide ? n.families.some((q) => q.id === f.id) : prime(n));
     // 沒有陣營的化名卡跟著本人，不算外人
     const alias = new Set(view.links.filter((e) => own(view.nodes.get(e.from)) && !view.nodes.get(e.to).families.length).map((e) => e.to));
-    const rest = nodes.filter((n) => !own(n) && !alias.has(n.id)).map((n) => box(n));
-    // 兩種合併次序（就近／同一排優先）取塊數少的
-    const join = (tall) => {
-      let list = nodes.filter(own).map((n) => ({ ...box(n), size: 1 }));
-      for (;;) {
-        let best = null;
-        for (let i = 0; i < list.length; i++) for (let j = i + 1; j < list.length; j++) {
-          const m = merge(list[i], list[j]), size = m.r - m.l + tall * (m.b - m.t);
-          if ((!best || size < best.size) && !rest.some((q) => hit(q, m))) best = { i, j, m, size };
-        }
-        if (!best) return list;
-        list = list.filter((_, k) => k !== best.i && k !== best.j).concat({ ...best.m, size: list[best.i].size + list[best.j].size });
-      }
-    };
-    const near = join(1), flat = join(2), list = near.length < flat.length ? near : flat;
-    for (const q of list) out.push({ f, size: q.size, l: q.l - 18, r: q.r + 18, t: q.t - 36, b: q.b + 16 });
+    const org = isOrg(view, f), rest = nodes.filter((n) => !own(n) && !alias.has(n.id)).map((n) => box(n));
+    let groups = blobs(nodes.filter(own).map((n) => ({ id: n.id, ...box(n) })), rest, org ? 600 : 160);
+    if (org) {
+      const solid = groups.filter((g) => g.ids.some((i) => prime(view.nodes.get(i))));
+      groups = solid.length ? solid : groups.slice(0, 1);
+    }
+    groups.forEach((g, k) => g.rects.forEach((q) => out.push({ f, group: f.id + k, size: g.size, ids: g.ids, ...q })));
   }
   return out;
 }
@@ -199,7 +242,8 @@ export function bounds(view) {
 }
 
 // sparse：只畫家系、組織與同一人；其他關係線等選到當事人才出現
-export function drawGraph(view, theme, sel = {}, sparse = false) {
+// quick：拖曳中不重算直角繞線
+export function drawGraph(view, theme, sel = {}, sparse = false, quick = false) {
   const c = COLORS[theme], fam = new Map(view.families.map((f) => [f.id, f]));
   const G = s('g', { class: 'graph' });
   const isSel = (t, id) => sel.type === t && sel.id === id;
@@ -217,20 +261,24 @@ export function drawGraph(view, theme, sel = {}, sparse = false) {
     if (own.length) R.append(s('g', { 'data-sel': 'family:' + f.id, opacity: c.region },
       own.map((r) => rect(r, { fill: 'none', stroke: c.edge, 'stroke-width': isSel('family', f.id) ? 8 : 2.4 })), own.map((r) => rect(r, { fill: f.color }))));
   }
-  // 標題互撞時往右讓，放不下就省略；相連的同家色塊只寫一次
-  rs.forEach((r, i) => {
-    if (rs.slice(0, i).some((q) => q.f === r.f && hit(q, r))) return;
+  // 每一塊寫一次標題，放在最上面那一列的左端；互撞時往右讓
+  for (const g of new Set(rs.map((r) => r.group))) {
+    const own = rs.filter((r) => r.group === g), y0 = Math.min(...own.map((r) => r.t)), r = own.filter((q) => q.t < y0 + 2).sort((a, b) => a.l - b.l)[0];
     const size = r.size > 1 ? 14 : 11, w = textW(r.f.name, size);
     let x = r.l + 12;
     for (const q of titles) if (Math.abs(q.y - r.t) < 18 && x < q.r + 10 && x + w > q.l - 10) x = q.r + 12;
-    if (x + w > r.r - 4 && x > r.l + 12) return;
     titles.push({ l: x, r: x + w, y: r.t });
     R.append(s('text', { 'data-sel': 'family:' + r.f.id, x, y: r.t + 22, 'font-size': size, 'font-weight': 700, 'font-family': FONT, fill: c.text }, r.f.name));
-  });
+  }
+  // 次要所屬沒被底色圈到的人，卡片下緣掛名牌
+  const badges = new Map();
+  for (const f of view.families) if (f.box && f.wide) for (const n of view.nodes.values()) {
+    if (n.families.some((q) => q.id === f.id) && !rs.some((r) => r.f === f && r.ids.includes(n.id))) badges.has(n.id) ? badges.get(n.id).push(f) : badges.set(n.id, [f]);
+  }
 
   // 親子線、伴侶線
   const L = s('g', { fill: 'none', 'stroke-linejoin': 'round' }), top = s('g');
-  const taken = [], drawn = new Set(), far = [], geo = unionGeometry(view);
+  const taken = [], drawn = new Set(), far = [], geo = unionGeometry(view), ways = quick ? new Map() : routes(view, geo);
   for (const g of geo) if (g.boss) {
     const some = g.kids.some((k) => isSel('relation', k.c.rel) || mine.has(k.c.node)) || mine.has(g.P[0].id);
     for (const k of g.kids) {
@@ -246,7 +294,7 @@ export function drawGraph(view, theme, sel = {}, sparse = false) {
     const on = isSel('union', g.v.id) || g.v.partners.includes(me);
     const dim = fade(...g.v.partners, ...g.v.children.map((k) => k.node)), wrap = s('g', { 'data-sel': 'union:' + g.v.id, class: 'hit', opacity: dim });
     for (const k of g.kids) {
-      const d = path([g.m, { x: g.m.x, y: k.bus }, { x: k.x, y: k.bus }, { x: k.x, y: k.y }]);
+      const way = ways.get(g.v.id + '|' + k.c.node), d = way ? rounded(way, 7) : path(k.pts);
       const hot = on || k.c.node === me;
       wrap.append(s('path', { d, stroke: 'transparent', 'stroke-width': 12 }),
         s('path', { d, stroke: hot ? c.gold : c.line, 'stroke-width': hot ? 2.8 : 1.7, 'stroke-dasharray': CHILD_DASH[k.c.kind] }));
@@ -281,22 +329,23 @@ export function drawGraph(view, theme, sel = {}, sparse = false) {
 
   // 同一人（金色雙線）與一般關係線
   const free = (e, kind, label, color, opts) => {
-    const g = route(view, e, label, taken), on = isSel(kind, e.id) || e.from === me || e.to === me;
-    const d = `M${g.A.x} ${g.A.y}Q${g.c.x} ${g.c.y} ${g.B.x} ${g.B.y}`;
+    const way = ways.get(`${kind}:${e.id}`), g = way ? along(view, way, label, taken) : route(view, e, label, taken), on = isSel(kind, e.id) || e.from === me || e.to === me;
+    const d = way ? rounded(way) : `M${g.A.x} ${g.A.y}Q${g.c.x} ${g.c.y} ${g.B.x} ${g.B.y}`;
     const dim = fade(e.from, e.to), w = s('g', { 'data-sel': `${kind}:${e.id}`, class: 'hit', opacity: dim }, s('path', { d, stroke: 'transparent', 'stroke-width': 14 }));
     if (opts.twin) w.append(s('path', { d, stroke: color, 'stroke-width': on ? 7 : 5 }), s('path', { d, stroke: c.bg, 'stroke-width': on ? 3 : 2 }));
     else w.append(s('path', { d, stroke: color, 'stroke-width': (on ? 2.8 : 1.6) + (opts.dash ? 1 : 0), 'stroke-dasharray': opts.dash }));
-    if (opts.to) w.append(arrow(g.B, g.c, color));
-    if (opts.back) w.append(arrow(g.A, g.c, color));
+    if (opts.to) w.append(arrow(g.B, way ? way[way.length - 2] : g.c, color));
+    if (opts.back) w.append(arrow(g.A, way ? way[1] : g.c, color));
+    if (way && opts.twin) w.append([g.A, g.B].map((p) => s('circle', { cx: p.x, cy: p.y, r: 4.5, fill: color })));
     L.append(w);
-    const t = label ? tag(g.M.x, g.M.y, label, c, color) : s('circle', { cx: g.M.x, cy: g.M.y, r: isSel(kind, e.id) ? 5 : 0, fill: color });
+    const t = label ? tag(g.M.x, g.M.y, g.label || label, c, color) : s('circle', { cx: g.M.x, cy: g.M.y, r: isSel(kind, e.id) ? 5 : 0, fill: color });
     if (dim) t.setAttribute('opacity', dim);
     if (kind !== 'union') t.setAttribute('data-bend', `${kind}:${e.id}`);
     t.setAttribute('data-sel', `${kind}:${e.id}`);
     t.setAttribute('data-mid', `${g.mid.x},${g.mid.y}`); t.setAttribute('class', kind === 'union' ? 'hit' : 'hit grab');
     top.append(t);
   };
-  for (const e of view.links) free(e, 'link', '同一人・' + e.label, c.gold, { twin: true });
+  for (const e of view.links) free(e, 'link', SAME + e.label, c.gold, { twin: true });
   for (const g of far) free({ id: g.v.id, from: g.v.partners[0], to: g.v.partners[1] }, 'union', g.v.u.label || UNION_KINDS[g.v.u.kind], c.love, { dash: UNION_DASH[g.v.u.kind] });
   const quiet = (e) => sparse && e.r.kind !== 'boss' && e.r.kind !== 'kin' && !mine.has(e.from) && !mine.has(e.to) && !isSel('relation', e.id);
   for (const e of view.relations) if (!drawn.has(e.id) && !quiet(e)) {
@@ -325,6 +374,12 @@ export function drawGraph(view, theme, sel = {}, sparse = false) {
       n.extra.forEach((t) => { y += 4; line(t, 12, c.gold, SANS); y += 1; });
     }
     if (n.n.dead) g.append(s('circle', { cx: b.l, cy: b.t, r: 9, fill: c.bg, stroke: c.edge }), s('text', { x: b.l, y: b.t + 4, 'text-anchor': 'middle', 'font-size': 11, 'font-family': FONT, fill: c.text }, '歿'));
+    let bx = b.l + 4;
+    for (const q of badges.get(n.id) || []) {
+      const w = textW(q.name, 10) + 10;
+      g.append(s('rect', { x: bx, y: b.b - 2, width: w, height: 15, rx: 4, fill: q.color, stroke: c.edge, 'stroke-width': 0.8 }), s('text', { x: bx + w / 2, y: b.b + 9, 'text-anchor': 'middle', 'font-size': 10, 'font-family': SANS, fill: '#fff' }, q.name));
+      bx += w + 4;
+    }
     if (n.count > 1) g.append(s('circle', { cx: b.r, cy: b.t, r: 10, fill: c.gold }), s('text', { x: b.r, y: b.t + 4.5, 'text-anchor': 'middle', 'font-size': 12, 'font-weight': 700, 'font-family': SANS, fill: '#2b2410' }, String(n.count)));
     g.append(s('g', { class: 'handle', 'data-handle': n.id }, s('circle', { cx: n.x, cy: b.b + 2, r: 16, fill: 'transparent' }),
       s('circle', { cx: n.x, cy: b.b + 2, r: 9, fill: c.gold }), s('path', { d: `M${n.x - 4.5} ${b.b + 2}h9M${n.x} ${b.b - 2.5}v9`, stroke: '#2b2410', 'stroke-width': 2 })));

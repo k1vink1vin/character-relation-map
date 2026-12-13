@@ -59,7 +59,7 @@ function draw() {
   document.documentElement.dataset.theme = doc.theme;
   const c = COLORS[doc.theme];
   svg.style.background = c.bg;
-  const g = drawGraph(view, doc.theme, sel, sparse);
+  const g = drawGraph(view, doc.theme, sel, sparse, !!drag?.moved);
   g.id = 'world';
   svg.replaceChildren(g);
   if (!doc.identities.length) svg.append(s('text', { x: '50%', y: '46%', 'text-anchor': 'middle', fill: c.text, 'font-size': 17 }, '雙擊空白處新增第一位人物'), s('text', { x: '50%', y: '46%', dy: 28, 'text-anchor': 'middle', fill: c.text, 'font-size': 14, opacity: 0.8 }, '或從「檔案」開啟範例'));
@@ -145,8 +145,9 @@ svg.addEventListener('pointermove', (e) => {
   }
 });
 function cancelDrag() {
-  if (drag?.before && drag.moved) { doc = JSON.parse(drag.before); draw(); }
-  $('rubber')?.remove(); svg.classList.remove('pan'); drag = null;
+  const d = drag;
+  drag = null; $('rubber')?.remove(); svg.classList.remove('pan');
+  if (d?.before && d.moved) { doc = JSON.parse(d.before); draw(); }
 }
 function up(e) {
   if (!pointers.delete(e.pointerId)) return;
