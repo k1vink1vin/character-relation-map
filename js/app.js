@@ -331,7 +331,7 @@ function overview() {
     al.map((a) => [h('p', {}, dot(a.families[0].color), ' ', a.families[0].name, '　×　', dot(a.families[1].color), ' ', a.families[1].name), a.unions.map((u) => item(null, unionName(u), M.UNION_KINDS[u.kind], go('union', u.id)))])];
 }
 function addFamily() {
-  edit(() => { const f = { id: M.uid('f'), name: '新家族', color: M.PALETTE[doc.families.length % M.PALETTE.length], box: true, wide: false }; doc.families.push(f); sel = { type: 'family', id: f.id }; });
+  edit(() => { const f = { id: M.uid('f'), name: '新家族', color: M.freeColor(doc), box: true, wide: false }; doc.families.push(f); sel = { type: 'family', id: f.id }; });
   focusName();
 }
 function nodePanel(n) {
@@ -385,10 +385,18 @@ function relPanel(r) {
     h('div', { className: 'wrap' }, h('button', { onclick: () => edit(() => { [r.from, r.to] = [r.to, r.from]; }) }, '對調方向'), r.bend && h('button', { onclick: () => edit(() => { r.bend = null; }) }, '重設線條弧度')),
     h('p', { className: 'dim' }, '在畫布上拖曳標籤可以調整線的弧度。'), check(r, 'secret', '這是劇透'), del('刪除這條線', () => { doc.relations = doc.relations.filter((x) => x !== r); })];
 }
+function swatches(f) {
+  return [h('div', { className: 'swatches', role: 'group', 'aria-label': '建議顏色' }, M.SWATCHES.map(([c, name]) => {
+    const by = doc.families.filter((x) => x !== f && x.color.toLowerCase() === c).map((x) => x.name), on = f.color.toLowerCase() === c;
+    const tip = name + (on ? '（目前使用）' : by.length ? '（已用於：' + by.join('、') + '）' : '');
+    return h('button', { className: 'sw' + (by.length ? ' used' : ''), style: 'background:' + c, title: tip, 'aria-label': tip, 'aria-pressed': String(on), onclick: () => edit(() => { f.color = c; }) });
+  })), h('p', { className: 'dim' }, '點一下就套用；有白點的顏色已被其他家族用掉。')];
+}
 function famPanel(f) {
   const ms = doc.identities.filter((n) => n.families.some((m) => m.id === f.id));
   return [back(), text(f, 'name', '家族／陣營名稱'),
     field('代表色', h('input', { type: 'color', value: f.color, oninput: (e) => edit(() => { f.color = e.target.value; }, { key: 'color' + f.id, panelToo: false }) })),
+    swatches(f),
     check(f, 'box', '在圖上畫出底色範圍'), f.box && check(f, 'wide', '連次要成員也圈進來（範圍會重疊）'),
     h('h3', {}, '成員'), ms.map((n) => item(f.color, n.name, M.MEMBER_KINDS[n.families.find((m) => m.id === f.id).kind], go('node', n.id))),
     choose({ '': '加入成員…', ...Object.fromEntries(doc.identities.filter((n) => !ms.includes(n)).map((n) => [n.id, nameOf(n.id)])) }, '', (e) => edit(() => M.byId(doc, e.target.value).families.push({ id: f.id, kind: 'birth' }))),

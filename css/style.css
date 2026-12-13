@@ -33,6 +33,10 @@ p{margin:6px 0}.dim{color:var(--dim);font-size:13px}
 input:not([type=checkbox]):not([type=color]),select,textarea{width:100%;min-width:0;background:var(--bg);border:1px solid var(--line);border-radius:5px;padding:6px 8px}
 textarea{min-height:62px;resize:vertical}
 input[type=color]{width:36px;height:32px;padding:2px;border:1px solid var(--line);border-radius:5px;background:none;flex:none}
+.swatches{display:grid;grid-template-columns:repeat(8,1fr);gap:6px;margin:8px 0}
+button.sw{position:relative;height:30px;min-height:0;padding:0;border:1px solid #0003;border-radius:6px}
+button.sw.used::after{content:"";position:absolute;right:4px;top:4px;width:7px;height:7px;border-radius:50%;background:#fff;box-shadow:0 0 0 1px #0006}
+button.sw[aria-pressed=true]{box-shadow:0 0 0 2px var(--panel),0 0 0 4px var(--ink)}
 .row{display:flex;gap:6px;align-items:center;margin:6px 0}.row>*{min-width:0}.row>.grow{flex:1}.row select{flex:1}
 .wrap{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}
 .item{display:flex;gap:8px;align-items:center;width:100%;text-align:left;border-color:transparent;background:none;padding:6px 8px}

@@ -184,3 +184,12 @@ test('自動排版：一人與多家聯姻時，各家仍各自是一整塊', ()
   assert.deepEqual(collisions(v), []);
   for (const f of fams) assert.equal(new Set(regions(v).filter((r) => r.f.id === f).map((r) => r.group)).size, 1, f);
 });
+
+test('建議色：格式正確、不重複，新家族優先用還沒用過的顏色', () => {
+  const all = M.SWATCHES.map(([c]) => c);
+  assert.equal(new Set(all).size, all.length);
+  assert.ok(all.every((c) => /^#[0-9a-f]{6}$/.test(c)));
+  const doc = M.emptyDoc();
+  for (const c of all) { assert.equal(M.freeColor(doc), c); doc.families.push({ id: c, name: c, color: c.toUpperCase() }); }
+  assert.ok(all.includes(M.freeColor(doc)));
+});

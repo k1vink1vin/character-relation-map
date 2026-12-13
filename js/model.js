@@ -26,7 +26,18 @@ export const REL_KINDS = {
 export const MEMBER_KINDS = {
   birth: '出身', married: '嫁入／入贅', adopted: '過繼／收養', member: '所屬',
 };
-export const PALETTE = ['#9b6fc4', '#3d8fd1', '#4fa876', '#d9883b', '#cf5568', '#2fa3a3', '#b59a2e', '#7c879c'];
+// 建議色。前 8 個是預設輪替的順序
+export const SWATCHES = [
+  ['#9b6fc4', '紫藤'], ['#3d8fd1', '天藍'], ['#4fa876', '翠綠'], ['#d9883b', '橙'], ['#cf5568', '玫紅'], ['#2fa3a3', '青碧'], ['#b59a2e', '芥黃'], ['#7c879c', '灰藍'],
+  ['#5a6fd0', '靛藍'], ['#58abc9', '湖水'], ['#86a83c', '草綠'], ['#e5806a', '珊瑚'], ['#d9739f', '桃粉'], ['#5fb89a', '薄荷'], ['#d1a520', '亮金'], ['#5c6470', '石墨'],
+  ['#a99adf', '薰衣草'], ['#2f6f94', '深海'], ['#3f7d5c', '墨綠'], ['#b8583f', '磚紅'], ['#a84d86', '梅紫'], ['#7d4f9e', '葡萄'], ['#7d7a35', '橄欖'], ['#946b4d', '可可'],
+];
+export const PALETTE = SWATCHES.slice(0, 8).map(([c]) => c);
+// 新家族用的顏色：第一個還沒被用掉的建議色
+export const freeColor = (doc) => {
+  const used = new Set(doc.families.map((f) => f.color.toLowerCase()));
+  return (SWATCHES.find(([c]) => !used.has(c)) || SWATCHES[doc.families.length % SWATCHES.length])[0];
+};
 export const THEMES = { navy: '藏青', paper: '和紙', ink: '墨夜' };
 
 export const uid = (p) => p + Math.random().toString(36).slice(2, 9);
