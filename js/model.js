@@ -4,6 +4,7 @@
 // union    一段伴侶關係（1～2 人）＋子女；每個子女各自記錄 親生／過繼／名義…
 // relation 其他任意關係線
 // family   家族／陣營；一張卡片可屬於多個，第一個是主要家族
+// throne   寫在 identity.thrones：{name 王位, from, to, now 現任}，同名的就是同一個王位
 
 export const IDENTITY_KINDS = {
   main: '本名／原身', alias: '化名', undercover: '臥底身分', disguise: '變裝',
@@ -39,10 +40,11 @@ export const freeColor = (doc) => {
   return (SWATCHES.find(([c]) => !used.has(c)) || SWATCHES[doc.families.length % SWATCHES.length])[0];
 };
 export const THEMES = { navy: '藏青', paper: '和紙', ink: '墨夜' };
+export const LINES = { free: '自由線條', ortho: '直角線條' };
 
 export const uid = (p) => p + Math.random().toString(36).slice(2, 9);
 export const emptyDoc = (title = '未命名關係圖') =>
-  ({ version: 1, title, theme: 'navy', families: [], identities: [], unions: [], relations: [] });
+  ({ version: 1, title, theme: 'navy', lines: 'free', families: [], identities: [], unions: [], relations: [] });
 
 const str = (v, max = 200) => (v == null ? '' : String(v)).slice(0, max);
 const num = (v, d = 0) => (Number.isFinite(v) ? Math.max(-1e5, Math.min(1e5, v)) : d);
@@ -55,6 +57,7 @@ export function normalize(raw) {
   if (!raw || typeof raw !== 'object' || !Array.isArray(raw.identities)) throw new Error('這不是人物關係圖的檔案');
   const doc = emptyDoc(str(raw.title) || undefined);
   doc.theme = pick(THEMES, raw.theme, 'navy');
+  doc.lines = pick(LINES, raw.lines, 'free');
   const uniq = (list) => {
     const seen = new Set();
     return list.filter((x) => x.id && !seen.has(x.id) && seen.add(x.id));
@@ -72,6 +75,7 @@ export function normalize(raw) {
       name: str(n.name) || '未命名', reading: str(n.reading), role: str(n.role), note: str(n.note, 5000),
       kind: pick(IDENTITY_KINDS, n.kind, 'main'), linkLabel: str(n.linkLabel), linkBend: bend(n.linkBend),
       secret: !!n.secret, dead: !!n.dead, x: num(n.x), y: num(n.y),
+      thrones: arr(n.thrones).slice(0, 12).map((t) => ({ name: str(t.name, 60), from: str(t.from, 30), to: str(t.to, 30), now: !!t.now })),
       families: arr(n.families).filter((m) => fam.has(m.id) && !seen.has(m.id) && seen.add(m.id))
         .map((m) => ({ id: m.id, kind: pick(MEMBER_KINDS, m.kind, 'birth') })),
     };
@@ -129,7 +133,7 @@ export function addIdentity(doc, props = {}) {
   const id = uid('n');
   const n = {
     id, personId: uid('p'), primary: true, name: '新人物', reading: '', role: '', note: '', kind: 'main',
-    linkLabel: '', linkBend: null, secret: false, dead: false, x: 0, y: 0, families: [], ...props,
+    linkLabel: '', linkBend: null, secret: false, dead: false, x: 0, y: 0, thrones: [], families: [], ...props,
   };
   doc.identities.push(n);
   return n;
@@ -219,6 +223,16 @@ export function alliances(doc) {
   return [...out.values()].sort((a, b) => b.unions.length - a.unions.length);
 }
 
+// 王位一覽：[{name, list:[{n, t}]}]，每個王位依起始年份排好；有現任者的排前面
+const year = (t) => { const m = /\d+/.exec(t.from) || /\d+/.exec(t.to); return m ? +m[0] : Infinity; };
+export const throneText = (t) => (t.name + (t.from || t.to || t.now ? ' ' + (t.now ? t.from + '–今' : t.from === t.to ? t.from : t.from + '–' + t.to) : '')).trim();
+export function thrones(doc) {
+  const m = new Map();
+  for (const n of doc.identities) for (const t of n.thrones) if (t.name) m.has(t.name) ? m.get(t.name).push({ n, t }) : m.set(t.name, [{ n, t }]);
+  const now = (q) => q.list.some((e) => e.t.now);
+  return [...m].map(([name, list]) => ({ name, list: list.sort((a, b) => year(a.t) - year(b.t) || a.t.now - b.t.now || 0) })).sort((a, b) => now(b) - now(a));
+}
+
 // ---- 檢視：把文件轉成畫面上的節點與線 ----
 // merged   同一人的多個身分收成一張卡
 // spoilers false 時，隱藏標為「劇透」的關聯（秘密身分看起來就是不同的人）
@@ -236,10 +250,11 @@ export function buildView(doc, { merged = false, spoilers = true } = {}) {
       const fams = new Map();
       all.forEach((m) => m.families.forEach((f) => fams.has(f.id) || fams.set(f.id, f)));
       const extra = all.slice(1).map((m) => '＝ ' + m.name + (m.role ? `（${m.role}）` : ''));
-      const w = Math.max(92, ems(n.name) * 23 + 30, ems(n.reading) * 11 + 24, ems(n.role) * 12 + 24, ...extra.map((s) => ems(s) * 12 + 24));
+      const seats = all.flatMap((m) => m.thrones).filter((t) => t.name);
+      const w = Math.max(92, ems(n.name) * 23 + 30, ems(n.reading) * 11 + 24, ems(n.role) * 12 + 24, ...extra.map((s) => ems(s) * 12 + 24), ...seats.map((t) => ems(throneText(t)) * 12 + 44));
       const node = {
-        id: n.id, n, all, extra, families: [...fams.values()], count: known ? open.length : 1, w: Math.round(w),
-        h: 52 + (n.reading ? 14 : 0) + (n.role ? 18 : 0) + (extra.length ? 8 + extra.length * 17 : 0),
+        id: n.id, n, all, extra, seats, families: [...fams.values()], count: known ? open.length : 1, w: Math.round(w),
+        h: 52 + (n.reading ? 14 : 0) + (n.role ? 18 : 0) + seats.length * 18 + (extra.length ? 8 + extra.length * 17 : 0),
         x: merged ? n.mx ?? n.x : n.x, y: merged ? n.my ?? n.y : n.y,
       };
       nodes.set(n.id, node);
@@ -268,5 +283,5 @@ export function buildView(doc, { merged = false, spoilers = true } = {}) {
     const o = orgs.get(e.to);
     if (!o.children.some((c) => c.node === e.from)) o.children.push({ node: e.from, kind: 'boss', rel: e.id });
   }
-  return { nodes, at, unions, relations, orgs: [...orgs.values()], links, families: doc.families, merged };
+  return { nodes, at, unions, relations, orgs: [...orgs.values()], links, families: doc.families, merged, lines: doc.lines };
 }

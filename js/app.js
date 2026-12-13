@@ -50,7 +50,7 @@ function load(next, { fresh = true } = {}) {
   if (fresh) { undo.push(JSON.stringify(doc)); redo = []; lastKey = ''; }
   doc = next; sel = {}; linking = null; save(); draw(); drawPanel(); fit();
 }
-const exists = (t, id) => ({ node: () => M.byId(doc, id), link: () => M.byId(doc, id), union: () => doc.unions.find((u) => u.id === id), relation: () => doc.relations.find((r) => r.id === id), family: () => doc.families.find((f) => f.id === id) })[t]?.();
+const exists = (t, id) => ({ node: () => M.byId(doc, id), link: () => M.byId(doc, id), union: () => doc.unions.find((u) => u.id === id), relation: () => doc.relations.find((r) => r.id === id), family: () => doc.families.find((f) => f.id === id), throne: () => M.thrones(doc).find((t) => t.name === id) })[t]?.();
 function fixSel() { if (sel.type && !exists(sel.type, sel.id)) sel = {}; }
 function select(type, id) { sel = type ? { type, id } : {}; draw(); drawPanel(); panel.scrollTop = 0; }
 
@@ -60,7 +60,7 @@ function draw() {
   document.documentElement.dataset.theme = doc.theme;
   const c = COLORS[doc.theme];
   svg.style.background = c.bg;
-  const g = drawGraph(view, doc.theme, sel, sparse, !!drag?.moved);
+  const g = drawGraph(view, doc.theme, sel.type === 'throne' ? { ...sel, holders: exists('throne', sel.id)?.list.map((e) => e.n.id) } : sel, sparse, !!drag?.moved);
   g.id = 'world';
   svg.replaceChildren(g);
   if (!doc.identities.length) svg.append(s('text', { x: '50%', y: '46%', 'text-anchor': 'middle', fill: c.text, 'font-size': 17 }, '雙擊空白處新增第一位人物'), s('text', { x: '50%', y: '46%', dy: 28, 'text-anchor': 'middle', fill: c.text, 'font-size': 14, opacity: 0.8 }, '或從「檔案」開啟範例'));
@@ -77,6 +77,7 @@ function draw() {
   $('b-undo').disabled = !undo.length; $('b-redo').disabled = !redo.length;
   $('b-split').classList.toggle('on', !merged); $('b-merge').classList.toggle('on', merged);
   $('b-split').setAttribute('aria-pressed', !merged); $('b-merge').setAttribute('aria-pressed', merged);
+  for (const k of ['free', 'ortho']) { $('l-' + k).classList.toggle('on', doc.lines === k); $('l-' + k).setAttribute('aria-pressed', doc.lines === k); }
   $('c-spoil').checked = spoilers; $('c-sparse').checked = sparse;
 }
 const moveCam = () => $('world')?.setAttribute('transform', `translate(${cam.x} ${cam.y}) scale(${cam.k})`);
@@ -315,20 +316,36 @@ function reveal(id) {
 function drawPanel() {
   fixSel();
   const o = sel.type && exists(sel.type, sel.id);
-  fill(panel, o ? { node: nodePanel, link: nodePanel, union: unionPanel, relation: relPanel, family: famPanel }[sel.type](o) : overview());
+  fill(panel, o ? { node: nodePanel, link: nodePanel, union: unionPanel, relation: relPanel, family: famPanel, throne: thronePanel }[sel.type](o) : overview());
 }
 function overview() {
-  const tabs = h('div', { className: 'tabs' }, [['people', '人物'], ['rel', '關係'], ['fam', '家族']].map(([k, t]) => h('button', { className: tab === k ? 'on' : '', 'aria-pressed': tab === k, onclick: () => { tab = k; drawPanel(); } }, t)));
+  const tabs = h('div', { className: 'tabs' }, [['people', '人物'], ['rel', '關係'], ['fam', '家族'], ['seat', '皇位']].map(([k, t]) => h('button', { className: tab === k ? 'on' : '', 'aria-pressed': tab === k, onclick: () => { tab = k; drawPanel(); } }, t)));
   if (tab === 'people') return [tabs, h('p', { className: 'dim' }, `${M.persons(doc).size} 人、${doc.identities.length} 個身分。雙擊畫布可新增人物；從卡片下方的 ＋ 拖到另一張卡可建立關係。`),
     [...M.persons(doc).values()].flatMap((l) => [...l].sort((a, b) => b.primary - a.primary).map((n) => item(famColor(n), (n.primary ? '' : '└ ') + n.name, n.role, go('node', n.id))))];
   if (tab === 'rel') return [tabs, !doc.unions.length && !doc.relations.length && h('p', { className: 'dim' }, '還沒有任何關係。'),
     doc.unions.map((u) => item(M.birthFamily(doc, u.partners[0])?.color, unionName(u), u.children.length ? `${u.children.length} 名子女` : M.UNION_KINDS[u.kind], go('union', u.id))),
     doc.relations.map((r) => item(null, `${nameOf(r.from)} – ${nameOf(r.to)}`, r.label || (r.kind === 'boss' ? '上司' : ''), go('relation', r.id)))];
+  if (tab === 'seat') {
+    const all = M.thrones(doc);
+    return [tabs, h('p', { className: 'dim' }, all.length ? '點王位可看傳承順序，圖上會依序標號、其他人變淡。' : '還沒有王位。點選人物，在「皇位／爵位」按「＋」就能加入；同名的會自動串成歷任。'),
+      all.map((q) => { const now = q.list.filter((e) => e.t.now); return item(now[0] && famColor(now[0].n), q.name, now.length ? '♛ ' + now.map((e) => e.n.name).join('、') : `無現任・收錄 ${q.list.length} 段在位`, () => select('throne', q.name)); })];
+  }
   const al = M.alliances(doc);
   return [tabs, doc.families.map((f) => item(f.color, f.name, `${doc.identities.filter((n) => n.families.some((m) => m.id === f.id)).length} 人`, go('family', f.id))),
     h('p', {}, h('button', { onclick: addFamily }, '＋ 新增家族／陣營')),
     h('h3', {}, '聯姻一覽'), !al.length && h('p', { className: 'dim' }, '兩位伴侶的本家不同時，會自動列在這裡。'),
     al.map((a) => [h('p', {}, dot(a.families[0].color), ' ', a.families[0].name, '　×　', dot(a.families[1].color), ' ', a.families[1].name), a.unions.map((u) => item(null, unionName(u), M.UNION_KINDS[u.kind], go('union', u.id)))])];
+}
+function thronePanel(q) {
+  return [back(), h('h2', {}, q.name), h('p', { className: 'dim' }, '依起始年份排列，編號是這張圖裡的先後順序。點人名可跳到他的卡片。'),
+    q.list.map((e, i) => item(famColor(e.n), `${i + 1}. ${e.n.name}`, (e.t.now ? '♛ ' : '') + M.throneText({ ...e.t, name: '' }).trim(), go('node', e.n.id)))];
+}
+function seatRows(n) {
+  const names = [...new Set(doc.identities.flatMap((m) => m.thrones.map((t) => t.name)).filter(Boolean))];
+  const box = (t, i, k, ph) => h('input', { value: t[k], placeholder: ph, 'aria-label': ph, list: k === 'name' ? 'seat-names' : null, maxlength: k === 'name' ? 60 : 30, oninput: (e) => edit(() => { t[k] = e.target.value; }, { key: 'seat' + k + i + n.id, panelToo: false }) });
+  return [h('h3', {}, '皇位／爵位'), h('datalist', { id: 'seat-names' }, names.map((t) => h('option', { value: t }))),
+    n.thrones.map((t, i) => [h('div', { className: 'row seat' }, box(t, i, 'name', '王位，例如：英國'), box(t, i, 'from', '起'), box(t, i, 'to', '迄'), h('button', { 'aria-label': '移除這個王位', onclick: () => edit(() => { n.thrones.splice(i, 1); }) }, '×')), check(t, 'now', '現任（戴皇冠）')]),
+    h('p', {}, h('button', { onclick: () => edit(() => { n.thrones.push({ name: '', from: '', to: '', now: false }); }) }, '＋ 加入王位'))];
 }
 function addFamily() {
   edit(() => { const f = { id: M.uid('f'), name: '新家族', color: M.freeColor(doc), box: true, wide: false }; doc.families.push(f); sel = { type: 'family', id: f.id }; });
@@ -354,6 +371,8 @@ function nodePanel(n) {
       i > 0 && h('button', { title: '設為主要家族', 'aria-label': '設為主要家族', onclick: () => edit(() => { n.families.splice(i, 1); n.families.unshift(m); }) }, '↑'), h('button', { 'aria-label': '移除 ' + f.name, onclick: () => edit(() => { n.families.splice(i, 1); }) }, '×')); }),
     free.length > 0 && choose({ '': '加入家族…', ...Object.fromEntries(free.map((f) => [f.id, f.name])) }, '', (e) => edit(() => { n.families.push({ id: e.target.value, kind: n.families.length ? 'married' : 'birth' }); })),
     !doc.families.length && h('button', { onclick: addFamily }, '＋ 新增家族'),
+
+    seatRows(n),
 
     (us.length > 0 || rs.length > 0) && h('h3', {}, '關係'),
     us.map((u) => item(null, unionName(u), u.partners.includes(n.id) ? M.UNION_KINDS[u.kind] : '父母・' + M.CHILD_KINDS[u.children.find((c) => c.id === n.id).kind], go('union', u.id))),
@@ -382,8 +401,8 @@ function relPanel(r) {
   return [back(), h('h2', {}, '關係線'), item(famColor(M.byId(doc, r.from)), nameOf(r.from), r.kind === 'boss' ? '下屬' : '起點', go('node', r.from)), item(famColor(M.byId(doc, r.to)), nameOf(r.to), r.kind === 'boss' ? '上司' : '終點', go('node', r.to)),
     text(r, 'label', '標籤'), field('種類（影響顏色）', choose(M.REL_KINDS, r.kind, (e) => edit(() => { r.kind = e.target.value; }))),
     r.kind !== 'boss' && field('箭頭', choose({ none: '無', to: '指向終點', both: '雙向' }, r.arrow, (e) => edit(() => { r.arrow = e.target.value; }))),
-    h('div', { className: 'wrap' }, h('button', { onclick: () => edit(() => { [r.from, r.to] = [r.to, r.from]; }) }, '對調方向'), r.bend && h('button', { onclick: () => edit(() => { r.bend = null; }) }, '重設線條弧度')),
-    h('p', { className: 'dim' }, '在畫布上拖曳標籤可以調整線的弧度。'), check(r, 'secret', '這是劇透'), del('刪除這條線', () => { doc.relations = doc.relations.filter((x) => x !== r); })];
+    h('div', { className: 'wrap' }, h('button', { onclick: () => edit(() => { [r.from, r.to] = [r.to, r.from]; }) }, '對調方向'), doc.lines === 'free' && r.bend && h('button', { onclick: () => edit(() => { r.bend = null; }) }, '重設線條弧度')),
+    h('p', { className: 'dim' }, doc.lines === 'free' ? '在畫布上拖曳標籤可以調整線的弧度。' : '直角線條會自動繞開人物；想改走法，移動人物的位置即可。'), check(r, 'secret', '這是劇透'), del('刪除這條線', () => { doc.relations = doc.relations.filter((x) => x !== r); })];
 }
 function swatches(f) {
   return [h('div', { className: 'swatches', role: 'group', 'aria-label': '建議顏色' }, M.SWATCHES.map(([c, name]) => {
@@ -466,6 +485,8 @@ function helpDialog() {
     d('兩個家族聯姻', '先替兩人各設出身家族，再連成伴侶。婚姻線會變成兩家的顏色各半，「家族」分頁會自動整理出聯姻一覽。嫁得太遠、線很亂時，替對方新增一個「婚後身分」放到夫家那邊。'),
     d('過繼（名字沒變）', '同一張卡連到兩組父母：生父母選「親生」（實線），養父母選「過繼／收養」（虛線）。'),
     d('過繼後換了身分，或有化名、臥底、變身', '每個身分各做一張卡，以金色雙線相連。按「合併成一人」可收成一張卡，看出此人同時連到哪些家庭。'),
+    d('皇位在誰那邊', '點人物，在「皇位／爵位」加入王位名稱與年份，現任者打勾。現任會戴金色皇冠、加金框；「皇位」分頁列出每個王位的現任，點進去可看歷任順序。'),
+    d('線條風格', '上方可切換「自由線條」與「直角線條」。直角線條只有水平與垂直線，並自動繞開人物；兩種可以隨時換回來。'),
     d('劇透', '秘密身分可標成劇透。關掉「顯示劇透」後關聯會隱藏，看起來就是不同的人；卡片本身仍會留著。'),
     d('操作', '拖曳空白處平移，滾輪或雙指縮放，拖曳線上的標籤可改弧度，Delete 刪除，Ctrl/⌘+Z 復原。'),
     d('儲存', '自動存在這個瀏覽器裡。要換裝置或備份，請用「檔案」下載 JSON。')),
@@ -488,6 +509,8 @@ $('b-layout').onclick = () => {
 const setMerged = (v) => { merged = v; draw(); drawPanel(); };
 $('b-split').onclick = () => setMerged(false);
 $('b-merge').onclick = () => setMerged(true);
+$('l-free').onclick = () => edit(() => { doc.lines = 'free'; });
+$('l-ortho').onclick = () => edit(() => { doc.lines = 'ortho'; });
 $('c-spoil').onchange = (e) => { spoilers = e.target.checked; draw(); };
 $('c-sparse').onchange = (e) => { sparse = e.target.checked; draw(); };
 $('b-file').onclick = fileDialog;
@@ -506,7 +529,7 @@ addEventListener('keydown', (e) => {
   if (typing) return;
   if (mod && e.key.toLowerCase() === 'z') { e.preventDefault(); e.shiftKey ? step(redo, undo) : step(undo, redo); }
   else if (mod && e.key.toLowerCase() === 'y') { e.preventDefault(); step(redo, undo); }
-  else if ((e.key === 'Delete' || e.key === 'Backspace') && sel.type) {
+  else if ((e.key === 'Delete' || e.key === 'Backspace') && sel.type && sel.type !== 'throne') {
     const { type, id } = sel;
     edit(() => {
       if (type === 'node') M.removeIdentity(doc, id);

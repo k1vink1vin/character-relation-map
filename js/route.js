@@ -1,12 +1,13 @@
 // 直角走線：在格子上找一條避開卡片、少轉彎、少跟別的線重疊的路
-import { box } from './region.js';
+import { box, hit } from './region.js';
 
 const STEP = 12, DX = [1, 0, -1, 0], DY = [0, 1, 0, -1];
-export function createRouter(view) {
-  const B = [...view.nodes.values()].map((n) => ({ id: n.id, ...box(n, 9) }));
+// strict：直角線條模式。卡片周圍留得比較窄，好讓線鑽得過窄縫；貼著卡片走與疊線的代價則提高
+export function createRouter(view, strict = false) {
+  const B = [...view.nodes.values()].map((n) => ({ id: n.id, ...box(n, strict ? 4 : 9) })), near = strict ? 24 : 9;
   const L = Math.min(...B.map((b) => b.l)) - 120, T = Math.min(...B.map((b) => b.t)) - 120;
   const W = Math.ceil((Math.max(...B.map((b) => b.r)) + 120 - L) / STEP), H = Math.ceil((Math.max(...B.map((b) => b.b)) + 120 - T) / STEP);
-  if (W * H > 4e5) return null;
+  if (W * H > (strict ? 2e6 : 4e5)) return null;
   const wall = new Uint8Array(W * H), usedH = new Int32Array(W * H), usedV = new Int32Array(W * H);
   const cx = (x) => Math.max(0, Math.min(W - 1, Math.round((x - L) / STEP))), cy = (y) => Math.max(0, Math.min(H - 1, Math.round((y - T) / STEP)));
   for (const b of B) for (let y = Math.ceil((b.t - T) / STEP); y <= (b.b - T) / STEP; y++) for (let x = Math.ceil((b.l - L) / STEP); x <= (b.r - L) / STEP; x++) wall[y * W + x] = 1;
@@ -21,6 +22,9 @@ export function createRouter(view) {
       for (const o of at) {
         let x = cx(flat ? (d ? b.l - 16 : b.r + 16) : n.x + o * len), y = cy(flat ? n.y + o * len : d === 1 ? b.b + 16 : b.t - 16);
         while (!open(y * W + x) && x > 0 && y > 0 && x < W - 1 && y < H - 1 && x * STEP + L > b.l - 30 && x * STEP + L < b.r + 30 && y * STEP + T > b.t - 30 && y * STEP + T < b.b + 30) { x += DX[d]; y += DY[d]; }
+        const X = x * STEP + L, Y = y * STEP + T;
+        // 出入口本身被別張卡片擋住就不用
+        if (strict && B.some((q) => q.id !== n.id && hit({ l: Math.min(X, flat ? (d ? b.l : b.r) : X) - 1, r: Math.max(X, flat ? (d ? b.l : b.r) : X) + 1, t: Math.min(Y, flat ? Y : d === 1 ? b.b : b.t) - 1, b: Math.max(Y, flat ? Y : d === 1 ? b.b : b.t) + 1 }, { l: q.l + 4, r: q.r - 4, t: q.t + 4, b: q.b - 4 }))) continue;
         if (open(y * W + x)) out.push([y * W + x, d, flat ? { x: d ? b.l : b.r, y: y * STEP + T } : { x: x * STEP + L, y: d === 1 ? b.b : b.t }, k + Math.abs(o) * 6]);
       }
     };
@@ -35,7 +39,17 @@ export function createRouter(view) {
   });
   const route = function route(src, dst, group, { out = [0, 0, 0, 0], into = [0, 0, 0, 0] } = {}) {
     run++;
-    const S = src.w ? ports(src, out) : [1, 3].map((d) => {
+    // 直角線條：結點四面都能出發，但不可以跨過卡片
+    const S = src.w ? ports(src, out) : strict ? [0, 1, 2, 3].flatMap((d) => {
+      let x = cx(src.x), y = cy(src.y);
+      for (let k = 0; k < 8; k++) {
+        x += DX[d]; y += DY[d];
+        const X = x * STEP + L, Y = y * STEP + T;
+        if (x < 1 || y < 1 || x >= W - 1 || y >= H - 1 || B.some((b) => X > b.l + 4 && X < b.r - 4 && Y > b.t + 4 && Y < b.b - 4)) return [];
+        if (open(y * W + x)) return [[y * W + x, d, { x: src.x, y: src.y }, d % 2 ? out[d] : 3]];
+      }
+      return [];
+    }) : [1, 3].map((d) => {
       let x = cx(src.x), y = cy(src.y) + DY[d];
       while (!open(y * W + x) && y > 0 && y < H - 1) y += DY[d];
       return [y * W + x, d, { x: src.x, y: src.y }, out[d]];
@@ -64,7 +78,7 @@ export function createRouter(view) {
         const nc = ny * W + nx;
         if (wall[nc]) continue;
         const same = nd % 2 ? usedV : usedH, other = nd % 2 ? usedH : usedV;
-        const k = g[s] + 1 + (nd === d ? 0 : 5) + (same[nc] && same[nc] !== group ? 9 : 0) + (other[nc] && other[nc] !== group ? 1.5 : 0) - (same[nc] === group ? 0.6 : 0);
+        const k = g[s] + 1 + (nd === d ? 0 : 5) + (same[nc] && same[nc] !== group ? near : 0) + (other[nc] && other[nc] !== group ? 1.5 : 0) - (same[nc] === group ? 0.6 : 0);
         const ns = nc * 4 + nd;
         if (seen[ns] === run && g[ns] <= k) continue;
         seen[ns] = run; g[ns] = k; from[ns] = s; push(k + h(nc), ns);
@@ -80,7 +94,9 @@ export function createRouter(view) {
     pts.reverse();
     // 兩端對齊卡片邊上的點，並去掉共線的點
     const n = pts.length;
-    if (Math.abs(pts[0].x - pts[1].x) < STEP && pts[0].x !== pts[1].x) { const x = pts[1].x; for (let i = 1; i < n && pts[i].x === x; i++) pts[i].x = pts[0].x; }
+    const loose = !strict || !src.w; // 卡片的出入口本來就在格線上，不必再對齊
+    if (loose && Math.abs(pts[0].x - pts[1].x) < STEP && pts[0].x !== pts[1].x && (!strict || Math.abs(pts[0].y - pts[1].y) > 1)) { const x = pts[1].x; for (let i = 1; i < n && pts[i].x === x; i++) pts[i].x = pts[0].x; }
+    if (strict && loose && Math.abs(pts[0].y - pts[1].y) < STEP && pts[0].y !== pts[1].y && pts[0].x !== pts[1].x) { const y = pts[1].y; for (let i = 1; i < n && pts[i].y === y; i++) pts[i].y = pts[0].y; }
     const clean = pts.filter((p, i) => !i || i === n - 1 || !((pts[i - 1].x === p.x && p.x === pts[i + 1].x) || (pts[i - 1].y === p.y && p.y === pts[i + 1].y)));
     return clean;
   };
