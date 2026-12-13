@@ -1,0 +1,3648 @@
+{
+  "version": 1,
+  "title": "名偵探柯南人物關係圖",
+  "theme": "ink",
+  "families": [
+    {
+      "id": "fanzpz9u",
+      "name": "FBI",
+      "color": "#c46e6e",
+      "box": true,
+      "wide": false
+    },
+    {
+      "id": "f1dmqdef",
+      "name": "MI6",
+      "color": "#a64e4e",
+      "box": true,
+      "wide": true
+    },
+    {
+      "id": "fud7q0uc",
+      "name": "黑暗組織",
+      "color": "#4a4a4a",
+      "box": true,
+      "wide": true
+    },
+    {
+      "id": "fgla0siq",
+      "name": "CIA",
+      "color": "#9b5f5f",
+      "box": true,
+      "wide": false
+    },
+    {
+      "id": "ften3h08",
+      "name": "日本公安",
+      "color": "#b95f5f",
+      "box": true,
+      "wide": true
+    },
+    {
+      "id": "fuwwtdnn",
+      "name": "江古田高中",
+      "color": "#d9883b",
+      "box": true,
+      "wide": true
+    },
+    {
+      "id": "f0fkz2sj",
+      "name": "帝丹高中",
+      "color": "#cf5568",
+      "box": true,
+      "wide": true
+    },
+    {
+      "id": "feo85s08",
+      "name": "帝丹小學",
+      "color": "#2fa3a3",
+      "box": true,
+      "wide": false
+    },
+    {
+      "id": "f1r4feul",
+      "name": "改方學園高中",
+      "color": "#b59a2e",
+      "box": true,
+      "wide": false
+    },
+    {
+      "id": "f9p7jrnh",
+      "name": "府縣警",
+      "color": "#7c879c",
+      "box": true,
+      "wide": true
+    },
+    {
+      "id": "fitg5dp5",
+      "name": "京都泉心高中",
+      "color": "#3d8fd1",
+      "box": true,
+      "wide": false
+    },
+    {
+      "id": "fxumewx1",
+      "name": "警視廳",
+      "color": "#4fa876",
+      "box": true,
+      "wide": true
+    },
+    {
+      "id": "fofbgvxi",
+      "name": "警校組",
+      "color": "#d9883b",
+      "box": true,
+      "wide": true
+    }
+  ],
+  "identities": [
+    {
+      "id": "nbw065hf",
+      "personId": "pcdxgwei",
+      "primary": true,
+      "name": "赤井秀一",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 105,
+      "y": 260,
+      "families": [
+        {
+          "id": "fanzpz9u",
+          "kind": "member"
+        }
+      ],
+      "mx": 126,
+      "my": 281
+    },
+    {
+      "id": "n4w97xvm",
+      "personId": "pcdxgwei",
+      "primary": false,
+      "name": "沖矢昴",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "alias",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 108,
+      "y": 432,
+      "families": []
+    },
+    {
+      "id": "nfmf8bvl",
+      "personId": "pcdxgwei",
+      "primary": false,
+      "name": "黑麥威士忌",
+      "reading": "",
+      "role": "諸星大",
+      "note": "",
+      "kind": "undercover",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -272,
+      "y": 372,
+      "families": [
+        {
+          "id": "fud7q0uc",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "n3jmcim1",
+      "personId": "pkgm72yb",
+      "primary": true,
+      "name": "茱蒂·史坦林",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 554,
+      "y": 260,
+      "families": [
+        {
+          "id": "fanzpz9u",
+          "kind": "member"
+        }
+      ],
+      "mx": 595,
+      "my": 281
+    },
+    {
+      "id": "nmq01f78",
+      "personId": "pax0rwfp",
+      "primary": true,
+      "name": "詹姆斯·布拉克",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 326,
+      "y": 88,
+      "families": [
+        {
+          "id": "fanzpz9u",
+          "kind": "member"
+        }
+      ],
+      "mx": 361,
+      "my": 88
+    },
+    {
+      "id": "n9wrrzbw",
+      "personId": "p1ni0x9e",
+      "primary": true,
+      "name": "安德烈·卡邁爾",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 320,
+      "y": 260,
+      "families": [
+        {
+          "id": "fanzpz9u",
+          "kind": "member"
+        }
+      ],
+      "mx": 362,
+      "my": 281
+    },
+    {
+      "id": "n1qx1i8z",
+      "personId": "pz99pvpd",
+      "primary": true,
+      "name": "瑪麗 • 世良",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 130,
+      "y": -68,
+      "families": [
+        {
+          "id": "f1dmqdef",
+          "kind": "member"
+        }
+      ],
+      "mx": 130,
+      "my": -80
+    },
+    {
+      "id": "n09f7f0r",
+      "personId": "pjolyefh",
+      "primary": true,
+      "name": "赤井務武",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 341,
+      "y": -68,
+      "families": [
+        {
+          "id": "f1dmqdef",
+          "kind": "member"
+        }
+      ],
+      "mx": 341,
+      "my": -80
+    },
+    {
+      "id": "n7rcng2s",
+      "personId": "pzm7kctq",
+      "primary": true,
+      "name": "羽田秀吉",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 341,
+      "y": -226,
+      "families": [],
+      "mx": -101,
+      "my": 300
+    },
+    {
+      "id": "nbltz4g8",
+      "personId": "pwdvfuoq",
+      "primary": true,
+      "name": "世良真純",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 455,
+      "y": 569,
+      "families": [
+        {
+          "id": "f0fkz2sj",
+          "kind": "member"
+        }
+      ],
+      "mx": 823,
+      "my": 148
+    },
+    {
+      "id": "nunndc6v",
+      "personId": "p5mk555d",
+      "primary": true,
+      "name": "宮野厚司",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": true,
+      "x": -384,
+      "y": 191,
+      "families": [
+        {
+          "id": "fud7q0uc",
+          "kind": "member"
+        }
+      ],
+      "mx": 340,
+      "my": 738
+    },
+    {
+      "id": "numry07b",
+      "personId": "pz2xiqnh",
+      "primary": true,
+      "name": "宮野艾蓮娜",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": true,
+      "x": -187,
+      "y": 191,
+      "families": [
+        {
+          "id": "fud7q0uc",
+          "kind": "member"
+        }
+      ],
+      "mx": 538,
+      "my": 738
+    },
+    {
+      "id": "nuus8vqf",
+      "personId": "prumwygg",
+      "primary": true,
+      "name": "宮野明美",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": true,
+      "x": -470,
+      "y": 372,
+      "families": [
+        {
+          "id": "fud7q0uc",
+          "kind": "member"
+        }
+      ],
+      "mx": 462,
+      "my": 932
+    },
+    {
+      "id": "nv8wdrcb",
+      "personId": "pyyyli46",
+      "primary": true,
+      "name": "雪莉",
+      "reading": "",
+      "role": "宮野志保",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -90,
+      "y": 372,
+      "families": [
+        {
+          "id": "fud7q0uc",
+          "kind": "member"
+        }
+      ],
+      "mx": 633,
+      "my": 932
+    },
+    {
+      "id": "nurryvv9",
+      "personId": "p7q18rsp",
+      "primary": false,
+      "name": "基爾",
+      "reading": "",
+      "role": "水無怜奈",
+      "note": "",
+      "kind": "undercover",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -113,
+      "y": -234,
+      "families": [
+        {
+          "id": "fud7q0uc",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "nph19p7i",
+      "personId": "pofqz6qn",
+      "primary": false,
+      "name": "波本",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "undercover",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1196,
+      "y": 372,
+      "families": [
+        {
+          "id": "fud7q0uc",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "nml82w4a",
+      "personId": "p7q18rsp",
+      "primary": true,
+      "name": "本堂瑛海",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -111,
+      "y": -399,
+      "families": [
+        {
+          "id": "fgla0siq",
+          "kind": "member"
+        }
+      ],
+      "mx": 1243,
+      "my": -171
+    },
+    {
+      "id": "nssm3d4l",
+      "personId": "pofqz6qn",
+      "primary": true,
+      "name": "降谷零",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -187,
+      "y": 635,
+      "families": [
+        {
+          "id": "ften3h08",
+          "kind": "member"
+        },
+        {
+          "id": "fofbgvxi",
+          "kind": "member"
+        }
+      ],
+      "mx": 451,
+      "my": 1131
+    },
+    {
+      "id": "nq7z81v5",
+      "personId": "pofqz6qn",
+      "primary": false,
+      "name": "安室透",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "alias",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -187,
+      "y": 763,
+      "families": []
+    },
+    {
+      "id": "n5tufidd",
+      "personId": "phakw47q",
+      "primary": false,
+      "name": "蘇格蘭威士忌",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "undercover",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": true,
+      "x": -299,
+      "y": -234,
+      "families": [
+        {
+          "id": "fud7q0uc",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "nf0za883",
+      "personId": "phakw47q",
+      "primary": true,
+      "name": "諸伏景光",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": true,
+      "x": -13,
+      "y": 635,
+      "families": [
+        {
+          "id": "ften3h08",
+          "kind": "member"
+        },
+        {
+          "id": "fofbgvxi",
+          "kind": "member"
+        }
+      ],
+      "mx": 625,
+      "my": 1131
+    },
+    {
+      "id": "nl6c3gp5",
+      "personId": "pvxtebe3",
+      "primary": true,
+      "name": "伊森·本堂",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": true,
+      "x": -111,
+      "y": -571,
+      "families": [
+        {
+          "id": "fgla0siq",
+          "kind": "member"
+        },
+        {
+          "id": "fud7q0uc",
+          "kind": "member"
+        }
+      ],
+      "mx": 1243,
+      "my": -356
+    },
+    {
+      "id": "nbh9msl5",
+      "personId": "pl16f088",
+      "primary": true,
+      "name": "本堂瑛祐",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 633,
+      "y": 569,
+      "families": [
+        {
+          "id": "f0fkz2sj",
+          "kind": "member"
+        }
+      ],
+      "mx": 1001,
+      "my": 148
+    },
+    {
+      "id": "ne8rzjcq",
+      "personId": "ppihepdp",
+      "primary": true,
+      "name": "烏丸蓮耶",
+      "reading": "",
+      "role": "那位大人",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -912,
+      "y": -8,
+      "families": [
+        {
+          "id": "fud7q0uc",
+          "kind": "member"
+        }
+      ],
+      "mx": 15,
+      "my": 467
+    },
+    {
+      "id": "n7pwieea",
+      "personId": "pes73q8h",
+      "primary": true,
+      "name": "蘭姆",
+      "reading": "",
+      "role": "第二號人物",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1073,
+      "y": 182,
+      "families": [
+        {
+          "id": "fud7q0uc",
+          "kind": "member"
+        }
+      ],
+      "mx": 12,
+      "my": 670
+    },
+    {
+      "id": "naofwx63",
+      "personId": "pes73q8h",
+      "primary": false,
+      "name": "脇田兼則",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "alias",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1025,
+      "y": 372,
+      "families": []
+    },
+    {
+      "id": "nh1yqea2",
+      "personId": "ppmh4k4v",
+      "primary": true,
+      "name": "琴酒",
+      "reading": "",
+      "role": "黑澤陣",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -750,
+      "y": 182,
+      "families": [
+        {
+          "id": "fud7q0uc",
+          "kind": "member"
+        }
+      ],
+      "mx": -144,
+      "my": 670
+    },
+    {
+      "id": "nz0dma1t",
+      "personId": "p0g21qci",
+      "primary": true,
+      "name": "苦艾酒",
+      "reading": "",
+      "role": "克莉絲·溫亞德",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -912,
+      "y": 182,
+      "families": [
+        {
+          "id": "fud7q0uc",
+          "kind": "member"
+        }
+      ],
+      "mx": 176,
+      "my": 670
+    },
+    {
+      "id": "napu5may",
+      "personId": "p0g21qci",
+      "primary": false,
+      "name": "莎朗·溫亞德",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "alias",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -821,
+      "y": 372,
+      "families": []
+    },
+    {
+      "id": "nb4r5077",
+      "personId": "po19pdnw",
+      "primary": true,
+      "name": "伏特加",
+      "reading": "",
+      "role": "魚塚三郎",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -629,
+      "y": 372,
+      "families": [
+        {
+          "id": "fud7q0uc",
+          "kind": "member"
+        }
+      ],
+      "mx": -132,
+      "my": 872
+    },
+    {
+      "id": "no3y5vxh",
+      "personId": "pzma6tn8",
+      "primary": true,
+      "name": "香堤",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -485,
+      "y": -234,
+      "families": [
+        {
+          "id": "fud7q0uc",
+          "kind": "member"
+        }
+      ],
+      "mx": 325,
+      "my": 467
+    },
+    {
+      "id": "ncmxxk3h",
+      "personId": "p86sg86f",
+      "primary": true,
+      "name": "柯倫",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -477,
+      "y": -80,
+      "families": [
+        {
+          "id": "fud7q0uc",
+          "kind": "member"
+        }
+      ],
+      "mx": 473,
+      "my": 467
+    },
+    {
+      "id": "nmzustr8",
+      "personId": "pti5u3yf",
+      "primary": true,
+      "name": "匹斯可",
+      "reading": "",
+      "role": "枡山憲三",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": true,
+      "x": -325,
+      "y": -80,
+      "families": [
+        {
+          "id": "fud7q0uc",
+          "kind": "member"
+        }
+      ],
+      "mx": 624,
+      "my": 467
+    },
+    {
+      "id": "ntaff946",
+      "personId": "pnop1jj7",
+      "primary": true,
+      "name": "蘋果白蘭地",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": true,
+      "x": -147,
+      "y": -80,
+      "families": [
+        {
+          "id": "fud7q0uc",
+          "kind": "member"
+        }
+      ],
+      "mx": 399,
+      "my": 612
+    },
+    {
+      "id": "n79je7eq",
+      "personId": "ppz3p3jx",
+      "primary": true,
+      "name": "龍舌蘭",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": true,
+      "x": -299,
+      "y": 65,
+      "families": [
+        {
+          "id": "fud7q0uc",
+          "kind": "member"
+        }
+      ],
+      "mx": 577,
+      "my": 612
+    },
+    {
+      "id": "n1l5e4pz",
+      "personId": "pf7xmx0c",
+      "primary": true,
+      "name": "工藤優作",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 745,
+      "y": -70,
+      "families": [],
+      "mx": 819,
+      "my": -160
+    },
+    {
+      "id": "nekogjl7",
+      "personId": "p90mjpmq",
+      "primary": true,
+      "name": "工藤有希子",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 943,
+      "y": -70,
+      "families": [],
+      "mx": 1017,
+      "my": -160
+    },
+    {
+      "id": "ng4rqe5n",
+      "personId": "p5i3qmor",
+      "primary": true,
+      "name": "工藤新一",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 469,
+      "y": 443,
+      "families": [
+        {
+          "id": "f0fkz2sj",
+          "kind": "member"
+        }
+      ],
+      "mx": 823,
+      "my": 10
+    },
+    {
+      "id": "nzwlwl9v",
+      "personId": "p5i3qmor",
+      "primary": false,
+      "name": "江戶川柯南",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "transformed",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 717,
+      "y": -224,
+      "families": [
+        {
+          "id": "feo85s08",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "nto7f31w",
+      "personId": "pyyyli46",
+      "primary": false,
+      "name": "灰原哀",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "transformed",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 535,
+      "y": -224,
+      "families": [
+        {
+          "id": "feo85s08",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "nz5dm8s8",
+      "personId": "ptcjl9j3",
+      "primary": true,
+      "name": "羽田康晴",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 155,
+      "y": -398,
+      "families": [],
+      "mx": -287,
+      "my": 128
+    },
+    {
+      "id": "ntwuh98b",
+      "personId": "pfqhimc2",
+      "primary": true,
+      "name": "羽田市代",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 341,
+      "y": -398,
+      "families": [],
+      "mx": -101,
+      "my": 128
+    },
+    {
+      "id": "n183m6ia",
+      "personId": "plsh0ebr",
+      "primary": true,
+      "name": "羽田浩司",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": true,
+      "x": 155,
+      "y": -226,
+      "families": [],
+      "mx": -287,
+      "my": 300
+    },
+    {
+      "id": "n81f223h",
+      "personId": "p1y3gzbs",
+      "primary": true,
+      "name": "毛利小五郎",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 790,
+      "y": 91,
+      "families": [],
+      "mx": 854,
+      "my": -321
+    },
+    {
+      "id": "no2c9h0h",
+      "personId": "p7lc2j5p",
+      "primary": true,
+      "name": "妃英理",
+      "reading": "",
+      "role": "律師",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 976,
+      "y": 91,
+      "families": [],
+      "mx": 1040,
+      "my": -321
+    },
+    {
+      "id": "nrwqlzth",
+      "personId": "p2pkzltj",
+      "primary": true,
+      "name": "毛利蘭",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 644,
+      "y": 443,
+      "families": [
+        {
+          "id": "f0fkz2sj",
+          "kind": "member"
+        }
+      ],
+      "mx": 998,
+      "my": 10
+    },
+    {
+      "id": "n049zzd8",
+      "personId": "pslx73ev",
+      "primary": true,
+      "name": "鈴木史郎",
+      "reading": "",
+      "role": "鈴木財團董事長",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1290,
+      "y": -221,
+      "families": [],
+      "mx": 1457,
+      "my": -359
+    },
+    {
+      "id": "no3d6nm4",
+      "personId": "piladsra",
+      "primary": true,
+      "name": "鈴木朋子",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1476,
+      "y": -221,
+      "families": [],
+      "mx": 1643,
+      "my": -359
+    },
+    {
+      "id": "n98rk2ee",
+      "personId": "p97x67a8",
+      "primary": true,
+      "name": "鈴木綾子",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1568,
+      "y": -31,
+      "families": [],
+      "mx": 1735,
+      "my": -169
+    },
+    {
+      "id": "n89tkzkh",
+      "personId": "pctejdz7",
+      "primary": true,
+      "name": "鈴木園子",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 803,
+      "y": 452,
+      "families": [
+        {
+          "id": "f0fkz2sj",
+          "kind": "member"
+        }
+      ],
+      "mx": 1156,
+      "my": 13
+    },
+    {
+      "id": "nadsz549",
+      "personId": "pmz6dmrp",
+      "primary": true,
+      "name": "富澤雄三",
+      "reading": "",
+      "role": "富澤財團三公子",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1754,
+      "y": -31,
+      "families": [],
+      "mx": 1921,
+      "my": -169
+    },
+    {
+      "id": "n24rf47e",
+      "personId": "pekqurjr",
+      "primary": true,
+      "name": "鈴木次郎吉",
+      "reading": "",
+      "role": "鈴木財團顧問",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1674,
+      "y": -221,
+      "families": [],
+      "mx": 1841,
+      "my": -359
+    },
+    {
+      "id": "nwp330ju",
+      "personId": "pjzg8rjw",
+      "primary": true,
+      "name": "黑羽盜一",
+      "reading": "",
+      "role": "第一代「怪盜基德」",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1689,
+      "y": 211,
+      "families": [],
+      "mx": 1533,
+      "my": 1
+    },
+    {
+      "id": "nlwsj1u7",
+      "personId": "pesw2ejm",
+      "primary": true,
+      "name": "黑羽千影",
+      "reading": "",
+      "role": "「怪盜淑女」",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1880,
+      "y": 211,
+      "families": [],
+      "mx": 1724,
+      "my": 1
+    },
+    {
+      "id": "nghmp9ca",
+      "personId": "ph3pp1tm",
+      "primary": true,
+      "name": "黑羽快斗",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1852,
+      "y": 378,
+      "families": [
+        {
+          "id": "fuwwtdnn",
+          "kind": "member"
+        }
+      ],
+      "mx": 1299,
+      "my": 471
+    },
+    {
+      "id": "nd9y0bz7",
+      "personId": "ph3pp1tm",
+      "primary": false,
+      "name": "怪盜基德",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "alias",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1852,
+      "y": 506,
+      "families": []
+    },
+    {
+      "id": "nqtcor0k",
+      "personId": "pt56t5ty",
+      "primary": true,
+      "name": "中森銀三",
+      "reading": "",
+      "role": "警視廳搜查二課警部",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1186,
+      "y": 726,
+      "families": [
+        {
+          "id": "fxumewx1",
+          "kind": "member"
+        }
+      ],
+      "mx": 1678,
+      "my": 871
+    },
+    {
+      "id": "nlrrfdyj",
+      "personId": "p52rv45u",
+      "primary": true,
+      "name": "中森碧子",
+      "reading": "",
+      "role": "檢察官",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 995,
+      "y": 726,
+      "families": [],
+      "mx": 1487,
+      "my": 871
+    },
+    {
+      "id": "ncm0up2a",
+      "personId": "pti930sm",
+      "primary": true,
+      "name": "中森青子",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 2038,
+      "y": 378,
+      "families": [
+        {
+          "id": "fuwwtdnn",
+          "kind": "member"
+        }
+      ],
+      "mx": 1113,
+      "my": 471
+    },
+    {
+      "id": "ngbnoxjc",
+      "personId": "pmsgrgf4",
+      "primary": true,
+      "name": "寺井黃之助",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 2045,
+      "y": 506,
+      "families": [],
+      "mx": 1299,
+      "my": 611
+    },
+    {
+      "id": "nzlk54pd",
+      "personId": "p5b8y5jv",
+      "primary": true,
+      "name": "白馬探",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1677,
+      "y": 378,
+      "families": [
+        {
+          "id": "fuwwtdnn",
+          "kind": "member"
+        }
+      ],
+      "mx": 1474,
+      "my": 471
+    },
+    {
+      "id": "nhasgkyg",
+      "personId": "pc53o6dn",
+      "primary": true,
+      "name": "小泉紅子",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 2224,
+      "y": 378,
+      "families": [
+        {
+          "id": "fuwwtdnn",
+          "kind": "member"
+        }
+      ],
+      "mx": 927,
+      "my": 471
+    },
+    {
+      "id": "n0odfzw5",
+      "personId": "pklvu3jv",
+      "primary": true,
+      "name": "瑞秋·淺香",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 533,
+      "y": -68,
+      "families": [
+        {
+          "id": "f1dmqdef",
+          "kind": "member"
+        }
+      ],
+      "mx": 533,
+      "my": -80
+    },
+    {
+      "id": "nposu4z0",
+      "personId": "pyosftuw",
+      "primary": true,
+      "name": "小林澄子",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1084,
+      "y": -224,
+      "families": [
+        {
+          "id": "feo85s08",
+          "kind": "member"
+        }
+      ],
+      "mx": 1284,
+      "my": 891
+    },
+    {
+      "id": "nwfmw3tl",
+      "personId": "pklvu3jv",
+      "primary": false,
+      "name": "若狹留美",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "alias",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 717,
+      "y": -360,
+      "families": [
+        {
+          "id": "feo85s08",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "n5sncfpc",
+      "personId": "pbvgo7su",
+      "primary": true,
+      "name": "服部平藏",
+      "reading": "",
+      "role": "大阪府警本部長",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -255,
+      "y": 1121,
+      "families": [
+        {
+          "id": "f9p7jrnh",
+          "kind": "member"
+        }
+      ],
+      "mx": 1842,
+      "my": 1543
+    },
+    {
+      "id": "nwb17yze",
+      "personId": "pq48bcl2",
+      "primary": true,
+      "name": "服部靜華",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -441,
+      "y": 1121,
+      "families": [],
+      "mx": 2028,
+      "my": 1543
+    },
+    {
+      "id": "n78wz2x6",
+      "personId": "pmv1g7nq",
+      "primary": true,
+      "name": "服部平次",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -686,
+      "y": 1440,
+      "families": [
+        {
+          "id": "f1r4feul",
+          "kind": "member"
+        }
+      ],
+      "mx": 2086,
+      "my": 1886
+    },
+    {
+      "id": "nym9jxnu",
+      "personId": "p331vxxa",
+      "primary": true,
+      "name": "遠山和葉",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -500,
+      "y": 1440,
+      "families": [
+        {
+          "id": "f1r4feul",
+          "kind": "member"
+        }
+      ],
+      "mx": 2272,
+      "my": 1886
+    },
+    {
+      "id": "ntw7t67g",
+      "personId": "pmk9cy5h",
+      "primary": true,
+      "name": "遠山銀司郎",
+      "reading": "",
+      "role": "大阪府警刑事部長",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -269,
+      "y": 1265,
+      "families": [
+        {
+          "id": "f9p7jrnh",
+          "kind": "member"
+        }
+      ],
+      "mx": 1856,
+      "my": 1687
+    },
+    {
+      "id": "ngylpoxd",
+      "personId": "phee45e6",
+      "primary": true,
+      "name": "遠山櫻",
+      "reading": "",
+      "role": "前大阪府警槍械對策部隊",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -483,
+      "y": 1265,
+      "families": [],
+      "mx": 2070,
+      "my": 1687
+    },
+    {
+      "id": "ngqha4zr",
+      "personId": "pfkbcpk1",
+      "primary": true,
+      "name": "大瀧悟郎",
+      "reading": "",
+      "role": "大阪府警總部刑事部刑警",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -272,
+      "y": 1455,
+      "families": [
+        {
+          "id": "f9p7jrnh",
+          "kind": "member"
+        }
+      ],
+      "mx": 1859,
+      "my": 1877
+    },
+    {
+      "id": "ng4kidjt",
+      "personId": "pjlxkm2p",
+      "primary": true,
+      "name": "大岡紅葉",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -878,
+      "y": 1278,
+      "families": [
+        {
+          "id": "fitg5dp5",
+          "kind": "member"
+        }
+      ],
+      "mx": 2464,
+      "my": 1708
+    },
+    {
+      "id": "nj8qo3r4",
+      "personId": "pd5xp3ff",
+      "primary": true,
+      "name": "伊織無我",
+      "reading": "",
+      "role": "大岡紅葉的管家",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -878,
+      "y": 1459,
+      "families": [],
+      "mx": 2464,
+      "my": 1889
+    },
+    {
+      "id": "ns5dfzgj",
+      "personId": "pgzmg302",
+      "primary": true,
+      "name": "沖田總司",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -692,
+      "y": 1278,
+      "families": [
+        {
+          "id": "fitg5dp5",
+          "kind": "member"
+        }
+      ],
+      "mx": 2650,
+      "my": 1708
+    },
+    {
+      "id": "nnuf2gsc",
+      "personId": "pc4uwjq4",
+      "primary": true,
+      "name": "京極真",
+      "reading": "",
+      "role": "杯戶高中三年級生",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 988,
+      "y": 452,
+      "families": [],
+      "mx": 1341,
+      "my": 13
+    },
+    {
+      "id": "n3n1p0c1",
+      "personId": "pkh3qj9g",
+      "primary": true,
+      "name": "阿笠博士",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 535,
+      "y": -396,
+      "families": [],
+      "mx": 735,
+      "my": 738
+    },
+    {
+      "id": "nlkucik2",
+      "personId": "prtyvokw",
+      "primary": true,
+      "name": "小嶋元太",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1073,
+      "y": -360,
+      "families": [
+        {
+          "id": "feo85s08",
+          "kind": "member"
+        }
+      ],
+      "mx": 1284,
+      "my": 755
+    },
+    {
+      "id": "n3as584d",
+      "personId": "povc8h24",
+      "primary": true,
+      "name": "圓谷光彥",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 906,
+      "y": -224,
+      "families": [
+        {
+          "id": "feo85s08",
+          "kind": "member"
+        }
+      ],
+      "mx": 1106,
+      "my": 891
+    },
+    {
+      "id": "nlryagd8",
+      "personId": "pbeqhz2m",
+      "primary": true,
+      "name": "吉田步美",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 895,
+      "y": -360,
+      "families": [
+        {
+          "id": "feo85s08",
+          "kind": "member"
+        }
+      ],
+      "mx": 1106,
+      "my": 755
+    },
+    {
+      "id": "ndruclmq",
+      "personId": "pli4gp1o",
+      "primary": true,
+      "name": "白馬警視總監",
+      "reading": "",
+      "role": "",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1287,
+      "y": 165,
+      "families": [
+        {
+          "id": "fxumewx1",
+          "kind": "member"
+        }
+      ],
+      "mx": 1779,
+      "my": 310
+    },
+    {
+      "id": "njlrnfip",
+      "personId": "pn2zir0y",
+      "primary": true,
+      "name": "小田切敏郎",
+      "reading": "",
+      "role": "警視廳刑事部部長",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1287,
+      "y": 346,
+      "families": [
+        {
+          "id": "fxumewx1",
+          "kind": "member"
+        }
+      ],
+      "mx": 1779,
+      "my": 491
+    },
+    {
+      "id": "npsuh2ug",
+      "personId": "p9s6e9mw",
+      "primary": true,
+      "name": "松本清長",
+      "reading": "",
+      "role": "搜查一課課長",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1395,
+      "y": 536,
+      "families": [
+        {
+          "id": "fxumewx1",
+          "kind": "member"
+        }
+      ],
+      "mx": 1887,
+      "my": 681
+    },
+    {
+      "id": "nuzrlxfx",
+      "personId": "p62i618k",
+      "primary": true,
+      "name": "黑田兵衛",
+      "reading": "",
+      "role": "搜查一課管理官",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1450,
+      "y": 726,
+      "families": [
+        {
+          "id": "fxumewx1",
+          "kind": "member"
+        }
+      ],
+      "mx": 1942,
+      "my": 871
+    },
+    {
+      "id": "npxh8303",
+      "personId": "p0gbtp0j",
+      "primary": true,
+      "name": "目暮十三",
+      "reading": "",
+      "role": "強行犯搜查三系系長",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1515,
+      "y": 916,
+      "families": [
+        {
+          "id": "fxumewx1",
+          "kind": "member"
+        }
+      ],
+      "mx": 2007,
+      "my": 1061
+    },
+    {
+      "id": "ndhd1smi",
+      "personId": "ph315d5s",
+      "primary": true,
+      "name": "白鳥任三郎",
+      "reading": "",
+      "role": "強行犯搜查三系刑事",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 2121,
+      "y": 1106,
+      "families": [
+        {
+          "id": "fxumewx1",
+          "kind": "member"
+        }
+      ],
+      "mx": 2613,
+      "my": 1251
+    },
+    {
+      "id": "nfycbaqi",
+      "personId": "pfchz8m0",
+      "primary": true,
+      "name": "佐藤美和子",
+      "reading": "",
+      "role": "強行犯搜查三系警部補",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1912,
+      "y": 1106,
+      "families": [
+        {
+          "id": "fxumewx1",
+          "kind": "member"
+        }
+      ],
+      "mx": 2404,
+      "my": 1251
+    },
+    {
+      "id": "n2a7hcbz",
+      "personId": "ppjjwfy7",
+      "primary": true,
+      "name": "高木涉",
+      "reading": "",
+      "role": "強行犯搜查三系刑警",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1710,
+      "y": 1106,
+      "families": [
+        {
+          "id": "fxumewx1",
+          "kind": "member"
+        }
+      ],
+      "mx": 2202,
+      "my": 1251
+    },
+    {
+      "id": "n1kc2kbb",
+      "personId": "pjvsak1y",
+      "primary": true,
+      "name": "千葉和伸",
+      "reading": "",
+      "role": "強行犯搜查三系鑑識刑警",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1502,
+      "y": 1106,
+      "families": [
+        {
+          "id": "fxumewx1",
+          "kind": "member"
+        }
+      ],
+      "mx": 1994,
+      "my": 1251
+    },
+    {
+      "id": "nuukvqrj",
+      "personId": "pw0kh4nk",
+      "primary": true,
+      "name": "茶木神太郎",
+      "reading": "",
+      "role": "搜查二課警視",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1197,
+      "y": 536,
+      "families": [
+        {
+          "id": "fxumewx1",
+          "kind": "member"
+        }
+      ],
+      "mx": 1689,
+      "my": 681
+    },
+    {
+      "id": "nhamprun",
+      "personId": "p3lv75i5",
+      "primary": true,
+      "name": "宮本由美",
+      "reading": "",
+      "role": "交通部交通執行課女警",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 704,
+      "y": 952,
+      "families": [
+        {
+          "id": "fxumewx1",
+          "kind": "member"
+        }
+      ],
+      "mx": 1196,
+      "my": 1097
+    },
+    {
+      "id": "nyyryzls",
+      "personId": "p9uj5v4c",
+      "primary": true,
+      "name": "三池苗子",
+      "reading": "",
+      "role": "交通部交通執行課女警",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1288,
+      "y": 1106,
+      "families": [
+        {
+          "id": "fxumewx1",
+          "kind": "member"
+        }
+      ],
+      "mx": 1780,
+      "my": 1251
+    },
+    {
+      "id": "n6wz2lfy",
+      "personId": "pnblm4z7",
+      "primary": true,
+      "name": "風見裕也",
+      "reading": "",
+      "role": "公安部所屬公安",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 515,
+      "y": 952,
+      "families": [
+        {
+          "id": "fxumewx1",
+          "kind": "member"
+        }
+      ],
+      "mx": 1007,
+      "my": 1097
+    },
+    {
+      "id": "ne5casne",
+      "personId": "pto6rgjj",
+      "primary": true,
+      "name": "松田陣平",
+      "reading": "",
+      "role": "強行犯搜查三系刑警",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": true,
+      "x": 1086,
+      "y": 1106,
+      "families": [
+        {
+          "id": "fxumewx1",
+          "kind": "member"
+        },
+        {
+          "id": "fofbgvxi",
+          "kind": "member"
+        }
+      ],
+      "mx": 1578,
+      "my": 1251
+    },
+    {
+      "id": "nkhocjhe",
+      "personId": "pqou3y4o",
+      "primary": true,
+      "name": "萩原研二",
+      "reading": "",
+      "role": "警備部機動部隊拆彈組",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": true,
+      "x": 615,
+      "y": 1106,
+      "families": [
+        {
+          "id": "fxumewx1",
+          "kind": "member"
+        },
+        {
+          "id": "fofbgvxi",
+          "kind": "member"
+        }
+      ],
+      "mx": 1107,
+      "my": 1251
+    },
+    {
+      "id": "ng4bjy2v",
+      "personId": "pgub4fr0",
+      "primary": true,
+      "name": "橫溝參悟",
+      "reading": "",
+      "role": "靜岡縣警察刑事部捜査一課刑警",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -14,
+      "y": 1455,
+      "families": [
+        {
+          "id": "f9p7jrnh",
+          "kind": "member"
+        }
+      ],
+      "mx": 1601,
+      "my": 1877
+    },
+    {
+      "id": "nn7o8sm2",
+      "personId": "p0sotbbi",
+      "primary": true,
+      "name": "橫溝重悟",
+      "reading": "",
+      "role": "神奈川縣警察刑事部捜査一課刑警",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -44,
+      "y": 1301,
+      "families": [
+        {
+          "id": "f9p7jrnh",
+          "kind": "member"
+        }
+      ],
+      "mx": 1595,
+      "my": 1723
+    },
+    {
+      "id": "n0xdztxl",
+      "personId": "p6e2d3z9",
+      "primary": true,
+      "name": "大和敢助",
+      "reading": "",
+      "role": "長野縣警刑事部捜査一課刑警",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 188,
+      "y": 1003,
+      "families": [
+        {
+          "id": "f9p7jrnh",
+          "kind": "member"
+        }
+      ],
+      "mx": 1399,
+      "my": 1425
+    },
+    {
+      "id": "na14wahw",
+      "personId": "p0d7p5db",
+      "primary": true,
+      "name": "上原由衣",
+      "reading": "",
+      "role": "長野縣警刑事部捜査一課刑警",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -56,
+      "y": 1003,
+      "families": [
+        {
+          "id": "f9p7jrnh",
+          "kind": "member"
+        }
+      ],
+      "mx": 1643,
+      "my": 1425
+    },
+    {
+      "id": "nrx3r6i6",
+      "personId": "p5kflkpw",
+      "primary": true,
+      "name": "諸伏高明",
+      "reading": "",
+      "role": "長野縣警刑事部捜査一課刑警",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 234,
+      "y": 1147,
+      "families": [
+        {
+          "id": "f9p7jrnh",
+          "kind": "member"
+        }
+      ],
+      "mx": 1347,
+      "my": 1723
+    },
+    {
+      "id": "nfob61c6",
+      "personId": "pcl7yr65",
+      "primary": true,
+      "name": "山村操",
+      "reading": "",
+      "role": "群馬縣警察刑事部捜査一課刑警",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -8,
+      "y": 1147,
+      "families": [
+        {
+          "id": "f9p7jrnh",
+          "kind": "member"
+        }
+      ],
+      "mx": 1353,
+      "my": 1877
+    },
+    {
+      "id": "nxv0vrhj",
+      "personId": "pdor8dzd",
+      "primary": true,
+      "name": "萩原千速",
+      "reading": "",
+      "role": "神奈川縣警察交通部第三交通機動隊小隊長",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 240,
+      "y": 1301,
+      "families": [
+        {
+          "id": "f9p7jrnh",
+          "kind": "member"
+        }
+      ],
+      "mx": 1353,
+      "my": 1569
+    },
+    {
+      "id": "n4rqrbx6",
+      "personId": "ps6o2ut3",
+      "primary": true,
+      "name": "綾小路文麿",
+      "reading": "",
+      "role": "京都府警察刑事部捜査一課刑警",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 234,
+      "y": 1455,
+      "families": [
+        {
+          "id": "f9p7jrnh",
+          "kind": "member"
+        }
+      ],
+      "mx": 1631,
+      "my": 1569
+    },
+    {
+      "id": "nnc3yhby",
+      "personId": "p7fizspz",
+      "primary": true,
+      "name": "伊達航",
+      "reading": "",
+      "role": "強行犯搜查三系刑警",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 890,
+      "y": 1106,
+      "families": [
+        {
+          "id": "fxumewx1",
+          "kind": "member"
+        },
+        {
+          "id": "fofbgvxi",
+          "kind": "member"
+        }
+      ],
+      "mx": 1382,
+      "my": 1251
+    },
+    {
+      "id": "nh0n3p3a",
+      "personId": "p4ax20qa",
+      "primary": true,
+      "name": "榎本梓",
+      "reading": "",
+      "role": "波洛咖啡廳店員",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -24,
+      "y": 772,
+      "families": [],
+      "mx": 804,
+      "my": 1131
+    },
+    {
+      "id": "ndm4oucl",
+      "personId": "p013yirj",
+      "primary": true,
+      "name": "目暮綠",
+      "reading": "",
+      "role": "目暮的妻子",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1335,
+      "y": 916,
+      "families": [],
+      "mx": 1827,
+      "my": 1061
+    },
+    {
+      "id": "nzaens7v",
+      "personId": "pjoxb5hw",
+      "primary": true,
+      "name": "新出智明",
+      "reading": "",
+      "role": "醫師・前校醫",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 544,
+      "y": 714,
+      "families": [
+        {
+          "id": "f0fkz2sj",
+          "kind": "member"
+        }
+      ],
+      "mx": 912,
+      "my": 293
+    }
+  ],
+  "unions": [
+    {
+      "id": "u90fvvtt",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "n1qx1i8z",
+        "n09f7f0r"
+      ],
+      "children": [
+        {
+          "id": "n7rcng2s",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "nbltz4g8",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "nbw065hf",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u7w9c8fm",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "nunndc6v",
+        "numry07b"
+      ],
+      "children": [
+        {
+          "id": "nuus8vqf",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "nv8wdrcb",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "ud3ifcte",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "nl6c3gp5"
+      ],
+      "children": [
+        {
+          "id": "nml82w4a",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "nbh9msl5",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "ut63xh6k",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "n1l5e4pz",
+        "nekogjl7"
+      ],
+      "children": [
+        {
+          "id": "ng4rqe5n",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "ulwyiz9s",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "nz5dm8s8",
+        "ntwuh98b"
+      ],
+      "children": [
+        {
+          "id": "n183m6ia",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "n7rcng2s",
+          "kind": "adopted",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "uxqrj3hn",
+      "kind": "divorced",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "n81f223h",
+        "no2c9h0h"
+      ],
+      "children": [
+        {
+          "id": "nrwqlzth",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "uh93bg1e",
+      "kind": "lovers",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "nrwqlzth",
+        "ng4rqe5n"
+      ],
+      "children": []
+    },
+    {
+      "id": "uvaw81ky",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "n049zzd8",
+        "no3d6nm4"
+      ],
+      "children": [
+        {
+          "id": "n98rk2ee",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "n89tkzkh",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u2p1mjm2",
+      "kind": "engaged",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "n98rk2ee",
+        "nadsz549"
+      ],
+      "children": []
+    },
+    {
+      "id": "u21j6vif",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "nwp330ju",
+        "nlwsj1u7"
+      ],
+      "children": [
+        {
+          "id": "nghmp9ca",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "uqlyg3g0",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "nqtcor0k",
+        "nlrrfdyj"
+      ],
+      "children": [
+        {
+          "id": "ncm0up2a",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "unqz6zgj",
+      "kind": "lovers",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "ncm0up2a",
+        "nghmp9ca"
+      ],
+      "children": []
+    },
+    {
+      "id": "u42jqitx",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "n5sncfpc",
+        "nwb17yze"
+      ],
+      "children": [
+        {
+          "id": "n78wz2x6",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "uz9k6ayp",
+      "kind": "lovers",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "n78wz2x6",
+        "nym9jxnu"
+      ],
+      "children": []
+    },
+    {
+      "id": "uveq9udf",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "ntw7t67g",
+        "ngylpoxd"
+      ],
+      "children": [
+        {
+          "id": "nym9jxnu",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "uhypmjyl",
+      "kind": "lovers",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "nfmf8bvl",
+        "nuus8vqf"
+      ],
+      "children": []
+    },
+    {
+      "id": "utj498x3",
+      "kind": "lovers",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "nnuf2gsc",
+        "n89tkzkh"
+      ],
+      "children": []
+    },
+    {
+      "id": "upfsiett",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "n3n1p0c1"
+      ],
+      "children": [
+        {
+          "id": "nto7f31w",
+          "kind": "nominal",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u5pkwq4n",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "ndruclmq"
+      ],
+      "children": [
+        {
+          "id": "nzlk54pd",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "uwg6o16l",
+      "kind": "lovers",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "ndhd1smi",
+        "nposu4z0"
+      ],
+      "children": []
+    },
+    {
+      "id": "u2r2ad6q",
+      "kind": "lovers",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "n0odfzw5",
+        "n183m6ia"
+      ],
+      "children": []
+    },
+    {
+      "id": "uf2jt92z",
+      "kind": "lovers",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "nfycbaqi",
+        "n2a7hcbz"
+      ],
+      "children": []
+    },
+    {
+      "id": "ua7mi8l2",
+      "kind": "lovers",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "nhamprun",
+        "n7rcng2s"
+      ],
+      "children": []
+    },
+    {
+      "id": "uaij01zj",
+      "kind": "lovers",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "nyyryzls",
+        "n1kc2kbb"
+      ],
+      "children": []
+    },
+    {
+      "id": "uf5jgkpg",
+      "kind": "lovers",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "na14wahw",
+        "n0xdztxl"
+      ],
+      "children": []
+    },
+    {
+      "id": "u1wc7kua",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "npxh8303",
+        "ndm4oucl"
+      ],
+      "children": []
+    }
+  ],
+  "relations": [
+    {
+      "id": "r5sak5nk",
+      "from": "nbw065hf",
+      "to": "nmq01f78",
+      "kind": "boss",
+      "label": "",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "rv5ocpon",
+      "from": "n9wrrzbw",
+      "to": "nmq01f78",
+      "kind": "boss",
+      "label": "",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "rixjrlz6",
+      "from": "n3jmcim1",
+      "to": "nmq01f78",
+      "kind": "boss",
+      "label": "",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r4eiaodc",
+      "from": "numry07b",
+      "to": "n1qx1i8z",
+      "kind": "kin",
+      "label": "姊妹",
+      "arrow": "both",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r1eu3sat",
+      "from": "n049zzd8",
+      "to": "n24rf47e",
+      "kind": "kin",
+      "label": "兄弟",
+      "arrow": "both",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r1tuw05r",
+      "from": "no2c9h0h",
+      "to": "nekogjl7",
+      "kind": "bond",
+      "label": "朋友",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "rnc8v2bf",
+      "from": "nekogjl7",
+      "to": "napu5may",
+      "kind": "bond",
+      "label": "朋友",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "rc96xist",
+      "from": "nwp330ju",
+      "to": "n1l5e4pz",
+      "kind": "kin",
+      "label": "雙胞胎兄弟",
+      "arrow": "both",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "rw8ummgd",
+      "from": "nq7z81v5",
+      "to": "n81f223h",
+      "kind": "duty",
+      "label": "師徒",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "radwl6fp",
+      "from": "naofwx63",
+      "to": "n81f223h",
+      "kind": "duty",
+      "label": "師徒",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "rftd9cup",
+      "from": "ntw7t67g",
+      "to": "n5sncfpc",
+      "kind": "boss",
+      "label": "",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "rllke1ws",
+      "from": "ngqha4zr",
+      "to": "ntw7t67g",
+      "kind": "boss",
+      "label": "",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "rho9hfki",
+      "from": "nj8qo3r4",
+      "to": "ng4kidjt",
+      "kind": "boss",
+      "label": "",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r383o409",
+      "from": "ng4kidjt",
+      "to": "n78wz2x6",
+      "kind": "love",
+      "label": "",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r9mnqo25",
+      "from": "nto7f31w",
+      "to": "nzwlwl9v",
+      "kind": "love",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r6s9qcv0",
+      "from": "nhasgkyg",
+      "to": "nghmp9ca",
+      "kind": "love",
+      "label": "",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r6td2re8",
+      "from": "nzlk54pd",
+      "to": "nhasgkyg",
+      "kind": "love",
+      "label": "",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r2zfkqle",
+      "from": "ns5dfzgj",
+      "to": "n78wz2x6",
+      "kind": "hate",
+      "label": "宿敵",
+      "arrow": "both",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r9ohp1k4",
+      "from": "nzwlwl9v",
+      "to": "nd9y0bz7",
+      "kind": "hate",
+      "label": "宿敵",
+      "arrow": "both",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "rpkgv5fm",
+      "from": "ngbnoxjc",
+      "to": "nd9y0bz7",
+      "kind": "duty",
+      "label": "助手",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "rl77g3yu",
+      "from": "n3n1p0c1",
+      "to": "n1l5e4pz",
+      "kind": "bond",
+      "label": "朋友",
+      "arrow": "both",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "rrlgddcr",
+      "from": "n3n1p0c1",
+      "to": "ngbnoxjc",
+      "kind": "bond",
+      "label": "朋友",
+      "arrow": "both",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r6tq9anh",
+      "from": "nlkucik2",
+      "to": "nlryagd8",
+      "kind": "love",
+      "label": "",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "rffg5u7f",
+      "from": "n3as584d",
+      "to": "nlryagd8",
+      "kind": "love",
+      "label": "",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "rgs8gcia",
+      "from": "n3as584d",
+      "to": "nto7f31w",
+      "kind": "love",
+      "label": "",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r5ksve2n",
+      "from": "nlryagd8",
+      "to": "nzwlwl9v",
+      "kind": "love",
+      "label": "",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r0t94fkk",
+      "from": "njlrnfip",
+      "to": "ndruclmq",
+      "kind": "boss",
+      "label": "",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "rld5pnp4",
+      "from": "npsuh2ug",
+      "to": "njlrnfip",
+      "kind": "boss",
+      "label": "",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "rp21rybq",
+      "from": "nuzrlxfx",
+      "to": "npsuh2ug",
+      "kind": "boss",
+      "label": "",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "rg6fccoe",
+      "from": "npxh8303",
+      "to": "nuzrlxfx",
+      "kind": "boss",
+      "label": "",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "rp6ol5c0",
+      "from": "ndhd1smi",
+      "to": "npxh8303",
+      "kind": "boss",
+      "label": "",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r9yhthns",
+      "from": "nfycbaqi",
+      "to": "npxh8303",
+      "kind": "boss",
+      "label": "",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "ruqmtw5z",
+      "from": "n2a7hcbz",
+      "to": "npxh8303",
+      "kind": "boss",
+      "label": "",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "rjr9kt1x",
+      "from": "n1kc2kbb",
+      "to": "npxh8303",
+      "kind": "boss",
+      "label": "",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "rsxg2f7z",
+      "from": "nuukvqrj",
+      "to": "njlrnfip",
+      "kind": "boss",
+      "label": "",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "ru7x2xh2",
+      "from": "nqtcor0k",
+      "to": "nuukvqrj",
+      "kind": "boss",
+      "label": "",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r0xqd94g",
+      "from": "nhamprun",
+      "to": "nfycbaqi",
+      "kind": "bond",
+      "label": "",
+      "arrow": "both",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "rn3bzdjg",
+      "from": "n6wz2lfy",
+      "to": "nssm3d4l",
+      "kind": "boss",
+      "label": "",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "rkac3t1a",
+      "from": "ne5casne",
+      "to": "nfycbaqi",
+      "kind": "love",
+      "label": "",
+      "arrow": "both",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "rc9s6367",
+      "from": "nkhocjhe",
+      "to": "ne5casne",
+      "kind": "bond",
+      "label": "幼馴染・同期",
+      "arrow": "both",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "rb7ayh9z",
+      "from": "nrx3r6i6",
+      "to": "n0xdztxl",
+      "kind": "bond",
+      "label": "好友",
+      "arrow": "both",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "ro49kp9n",
+      "from": "nrx3r6i6",
+      "to": "nf0za883",
+      "kind": "kin",
+      "label": "兄弟",
+      "arrow": "both",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "rvqzge66",
+      "from": "nn7o8sm2",
+      "to": "ng4bjy2v",
+      "kind": "kin",
+      "label": "兄弟",
+      "arrow": "both",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r14w877l",
+      "from": "nxv0vrhj",
+      "to": "nkhocjhe",
+      "kind": "kin",
+      "label": "姐弟",
+      "arrow": "both",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r38rvj5x",
+      "from": "nn7o8sm2",
+      "to": "nxv0vrhj",
+      "kind": "love",
+      "label": "",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "rybjrwx7",
+      "from": "ne5casne",
+      "to": "nxv0vrhj",
+      "kind": "love",
+      "label": "",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r54k8sv2",
+      "from": "n4rqrbx6",
+      "to": "ndhd1smi",
+      "kind": "hate",
+      "label": "宿敵",
+      "arrow": "both",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "rc89ktki",
+      "from": "n2a7hcbz",
+      "to": "nnc3yhby",
+      "kind": "duty",
+      "label": "前輩",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "rzki5x3v",
+      "from": "ne5casne",
+      "to": "npxh8303",
+      "kind": "boss",
+      "label": "",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r4hd3cb1",
+      "from": "nnc3yhby",
+      "to": "npxh8303",
+      "kind": "boss",
+      "label": "",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "rqy60lcp",
+      "from": "n7pwieea",
+      "to": "ne8rzjcq",
+      "kind": "boss",
+      "label": "",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "rnd5djbq",
+      "from": "nh1yqea2",
+      "to": "ne8rzjcq",
+      "kind": "boss",
+      "label": "",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "rexss095",
+      "from": "nz0dma1t",
+      "to": "ne8rzjcq",
+      "kind": "boss",
+      "label": "",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r590ph71",
+      "from": "nb4r5077",
+      "to": "nh1yqea2",
+      "kind": "boss",
+      "label": "",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "rqdhdh67",
+      "from": "nph19p7i",
+      "to": "n7pwieea",
+      "kind": "boss",
+      "label": "",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "rspqy7ei",
+      "from": "ng4rqe5n",
+      "to": "n78wz2x6",
+      "kind": "bond",
+      "label": "好友兼對手",
+      "arrow": "both",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "rhxo2n42",
+      "from": "nrwqlzth",
+      "to": "n89tkzkh",
+      "kind": "bond",
+      "label": "摯友",
+      "arrow": "both",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r95zz5pz",
+      "from": "nrwqlzth",
+      "to": "nym9jxnu",
+      "kind": "bond",
+      "label": "好友",
+      "arrow": "both",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "rrv348fo",
+      "from": "nbw065hf",
+      "to": "n3jmcim1",
+      "kind": "love",
+      "label": "前戀人",
+      "arrow": "both",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "rk9r0ije",
+      "from": "nbw065hf",
+      "to": "nssm3d4l",
+      "kind": "hate",
+      "label": "宿怨",
+      "arrow": "both",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "rbkadax5",
+      "from": "nh1yqea2",
+      "to": "nbw065hf",
+      "kind": "hate",
+      "label": "宿敵",
+      "arrow": "both",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r9by4rjl",
+      "from": "nh1yqea2",
+      "to": "nuus8vqf",
+      "kind": "hate",
+      "label": "殺害",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "rkcfmbir",
+      "from": "nssm3d4l",
+      "to": "nf0za883",
+      "kind": "bond",
+      "label": "幼馴染",
+      "arrow": "both",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "rme2f41a",
+      "from": "nssm3d4l",
+      "to": "numry07b",
+      "kind": "bond",
+      "label": "兒時恩人",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r88en3vg",
+      "from": "n7pwieea",
+      "to": "n183m6ia",
+      "kind": "hate",
+      "label": "17年前命案",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r994v4qi",
+      "from": "nwp330ju",
+      "to": "nekogjl7",
+      "kind": "duty",
+      "label": "易容術師徒",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "ru6arlyk",
+      "from": "nwp330ju",
+      "to": "napu5may",
+      "kind": "duty",
+      "label": "易容術師徒",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "ro73ukg6",
+      "from": "nqtcor0k",
+      "to": "nd9y0bz7",
+      "kind": "hate",
+      "label": "追捕",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "rcy2ihwx",
+      "from": "n24rf47e",
+      "to": "nd9y0bz7",
+      "kind": "hate",
+      "label": "挑戰",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r5xhn195",
+      "from": "n89tkzkh",
+      "to": "nd9y0bz7",
+      "kind": "love",
+      "label": "粉絲",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "ru606yxq",
+      "from": "nbh9msl5",
+      "to": "nrwqlzth",
+      "kind": "love",
+      "label": "",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "rec61tf9",
+      "from": "nh0n3p3a",
+      "to": "nq7z81v5",
+      "kind": "bond",
+      "label": "同事",
+      "arrow": "both",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "rlcq13ch",
+      "from": "nz0dma1t",
+      "to": "nzaens7v",
+      "kind": "swap",
+      "label": "曾易容假扮",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    }
+  ]
+}
