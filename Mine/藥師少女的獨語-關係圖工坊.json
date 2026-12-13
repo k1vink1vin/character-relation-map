@@ -1,0 +1,3566 @@
+{
+  "version": 1,
+  "title": "藥師少女的獨語 人物關係圖",
+  "theme": "navy",
+  "families": [
+    {
+      "id": "wei",
+      "name": "「未」家",
+      "color": "#b59a2e",
+      "box": true,
+      "wide": false
+    },
+    {
+      "id": "bandit",
+      "name": "水賊化蛇團",
+      "color": "#7c879c",
+      "box": true,
+      "wide": false
+    },
+    {
+      "id": "shi",
+      "name": "「子」家",
+      "color": "#9b6fc4",
+      "box": true,
+      "wide": false
+    },
+    {
+      "id": "royal",
+      "name": "皇室",
+      "color": "#3d8fd1",
+      "box": true,
+      "wide": false
+    },
+    {
+      "id": "hao",
+      "name": "皇太后的娘家",
+      "color": "#cf5568",
+      "box": true,
+      "wide": false
+    },
+    {
+      "id": "u",
+      "name": "「卯」家",
+      "color": "#2fa3a3",
+      "box": true,
+      "wide": false
+    },
+    {
+      "id": "tatsu",
+      "name": "「辰」家",
+      "color": "#d9883b",
+      "box": true,
+      "wide": false
+    },
+    {
+      "id": "gyoku",
+      "name": "西都「玉」家",
+      "color": "#9b6fc4",
+      "box": true,
+      "wide": false
+    },
+    {
+      "id": "ma",
+      "name": "「馬」家",
+      "color": "#3d8fd1",
+      "box": true,
+      "wide": false
+    },
+    {
+      "id": "mi",
+      "name": "「巳」家",
+      "color": "#cf5568",
+      "box": true,
+      "wide": false
+    },
+    {
+      "id": "la",
+      "name": "「羅」家",
+      "color": "#4fa876",
+      "box": true,
+      "wide": false
+    },
+    {
+      "id": "lakan",
+      "name": "羅漢身邊的人",
+      "color": "#d9883b",
+      "box": true,
+      "wide": false
+    },
+    {
+      "id": "hana",
+      "name": "花街",
+      "color": "#cf5568",
+      "box": true,
+      "wide": false
+    },
+    {
+      "id": "shop",
+      "name": "藥鋪",
+      "color": "#2fa3a3",
+      "box": true,
+      "wide": false
+    },
+    {
+      "id": "maid",
+      "name": "玉葉的侍女",
+      "color": "#cf5568",
+      "box": true,
+      "wide": false
+    },
+    {
+      "id": "med",
+      "name": "醫局",
+      "color": "#9b6fc4",
+      "box": true,
+      "wide": false
+    },
+    {
+      "id": "pox",
+      "name": "天花篇",
+      "color": "#d9883b",
+      "box": true,
+      "wide": false
+    },
+    {
+      "id": "harem",
+      "name": "後宮的其他人",
+      "color": "#3d8fd1",
+      "box": true,
+      "wide": false
+    },
+    {
+      "id": "shaoh",
+      "name": "砂歐與理人國",
+      "color": "#2fa3a3",
+      "box": true,
+      "wide": false
+    }
+  ],
+  "identities": [
+    {
+      "id": "jinshi",
+      "personId": "p_jinshi",
+      "primary": true,
+      "name": "壬氏",
+      "role": "後宮的美貌宦官",
+      "note": "以宦官身分管理後宮，真實身分是皇弟華瑞月，人稱「月君」。其實是皇帝與阿多的親生兒子，出生後與真正的皇弟對調。為了放棄皇位，不惜在自己身上烙印。\n\n日文：壬氏／華瑞月\n\n【全部關係】\n・貓貓：兩情相悅\n・皇帝：名為兄弟，實為父子\n・阿多：親生母子\n・真正的皇弟：嬰兒時對調\n・安氏：名為母子，實為祖孫\n・水蓮：乳母(實為外婆)\n・玉葉：互相掩護的盟友\n・梔子：安排療養\n・羅漢：對接近女兒者不滿\n・李白：信任的部下\n・翠苓：曾策劃暗殺\n・樓蘭：託付遺孤\n・子昌：討伐\n・高順：輔佐・守護\n・桃美：乳母\n・馬閃：護衛・乳兄弟\n・馬良：處理公務\n・雀：侍女\n・虎狼：帶回京城效力\n・玉鶯：政治角力\n・羅半他哥：被派去治蝗\n・沐清：不追究身世\n・若晴：護送遺體返鄉",
+      "kind": "main",
+      "dead": false,
+      "x": 1946,
+      "y": 1100,
+      "families": [
+        {
+          "id": "royal",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "emperor",
+      "personId": "p_emperor",
+      "primary": true,
+      "name": "皇帝",
+      "role": "現任皇帝",
+      "note": "茘國現任皇帝。名義上是壬氏的兄長，實際上是父親。第 15 卷透露他早已察覺嬰兒被掉包。\n\n日文：主上\n\n【全部關係】\n・壬氏：名為兄弟，實為父子\n・阿多：青梅竹馬・前妃\n・安氏：母子\n・先帝：父子\n・水蓮：乳母\n・玉葉：帝后\n・梨花：寵妃\n・樓蘭：妃子\n・里樹：視如女兒\n・鈴麗：父女\n・東宮：父子\n・梨花之子：父子\n・棋聖：圍棋老師\n・高順：青梅竹馬\n・里樹之母：青梅竹馬\n・愛凜：中級妃\n・若晴：已故中級妃\n・未滝：臣屬",
+      "kind": "main",
+      "dead": false,
+      "x": 1753,
+      "y": 540,
+      "families": [
+        {
+          "id": "royal",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "ado",
+      "personId": "p_ado",
+      "primary": true,
+      "name": "阿多",
+      "role": "前淑妃",
+      "note": "前淑妃，皇帝的青梅竹馬，也是他當太子時唯一的妃子。壬氏的生母。離開後宮後住在離宮，收留不能露面的人。\n\n日文：阿多\n\n【全部關係】\n・壬氏：親生母子\n・皇帝：青梅竹馬・前妃\n・水蓮：親生母女\n・里樹：情同母女\n・風明：侍女長\n・翠苓：收留監管\n・子家的孩子們：收留撫養\n・高順：青梅竹馬\n・雀：下達密令\n・里樹之母：摯友\n・砂歐的巫女：收留",
+      "kind": "main",
+      "dead": false,
+      "x": 2001,
+      "y": 540,
+      "families": []
+    },
+    {
+      "id": "anshi",
+      "personId": "p_anshi",
+      "primary": true,
+      "name": "安氏",
+      "role": "現皇太后",
+      "note": "皇太后，皇帝的生母。年幼時就被送到先帝身邊，對先帝懷有怨恨。\n\n日文：安氏\n\n【全部關係】\n・皇帝：母子\n・先帝：夫妻(怨恨)\n・真正的皇弟：母子\n・壬氏：名為母子，實為祖孫\n・水蓮：前侍女\n・豪：不睦的異母兄妹\n・羅門：剖腹接生皇帝",
+      "kind": "main",
+      "dead": false,
+      "x": 1960,
+      "y": 260,
+      "families": [
+        {
+          "id": "royal",
+          "kind": "married"
+        },
+        {
+          "id": "hao",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "senka",
+      "personId": "p_senka",
+      "primary": true,
+      "name": "先帝",
+      "role": "前任皇帝",
+      "note": "前任皇帝，受母親「女帝」操控，只能親近年幼女子，留下許多後宮悲劇。\n\n日文：先帝\n\n【全部關係】\n・安氏：夫妻(怨恨)\n・皇帝：父子\n・女帝：操控兒子\n・深綠：怨恨\n・翠苓之母：不被承認的父女\n・大寶：臨幸\n・神美：受冷落而怨恨",
+      "kind": "main",
+      "dead": true,
+      "x": 1656,
+      "y": 260,
+      "families": [
+        {
+          "id": "royal",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "jotei",
+      "personId": "p_jotei",
+      "primary": true,
+      "name": "女帝",
+      "role": "先帝之母・掌實權",
+      "note": "先帝之母，先帝在位時的實際掌權者。\n\n日文：女帝\n\n【全部關係】\n・先帝：操控兒子",
+      "kind": "main",
+      "dead": true,
+      "x": 1656,
+      "y": 0,
+      "families": [
+        {
+          "id": "royal",
+          "kind": "married"
+        }
+      ]
+    },
+    {
+      "id": "baby",
+      "personId": "p_baby",
+      "primary": true,
+      "name": "真正的皇弟",
+      "role": "早夭的皇子",
+      "note": "安氏所生、與阿多之子對調的嬰兒，因為被餵食蜂蜜而夭折。\n\n日文：皇太后の子\n\n【全部關係】\n・安氏：母子\n・壬氏：嬰兒時對調\n・風明：誤餵蜂蜜致死",
+      "kind": "main",
+      "dead": true,
+      "x": 2374,
+      "y": 540,
+      "families": [
+        {
+          "id": "royal",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "suiren",
+      "personId": "p_suiren",
+      "primary": true,
+      "name": "水蓮",
+      "role": "壬氏的侍女",
+      "note": "壬氏的侍女，曾是皇帝的乳母。第 14 卷揭露她是阿多的生母，也就是壬氏的外婆。\n\n日文：水蓮\n\n【全部關係】\n・阿多：親生母女\n・壬氏：乳母(實為外婆)\n・安氏：前侍女\n・皇帝：乳母\n・劉小母：意氣相投",
+      "kind": "main",
+      "dead": false,
+      "x": 2153,
+      "y": 260,
+      "families": []
+    },
+    {
+      "id": "lingli",
+      "personId": "p_lingli",
+      "primary": true,
+      "name": "鈴麗",
+      "role": "公主",
+      "note": "皇帝與玉葉的女兒。嬰兒時因含鉛白粉而衰弱，被貓貓的匿名提醒所救。\n\n日文：鈴麗\n\n【全部關係】\n・玉葉：母女\n・皇帝：父女\n・毛毛：發現並喜愛",
+      "kind": "main",
+      "dead": false,
+      "x": 3491,
+      "y": 820,
+      "families": [
+        {
+          "id": "royal",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "togu",
+      "personId": "p_togu",
+      "primary": true,
+      "name": "東宮",
+      "role": "皇太子",
+      "note": "玉葉所生的皇子，現任太子。遺傳了母親的異國髮色與瞳色，受到保守派排斥。\n\n日文：東宮\n\n【全部關係】\n・玉葉：母子\n・皇帝：父子\n・馬琴：護衛",
+      "kind": "main",
+      "dead": false,
+      "x": 3657,
+      "y": 820,
+      "families": [
+        {
+          "id": "royal",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "rihuason",
+      "personId": "p_rihuason",
+      "primary": true,
+      "name": "梨花之子",
+      "role": "皇子",
+      "note": "梨花的第二個孩子。長子因為含鉛白粉而夭折。\n\n日文：梨花妃の皇子\n\n【全部關係】\n・梨花：母子\n・皇帝：父子",
+      "kind": "main",
+      "dead": false,
+      "x": 1697,
+      "y": 1100,
+      "families": [
+        {
+          "id": "royal",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "hao",
+      "personId": "p_hao",
+      "primary": true,
+      "name": "豪",
+      "role": "皇太后的異母兄",
+      "note": "安氏的異母兄長，外戚之首。驕縱愚昧，與安氏不睦。\n\n日文：豪\n\n【全部關係】\n・安氏：不睦的異母兄妹\n・豪的正妻：夫妻(已心死)\n・豪的側室：側室\n・梔子：父女\n・來：父子",
+      "kind": "main",
+      "dead": false,
+      "x": 2539,
+      "y": 0,
+      "families": [
+        {
+          "id": "hao",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "haowife",
+      "personId": "p_haowife",
+      "primary": true,
+      "name": "豪的正妻",
+      "role": "已對丈夫死心",
+      "note": "撐起整個家的正妻。察覺側室下毒，設法救出梔子。\n\n日文：末摘花\n\n【全部關係】\n・豪：夫妻(已心死)\n・來：母子\n・梔子：暗中相救",
+      "kind": "main",
+      "dead": false,
+      "x": 2360,
+      "y": 0,
+      "families": [
+        {
+          "id": "hao",
+          "kind": "married"
+        }
+      ]
+    },
+    {
+      "id": "haomistress",
+      "personId": "p_haomistress",
+      "primary": true,
+      "name": "豪的側室",
+      "role": "梔子的生母",
+      "note": "青樓出身。為了博取豪的同情，長期對親生女兒下毒。\n\n日文：豪の妾\n\n【全部關係】\n・豪：側室\n・梔子：生母下毒",
+      "kind": "main",
+      "dead": false,
+      "x": 2719,
+      "y": 0,
+      "families": [
+        {
+          "id": "hao",
+          "kind": "married"
+        }
+      ]
+    },
+    {
+      "id": "zhizi",
+      "personId": "p_zhizi",
+      "primary": true,
+      "name": "梔子",
+      "role": "豪的女兒",
+      "note": "豪的女兒，皇太后的姪女。長年被生母下毒，獲救後寄住羅家，跟著羅半他哥種田，恢復了健康。\n\n日文：梔子\n\n【全部關係】\n・豪：父女\n・豪的正妻：暗中相救\n・豪的側室：生母下毒\n・來：關心妹妹\n・貓貓：看穿下毒並救治\n・羅半他哥：教她種田\n・壬氏：安排療養\n・一番・二番等養子：玩伴\n・俊杰：玩伴",
+      "kind": "main",
+      "dead": false,
+      "x": 2636,
+      "y": 260,
+      "families": [
+        {
+          "id": "hao",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "lai",
+      "personId": "p_lai",
+      "primary": true,
+      "name": "來",
+      "role": "豪的兒子",
+      "note": "豪的三子，關心異母妹妹梔子，常送牛奶給她。\n\n日文：來\n\n【全部關係】\n・豪：父子\n・豪的正妻：母子\n・梔子：關心妹妹",
+      "kind": "main",
+      "dead": false,
+      "x": 2456,
+      "y": 260,
+      "families": [
+        {
+          "id": "hao",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "gyokuyo",
+      "personId": "p_gyokuyo",
+      "primary": true,
+      "name": "玉葉",
+      "role": "貴妃→皇后",
+      "note": "原為貴妃，生下東宮後成為皇后。紅髮綠眼，出身西都。貓貓在後宮的第一位主子。\n\n日文：玉葉\n\n【全部關係】\n・皇帝：帝后\n・鈴麗：母女\n・東宮：母子\n・壬氏：互相掩護的盟友\n・貓貓：前主子\n・紅娘：侍女長\n・櫻花・貴園・愛藍：侍女\n・白羽・黑羽・赤羽：侍女\n・雅琴：名義姪女・侍女\n・羅門：協助生產\n・玉袁：名為父女，無血緣\n・玉鶯：排擠胡人妹妹\n・大海：兄妹・支持者\n・陸孫：幼時相識",
+      "kind": "main",
+      "dead": false,
+      "x": 3671,
+      "y": 540,
+      "families": [
+        {
+          "id": "gyoku",
+          "kind": "adopted"
+        }
+      ]
+    },
+    {
+      "id": "lihua",
+      "personId": "p_lihua",
+      "primary": true,
+      "name": "梨花",
+      "role": "賢妃",
+      "note": "賢妃，住水晶宮。喪子後一度病危，被貓貓救回，之後再度生下皇子。\n\n日文：梨花\n\n【全部關係】\n・皇帝：寵妃\n・梨花之子：母子\n・貓貓：救命恩人\n・杏：嫉妒的表姊妹",
+      "kind": "main",
+      "dead": false,
+      "x": 1697,
+      "y": 820,
+      "families": []
+    },
+    {
+      "id": "lishu",
+      "personId": "p_lishu",
+      "primary": true,
+      "name": "里樹",
+      "role": "德妃・阿多視如女兒",
+      "note": "前德妃，卯家之女。先後成為先帝與皇帝的妃子，在宮中受盡欺負。離宮後與馬閃互有情意，第 16 卷獲准回到卯家。\n\n日文：里樹\n\n【全部關係】\n・皇帝：視如女兒\n・河南：悔改的侍女長\n・阿多：情同母女\n・風明：企圖毒殺\n・貓貓：多次相救\n・馬閃：兩情相悅・議婚中\n・卯柳：父女(冷落)\n・里樹的異母姊：欺負妹妹\n・卯純：異母兄妹\n・里樹的外公：疼愛外孫女\n・里樹之母：母女\n・白娘娘：陷害",
+      "kind": "main",
+      "dead": false,
+      "x": 3098,
+      "y": 540,
+      "families": [
+        {
+          "id": "u",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "loulan",
+      "personId": "p_loulan",
+      "primary": true,
+      "name": "樓蘭",
+      "role": "淑妃",
+      "note": "子昌與神美之女，淑妃。化名「子翠」與貓貓、小蘭成為朋友。以惡女之姿終結子家，之後被認為已死，實則改名「玉藻」遠走。\n\n日文：楼蘭／子翠\n\n【全部關係】\n・皇帝：妃子\n・貓貓：朋友・綁架\n・小蘭：朋友\n・子昌：父女\n・神美：母女(反抗)\n・翠苓：異母姊妹\n・子家的孩子們：保住性命\n・趙迂：親戚\n・壬氏：託付遺孤\n・左膳：曾在城寨當差\n・張三：寫成惡女小說",
+      "kind": "main",
+      "dead": false,
+      "x": 1139,
+      "y": 820,
+      "families": [
+        {
+          "id": "shi",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "honnyan",
+      "personId": "p_honnyan",
+      "primary": true,
+      "name": "紅娘",
+      "role": "侍女長",
+      "note": "玉葉的侍女長，為貓貓的脫序行為頭痛不已。\n\n日文：紅娘\n\n【全部關係】\n・玉葉：侍女長\n・貓貓：上司",
+      "kind": "main",
+      "dead": false,
+      "x": 3257,
+      "y": 1100,
+      "families": [
+        {
+          "id": "maid",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "sanjijo",
+      "personId": "p_sanjijo",
+      "primary": true,
+      "name": "櫻花・貴園・愛藍",
+      "role": "侍女三人組",
+      "note": "翡翠宮的三位侍女，貓貓的同事。\n\n日文：桜花・貴園・愛藍\n\n【全部關係】\n・玉葉：侍女\n・貓貓：同事",
+      "kind": "main",
+      "dead": false,
+      "x": 3602,
+      "y": 1100,
+      "families": [
+        {
+          "id": "maid",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "sanyu",
+      "personId": "p_sanyu",
+      "primary": true,
+      "name": "白羽・黑羽・赤羽",
+      "role": "來自西都的三姊妹",
+      "note": "從西都來侍奉玉葉的三姊妹，其實是陸孫的表妹，戌家的倖存者。\n\n日文：白羽・黒羽・赤羽\n\n【全部關係】\n・玉葉：侍女\n・陸孫：表兄妹",
+      "kind": "main",
+      "dead": false,
+      "x": 3830,
+      "y": 1100,
+      "families": [
+        {
+          "id": "maid",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "yaqin",
+      "personId": "p_yaqin",
+      "primary": true,
+      "name": "雅琴",
+      "role": "玉鶯的養女",
+      "note": "玉鶯的養女，原本要被送入宮為妃，後來成為玉葉的侍女。\n\n日文：雅琴\n\n【全部關係】\n・玉葉：名義姪女・侍女\n・玉鶯：養女",
+      "kind": "main",
+      "dead": false,
+      "x": 3409,
+      "y": 1100,
+      "families": [
+        {
+          "id": "maid",
+          "kind": "member"
+        },
+        {
+          "id": "gyoku",
+          "kind": "adopted"
+        }
+      ]
+    },
+    {
+      "id": "xiaolan",
+      "personId": "p_xiaolan",
+      "primary": true,
+      "name": "小蘭",
+      "role": "下級宮女",
+      "note": "貓貓在後宮的朋友，開朗的下級宮女。期滿後到某位妃子的娘家工作。\n\n日文：小蘭\n\n【全部關係】\n・貓貓：朋友\n・樓蘭：朋友\n・老宦官：教她識字",
+      "kind": "main",
+      "dead": false,
+      "x": 1159,
+      "y": 1310,
+      "families": []
+    },
+    {
+      "id": "xin",
+      "personId": "p_xin",
+      "primary": true,
+      "name": "杏",
+      "role": "梨花的前侍女長",
+      "note": "梨花的前侍女長兼表姊妹，因為嫉妒而想害梨花流產，被趕出後宮。\n\n日文：杏\n\n【全部關係】\n・梨花：嫉妒的表姊妹",
+      "kind": "main",
+      "dead": false,
+      "x": 1525,
+      "y": 1100,
+      "families": []
+    },
+    {
+      "id": "kanan",
+      "personId": "p_kanan",
+      "primary": true,
+      "name": "河南",
+      "role": "侍女長",
+      "note": "里樹的侍女長。原本也欺負里樹，後來真心悔改。\n\n日文：河南\n\n【全部關係】\n・里樹：悔改的侍女長",
+      "kind": "main",
+      "dead": false,
+      "x": 2912,
+      "y": 540,
+      "families": []
+    },
+    {
+      "id": "fengming",
+      "personId": "p_fengming",
+      "primary": true,
+      "name": "風明",
+      "role": "阿多的侍女長",
+      "note": "阿多的侍女長。誤餵嬰兒蜂蜜致死，為了隱瞞而企圖毒殺里樹，事後遭處死。\n\n日文：風明\n\n【全部關係】\n・阿多：侍女長\n・里樹：企圖毒殺\n・真正的皇弟：誤餵蜂蜜致死",
+      "kind": "main",
+      "dead": true,
+      "x": 2553,
+      "y": 540,
+      "families": []
+    },
+    {
+      "id": "shenlu",
+      "personId": "p_shenlu",
+      "primary": true,
+      "name": "深綠",
+      "role": "怨恨先帝・與翠苓合謀",
+      "note": "後宮診所的宮女，年幼時被先帝臨幸，懷恨在心，協助子家。\n\n日文：深緑\n\n【全部關係】\n・先帝：怨恨\n・翠苓：合謀\n・大寶：朋友",
+      "kind": "main",
+      "dead": false,
+      "x": 1256,
+      "y": 260,
+      "families": []
+    },
+    {
+      "id": "fuyo",
+      "personId": "p_fuyo",
+      "primary": true,
+      "name": "芙蓉",
+      "role": "夢遊的妃子",
+      "note": "中級妃，假裝夢遊讓自己失寵，最後如願嫁給青梅竹馬的武官。\n\n日文：芙蓉\n\n【全部關係】\n・貓貓：看穿夢遊真相",
+      "kind": "main",
+      "dead": false,
+      "x": 3643,
+      "y": 1440,
+      "families": [
+        {
+          "id": "harem",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "quack",
+      "personId": "p_quack",
+      "primary": true,
+      "name": "虞淵",
+      "role": "人稱庸醫",
+      "note": "後宮唯一的醫官。醫術很差但心地善良，貓貓私下叫他「庸醫」。\n\n日文：虞淵／やぶ医者\n\n【全部關係】\n・貓貓：茶友・搭檔\n・羅門：前後任醫官",
+      "kind": "main",
+      "dead": false,
+      "x": 3298,
+      "y": 1440,
+      "families": [
+        {
+          "id": "harem",
+          "kind": "member"
+        },
+        {
+          "id": "med",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "laoshi",
+      "personId": "p_laoshi",
+      "primary": true,
+      "name": "老宦官",
+      "role": "教宮女識字",
+      "note": "「選擇之廟」的管理人，也在後宮的學堂教書。\n\n日文：老宦官\n\n【全部關係】\n・羅門：舊同事\n・小蘭：教她識字",
+      "kind": "main",
+      "dead": false,
+      "x": 3478,
+      "y": 1440,
+      "families": [
+        {
+          "id": "harem",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "maomaocat",
+      "personId": "p_maomaocat",
+      "primary": true,
+      "name": "毛毛",
+      "role": "後宮的貓",
+      "note": "在後宮被撿到的三花貓，官拜「抓鼠官」，後來住進綠青館。\n\n日文：毛毛\n\n【全部關係】\n・鈴麗：發現並喜愛\n・貓貓：照顧",
+      "kind": "main",
+      "dead": false,
+      "x": 3809,
+      "y": 1440,
+      "families": [
+        {
+          "id": "harem",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "maomao",
+      "personId": "p_maomao",
+      "primary": true,
+      "name": "貓貓",
+      "role": "藥師",
+      "note": "主角。在花街長大的藥師，被拐賣進後宮，歷任侍女與醫官助手。生父是羅漢、生母是鳳仙。從西都回來後，正視了自己對壬氏的感情。\n\n日文：猫猫\n\n【全部關係】\n・壬氏：兩情相悅\n・梔子：看穿下毒並救治\n・玉葉：前主子\n・梨花：救命恩人\n・櫻花・貴園・愛藍：同事\n・紅娘：上司\n・小蘭：朋友\n・樓蘭：朋友・綁架\n・芙蓉：看穿夢遊真相\n・虞淵：茶友・搭檔\n・毛毛：照顧\n・里樹：多次相救\n・羅漢：父女(被嫌棄)\n・鳳仙：母女\n・羅門：養父・師父(叔公)\n・羅半：堂兄妹\n・羅半他哥：堂兄妹\n・俊杰：幫手\n・老鴇：撫養・想收為妓女\n・梅梅：姊姊\n・白鈴：形同母親\n・女華：姊姊\n・李白：可靠的朋友\n・趙迂：收留撫養\n・梓琳：救命恩人\n・左膳：接手藥鋪\n・克用：同行・心存戒備\n・翠苓：藥學同好・綁架\n・高順：叫她「小貓」\n・雀：護衛・開導\n・劉醫官：嚴格的上司\n・天祐：損友同事\n・姚：同期好友\n・燕燕：同期好友\n・李醫官：前輩\n・王旺：前輩・共管藥材\n・妤：後輩\n・長紗：後輩\n・虎狼：害她被綁架\n・小紅：開刀救治\n・鴟梟：治療重傷\n・陸孫：舊識\n・理人國四王子：患者\n・砂歐的巫女：假死協議\n・沐清：一起被擄・相救\n・水蛇：挾持\n・熊貓：協助追查",
+      "kind": "main",
+      "dead": false,
+      "x": 842,
+      "y": 1960,
+      "families": [
+        {
+          "id": "la",
+          "kind": "birth"
+        },
+        {
+          "id": "med",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "lakan",
+      "personId": "p_lakan",
+      "primary": true,
+      "name": "羅漢",
+      "role": "軍師・貓貓的生父",
+      "note": "人稱「怪人軍師」的太尉。認不得人臉，只認得鳳仙與貓貓。溺愛女兒，卻被女兒嫌棄。\n\n日文：漢羅漢\n\n【全部關係】\n・貓貓：父女(被嫌棄)\n・鳳仙：夫妻\n・羅門：叔姪\n・羅半：養子(姪子)\n・羅半之父：異母兄弟\n・羅漢之父：父子・被奪家主\n・三番：收留\n・一番・二番等養子：收留\n・俊杰：照顧起居\n・音操：副官\n・陸孫：前副官\n・林大人：棋友舊識\n・壬氏：對接近女兒者不滿\n・梅梅：昔日單戀\n・棋聖：棋逢敵手",
+      "kind": "main",
+      "dead": false,
+      "x": 718,
+      "y": 1680,
+      "families": [
+        {
+          "id": "la",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "luomen",
+      "personId": "p_luomen",
+      "primary": true,
+      "name": "羅門",
+      "role": "醫官・羅漢的叔叔",
+      "note": "貓貓的養父兼師父，血緣上是叔公。曾留學西方的名醫，被迫成為宦官並受刑逐出，後來重回宮中任醫官。\n\n日文：漢羅門\n\n【全部關係】\n・虞淵：前後任醫官\n・老宦官：舊同事\n・貓貓：養父・師父(叔公)\n・羅漢：叔姪\n・羅漢之父：趕走弟弟\n・劉醫官：留學同伴・恩人\n・楊醫官：同僚\n・安氏：剖腹接生皇帝\n・玉葉：協助生產",
+      "kind": "main",
+      "dead": false,
+      "x": 1118,
+      "y": 1420,
+      "families": [
+        {
+          "id": "la",
+          "kind": "birth"
+        },
+        {
+          "id": "med",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "lahan",
+      "personId": "p_lahan",
+      "primary": true,
+      "name": "羅半",
+      "role": "文官・精於算計",
+      "note": "羅漢的姪子兼養子，眼中的世界都是數字。對三番與姚的心意毫無察覺。\n\n日文：漢羅半\n\n【全部關係】\n・羅漢：養子(姪子)\n・貓貓：堂兄妹\n・羅半他哥：兄弟\n・羅半之父：父子\n・三番：單戀\n・姚：好感\n・愛凜：尋求庇護",
+      "kind": "main",
+      "dead": false,
+      "x": 580,
+      "y": 1960,
+      "families": [
+        {
+          "id": "la",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "lahanbro",
+      "personId": "p_lahanbro",
+      "primary": true,
+      "name": "羅半他哥",
+      "role": "務農高手",
+      "note": "本名漢俊杰，但沒人記得。農業奇才，蝗災時的幕後功臣。對燕燕一見傾心。\n\n日文：羅半兄／漢俊杰\n\n【全部關係】\n・梔子：教她種田\n・羅半：兄弟\n・貓貓：堂兄妹\n・羅半之父：父子・務農師父\n・燕燕：一見傾心\n・俊杰：同名同姓\n・憂炎：決鬥獲勝\n・姚：受他相助\n・壬氏：被派去治蝗\n・一番・二番等養子：帶孩子種田",
+      "kind": "main",
+      "dead": false,
+      "x": 386,
+      "y": 1960,
+      "families": [
+        {
+          "id": "la",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "lafather",
+      "personId": "p_lafather",
+      "primary": true,
+      "name": "羅半之父",
+      "role": "一心務農",
+      "note": "羅漢的異母弟弟。對權位沒興趣，只熱愛農業。\n\n日文：羅半の父\n\n【全部關係】\n・羅半：父子\n・羅半他哥：父子・務農師父\n・羅漢：異母兄弟\n・羅漢之父：父子",
+      "kind": "main",
+      "dead": false,
+      "x": 442,
+      "y": 1680,
+      "families": [
+        {
+          "id": "la",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "lagrandpa",
+      "personId": "p_lagrandpa",
+      "primary": true,
+      "name": "羅漢之父",
+      "role": "前任家主",
+      "note": "羅家前任家主，被羅漢奪走家主之位後搬到鄉下。\n\n日文：羅漢の父\n\n【全部關係】\n・羅漢：父子・被奪家主\n・羅半之父：父子\n・羅門：趕走弟弟",
+      "kind": "main",
+      "dead": false,
+      "x": 580,
+      "y": 1420,
+      "families": [
+        {
+          "id": "la",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "sanban",
+      "personId": "p_sanban",
+      "primary": true,
+      "name": "三番",
+      "role": "羅漢的養女",
+      "note": "羅漢收留的商家女兒，平時穿男裝，擔任羅半的助手並暗戀他。\n\n日文：三番\n\n【全部關係】\n・羅半：單戀\n・羅漢：收留\n・姚：情敵",
+      "kind": "main",
+      "dead": false,
+      "x": 580,
+      "y": 2200,
+      "families": [
+        {
+          "id": "la",
+          "kind": "adopted"
+        }
+      ]
+    },
+    {
+      "id": "banban",
+      "personId": "p_banban",
+      "primary": true,
+      "name": "一番・二番等養子",
+      "role": "羅漢收養的孩子",
+      "note": "羅漢收留的有才孩子，因為他記不住名字，就用數字稱呼。一番與二番已是武官。\n\n日文：一番・二番・四〜六番\n\n【全部關係】\n・羅漢：收留\n・羅半他哥：帶孩子種田\n・梔子：玩伴",
+      "kind": "main",
+      "dead": false,
+      "x": 14,
+      "y": 1440,
+      "families": [
+        {
+          "id": "lakan",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "junjie",
+      "personId": "p_junjie",
+      "primary": true,
+      "name": "俊杰",
+      "role": "與羅半他哥同名",
+      "note": "西都派給貓貓的小差役。因為與羅半他哥同名同姓，陰錯陽差搭上回京的船，寄住羅家。\n\n日文：漢俊杰\n\n【全部關係】\n・羅半他哥：同名同姓\n・羅漢：照顧起居\n・貓貓：幫手\n・梔子：玩伴",
+      "kind": "main",
+      "dead": false,
+      "x": 221,
+      "y": 1440,
+      "families": [
+        {
+          "id": "lakan",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "fengxian",
+      "personId": "p_fengxian",
+      "primary": true,
+      "name": "鳳仙",
+      "role": "前頂尖名妓",
+      "note": "貓貓的生母，綠青館的前名妓，圍棋能贏羅漢。染上梅毒後神智不清，被羅漢贖身，一年後病逝。\n\n日文：鳳仙\n\n【全部關係】\n・貓貓：母女\n・羅漢：夫妻\n・老鴇：母女(作中暗示)\n・梅梅：後輩",
+      "kind": "main",
+      "dead": true,
+      "x": 966,
+      "y": 1680,
+      "families": [
+        {
+          "id": "la",
+          "kind": "married"
+        },
+        {
+          "id": "hana",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "madam",
+      "personId": "p_madam",
+      "primary": true,
+      "name": "老鴇",
+      "role": "綠青館老鴇",
+      "note": "綠青館的掌管者，愛錢如命。年輕時是被西方使節譽為「月之精靈」的舞姬。\n\n日文：やり手婆\n\n【全部關係】\n・鳳仙：母女(作中暗示)\n・貓貓：撫養・想收為妓女\n・女華：接班人\n・右叫：男僕領班",
+      "kind": "main",
+      "dead": false,
+      "x": 1339,
+      "y": 1680,
+      "families": [
+        {
+          "id": "hana",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "meimei",
+      "personId": "p_meimei",
+      "primary": true,
+      "name": "梅梅",
+      "role": "三姬之一",
+      "note": "綠青館三姬之一，鳳仙帶大的後輩，曾暗戀羅漢。後來被棋聖贖身並收為弟子。\n\n日文：梅梅\n\n【全部關係】\n・鳳仙：後輩\n・羅漢：昔日單戀\n・貓貓：姊姊\n・棋聖：贖身收徒",
+      "kind": "main",
+      "dead": false,
+      "x": 1518,
+      "y": 1680,
+      "families": [
+        {
+          "id": "hana",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "pairin",
+      "personId": "p_pairin",
+      "primary": true,
+      "name": "白鈴",
+      "role": "三姬之一",
+      "note": "綠青館三姬之一，擅長舞蹈。哺育過貓貓，形同母親。\n\n日文：白鈴\n\n【全部關係】\n・貓貓：形同母親\n・李白：想替她贖身",
+      "kind": "main",
+      "dead": false,
+      "x": 1697,
+      "y": 1680,
+      "families": [
+        {
+          "id": "hana",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "joka",
+      "personId": "p_joka",
+      "primary": true,
+      "name": "女華",
+      "role": "三姬之一",
+      "note": "綠青館三姬之一，討厭男人的才女。持有父親留下的翡翠牌，證實是皇族旁系華佗的後代。\n\n日文：女華\n\n【全部關係】\n・貓貓：姊姊\n・老鴇：接班人\n・梓琳的姊姊：協助竊賊\n・天祐：堂姊弟\n・華佗：祖先\n・天祐的父親：伯叔與姪女",
+      "kind": "main",
+      "dead": false,
+      "x": 1877,
+      "y": 1680,
+      "families": [
+        {
+          "id": "hana",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "ukyo",
+      "personId": "p_ukyo",
+      "primary": true,
+      "name": "右叫",
+      "role": "綠青館的男僕領班",
+      "note": "綠青館的男僕領班，很會照顧人。\n\n日文：右叫\n\n【全部關係】\n・老鴇：男僕領班\n・左膳：照顧新人",
+      "kind": "main",
+      "dead": false,
+      "x": 2056,
+      "y": 1680,
+      "families": [
+        {
+          "id": "hana",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "chou",
+      "personId": "p_chou",
+      "primary": true,
+      "name": "趙迂",
+      "role": "貓貓收留的孩子",
+      "note": "子家的遺孤，原名響迂。因假死藥失去記憶，由貓貓收留在花街。擅長繪畫。網路版最新章節中，記憶似乎有恢復的跡象。\n\n日文：趙迂／響迂\n\n【全部關係】\n・貓貓：收留撫養\n・梓琳：玩伴\n・左膳：照顧・守密\n・子家的孩子們：同族\n・樓蘭：親戚\n・張三：熱讀其書",
+      "kind": "main",
+      "dead": false,
+      "x": 1435,
+      "y": 2200,
+      "families": [
+        {
+          "id": "shop",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "zulin",
+      "personId": "p_zulin",
+      "primary": true,
+      "name": "梓琳",
+      "role": "趙迂的玩伴",
+      "note": "不能說話的小女孩，被貓貓救回後在綠青館工作，常和趙迂一起行動。\n\n日文：梓琳\n\n【全部關係】\n・趙迂：玩伴\n・梓琳的姊姊：姊妹\n・貓貓：救命恩人",
+      "kind": "main",
+      "dead": false,
+      "x": 1649,
+      "y": 2200,
+      "families": [
+        {
+          "id": "shop",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "zulinsis",
+      "personId": "p_zulinsis",
+      "primary": true,
+      "name": "梓琳的姊姊",
+      "role": "綠青館妓女",
+      "note": "為了養妹妹而成為妓女。第 14 卷協助小偷潛入女華的房間。\n\n日文：梓琳姉\n\n【全部關係】\n・梓琳：姊妹\n・女華：協助竊賊",
+      "kind": "main",
+      "dead": false,
+      "x": 1877,
+      "y": 1440,
+      "families": [
+        {
+          "id": "hana",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "sazen",
+      "personId": "p_sazen",
+      "primary": true,
+      "name": "左膳",
+      "role": "照顧趙迂的看店人",
+      "note": "曾在子家的城寨當差，後來接手貓貓的花街藥鋪。\n\n日文：左膳\n\n【全部關係】\n・右叫：照顧新人\n・貓貓：接手藥鋪\n・趙迂：照顧・守密\n・前宮廷醫官：照顧・學藥\n・克用：一起經營藥鋪\n・樓蘭：曾在城寨當差\n・張三：看出城寨細節",
+      "kind": "main",
+      "dead": false,
+      "x": 1277,
+      "y": 2200,
+      "families": [
+        {
+          "id": "shop",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "kokuyo",
+      "personId": "p_kokuyo",
+      "primary": true,
+      "name": "克用",
+      "role": "與左膳經營藥鋪",
+      "note": "半張臉有天花疤痕的醫者，總是笑嘻嘻。第 16 卷揭露他會把別人的善意與惡意原封不動地還回去，有如「彭侯」(木靈)。\n\n日文：克用\n\n【全部關係】\n・左膳：一起經營藥鋪\n・貓貓：同行・心存戒備\n・克用的弟弟：雙胞胎\n・克用的師父：拿他做實驗\n・妤：接種救命恩人\n・妤村的村長：驅逐・刺傷\n・老醫官：收容療傷",
+      "kind": "main",
+      "dead": false,
+      "x": 2981,
+      "y": 1960,
+      "families": [
+        {
+          "id": "pox",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "kokuyobro",
+      "personId": "p_kokuyobro",
+      "primary": true,
+      "name": "克用的弟弟",
+      "role": "殺了師父的雙胞胎",
+      "note": "克用的雙胞胎弟弟，總是保護哥哥。得知天花接種被調包的真相後自盡。\n\n日文：克用の弟\n\n【全部關係】\n・克用：雙胞胎\n・克用的師父：了結師父",
+      "kind": "main",
+      "dead": true,
+      "x": 3188,
+      "y": 1960,
+      "families": [
+        {
+          "id": "pox",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "kokuyomaster",
+      "personId": "p_kokuyomaster",
+      "primary": true,
+      "name": "克用的師父",
+      "role": "拿人做天花實驗",
+      "note": "拿弟子做天花接種實驗的醫師。\n\n日文：克用の師匠\n\n【全部關係】\n・克用：拿他做實驗\n・克用的弟弟：了結師父",
+      "kind": "main",
+      "dead": true,
+      "x": 3395,
+      "y": 1960,
+      "families": [
+        {
+          "id": "pox",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "kisei",
+      "personId": "p_kisei",
+      "primary": true,
+      "name": "棋聖",
+      "role": "棋藝冠絕全國",
+      "note": "茘國的圍棋名人，皇帝的圍棋老師。替梅梅贖身並收為弟子。\n\n日文：棋聖\n\n【全部關係】\n・梅梅：贖身收徒\n・羅漢：棋逢敵手\n・皇帝：圍棋老師",
+      "kind": "main",
+      "dead": false,
+      "x": 1518,
+      "y": 1440,
+      "families": []
+    },
+    {
+      "id": "shisho",
+      "personId": "p_shisho",
+      "primary": true,
+      "name": "子昌",
+      "role": "家主・人稱老狸",
+      "note": "子家家主，外號「老狸」。以謀反為名扮演反派，讓腐敗的一族與自己同歸於盡。\n\n日文：子昌\n\n【全部關係】\n・樓蘭：父女\n・神美：夫妻\n・翠苓：父女\n・翠苓之母：前妻\n・壬氏：討伐\n・姶良：火槍交易",
+      "kind": "main",
+      "dead": true,
+      "x": 1242,
+      "y": 540,
+      "families": [
+        {
+          "id": "shi",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "shenmei",
+      "personId": "p_shenmei",
+      "primary": true,
+      "name": "神美",
+      "role": "子昌之妻",
+      "note": "樓蘭之母，曾是先帝的上級妃卻不受寵，因怨恨而企圖傾覆國家。死於火槍炸膛。\n\n日文：神美\n\n【全部關係】\n・樓蘭：母女(反抗)\n・子昌：夫妻\n・翠苓：虐待繼女\n・大寶：侍女\n・先帝：受冷落而怨恨",
+      "kind": "main",
+      "dead": true,
+      "x": 1035,
+      "y": 540,
+      "families": [
+        {
+          "id": "shi",
+          "kind": "married"
+        }
+      ]
+    },
+    {
+      "id": "suirei",
+      "personId": "p_suirei",
+      "primary": true,
+      "name": "翠苓",
+      "role": "懂假死藥的宮女",
+      "note": "子昌的長女，本名子翠，先帝的外孫女。精通藥學，會調製假死藥。現在由阿多監管，照顧子家的孩子。\n\n日文：翠苓\n\n【全部關係】\n・深綠：合謀\n・子昌：父女\n・樓蘭：異母姊妹\n・神美：虐待繼女\n・翠苓之母：母女\n・前宮廷醫官：養育・授藥\n・貓貓：藥學同好・綁架\n・壬氏：曾策劃暗殺\n・阿多：收留監管\n・子家的孩子們：照顧\n・泰然：被他單戀",
+      "kind": "main",
+      "dead": false,
+      "x": 1346,
+      "y": 820,
+      "families": [
+        {
+          "id": "shi",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "taihou",
+      "personId": "p_taihou",
+      "primary": true,
+      "name": "大寶",
+      "role": "神美的侍女",
+      "note": "神美的侍女，被先帝臨幸生下一女，卻被誣陷私通。翠苓的外婆。\n\n日文：大宝\n\n【全部關係】\n・深綠：朋友\n・翠苓之母：母女\n・先帝：臨幸\n・神美：侍女",
+      "kind": "main",
+      "dead": true,
+      "x": 1449,
+      "y": 260,
+      "families": []
+    },
+    {
+      "id": "suireimom",
+      "personId": "p_suireimom",
+      "primary": true,
+      "name": "翠苓之母",
+      "role": "子昌的前妻",
+      "note": "先帝與大寶的女兒，不被承認的公主。子昌的第一任妻子。\n\n日文：翠苓の母\n\n【全部關係】\n・翠苓：母女\n・子昌：前妻\n・大寶：母女\n・先帝：不被承認的父女",
+      "kind": "main",
+      "dead": true,
+      "x": 1449,
+      "y": 540,
+      "families": [
+        {
+          "id": "shi",
+          "kind": "married"
+        }
+      ]
+    },
+    {
+      "id": "oldmed",
+      "personId": "p_oldmed",
+      "primary": true,
+      "name": "前宮廷醫官",
+      "role": "翠苓的師父",
+      "note": "翠苓的師父，研究假死藥後失去記憶。左膳曾照顧他。\n\n日文：元後宮医官\n\n【全部關係】\n・左膳：照顧・學藥\n・翠苓：養育・授藥",
+      "kind": "main",
+      "dead": false,
+      "x": 1518,
+      "y": 820,
+      "families": []
+    },
+    {
+      "id": "shikids",
+      "personId": "p_shikids",
+      "primary": true,
+      "name": "子家的孩子們",
+      "role": "由阿多收養",
+      "note": "服下假死藥後「死而復生」的孩子，住在阿多的離宮。\n\n日文：子の一族の子ども\n\n【全部關係】\n・阿多：收留撫養\n・翠苓：照顧\n・樓蘭：保住性命\n・趙迂：同族",
+      "kind": "main",
+      "dead": false,
+      "x": 1346,
+      "y": 1100,
+      "families": [
+        {
+          "id": "shi",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "gaoshun",
+      "personId": "p_gaoshun",
+      "primary": true,
+      "name": "高順",
+      "role": "壬氏的輔佐",
+      "note": "【馬】輔佐壬氏的武官，假扮宦官。皇帝與阿多的青梅竹馬，凡事都要操心的苦命人。\n\n日文：高順\n\n【全部關係】\n・壬氏：輔佐・守護\n・皇帝：青梅竹馬\n・阿多：青梅竹馬\n・桃美：夫妻\n・馬閃：父子\n・馬良：父子\n・麻美：父女\n・貓貓：叫她「小貓」",
+      "kind": "main",
+      "dead": false,
+      "x": 2291,
+      "y": 1100,
+      "families": [
+        {
+          "id": "ma",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "taomei",
+      "personId": "p_taomei",
+      "primary": true,
+      "name": "桃美",
+      "role": "高順之妻",
+      "note": "【馬】高順之妻，年長六歲。壬氏的乳母，馬家的實權人物。\n\n日文：桃美\n\n【全部關係】\n・高順：夫妻\n・壬氏：乳母\n・馬閃：母子\n・馬良：母子\n・麻美：母女",
+      "kind": "main",
+      "dead": false,
+      "x": 2498,
+      "y": 1100,
+      "families": [
+        {
+          "id": "ma",
+          "kind": "married"
+        }
+      ]
+    },
+    {
+      "id": "basen",
+      "personId": "p_basen",
+      "primary": true,
+      "name": "馬閃",
+      "role": "壬氏的護衛",
+      "note": "【馬】壬氏的護衛兼乳兄弟，怪力驚人。養了一隻叫舒鳧的鴨子。與里樹的婚事正在推進。\n\n日文：馬閃\n\n【全部關係】\n・高順：父子\n・桃美：母子\n・壬氏：護衛・乳兄弟\n・里樹：兩情相悅・議婚中\n・憂炎：為里樹教訓他",
+      "kind": "main",
+      "dead": false,
+      "x": 2884,
+      "y": 1380,
+      "families": [
+        {
+          "id": "ma",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "baryo",
+      "personId": "p_baryo",
+      "primary": true,
+      "name": "馬良",
+      "role": "文官・怕生",
+      "note": "【馬】高順的長子。科舉進士，但身體虛弱又怕生。\n\n日文：馬良\n\n【全部關係】\n・高順：父子\n・桃美：母子\n・壬氏：處理公務\n・雀：夫妻",
+      "kind": "main",
+      "dead": false,
+      "x": 2470,
+      "y": 1380,
+      "families": [
+        {
+          "id": "ma",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "maamei",
+      "personId": "p_maamei",
+      "primary": true,
+      "name": "麻美",
+      "role": "高順的長女",
+      "note": "【馬】高順的長女，個性強悍。連同雀的孩子一起撫養。\n\n日文：麻美\n\n【全部關係】\n・高順：父女\n・桃美：母女\n・馬琴：夫妻\n・雀：妯娌好友",
+      "kind": "main",
+      "dead": false,
+      "x": 2263,
+      "y": 1380,
+      "families": [
+        {
+          "id": "ma",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "bakin",
+      "personId": "p_bakin",
+      "primary": true,
+      "name": "馬琴",
+      "role": "東宮的護衛",
+      "note": "【馬】麻美的丈夫，東宮的護衛武官。\n\n日文：馬琴\n\n【全部關係】\n・麻美：夫妻\n・東宮：護衛",
+      "kind": "main",
+      "dead": false,
+      "x": 2084,
+      "y": 1380,
+      "families": [
+        {
+          "id": "ma",
+          "kind": "married"
+        }
+      ]
+    },
+    {
+      "id": "chue",
+      "personId": "p_chue",
+      "primary": true,
+      "name": "雀",
+      "role": "馬良之妻・玉鶯夫人之女",
+      "note": "【巳】馬良之妻，表面愛搞笑，實為諜報家族巳家的人。生母是拋棄她的玉鶯夫人。為保護貓貓，右手重傷。\n\n日文：雀／麻雀\n\n【全部關係】\n・馬良：夫妻\n・貓貓：護衛・開導\n・壬氏：侍女\n・阿多：下達密令\n・魯侍郎：師徒\n・卯純：收為己用\n・玉鶯夫人：拋棄她的生母\n・虎狼：同母異父姊弟\n・麻美：妯娌好友",
+      "kind": "main",
+      "dead": false,
+      "x": 2663,
+      "y": 1380,
+      "families": [
+        {
+          "id": "ma",
+          "kind": "married"
+        },
+        {
+          "id": "mi",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "lu",
+      "personId": "p_lu",
+      "primary": true,
+      "name": "魯侍郎",
+      "role": "巳家・雀的師父",
+      "note": "【巳】禮部次官，姚的叔父，也是雀的師父。\n\n日文：魯侍郎\n\n【全部關係】\n・雀：師徒\n・姚：叔姪\n・玉鶯夫人：同屬巳家",
+      "kind": "main",
+      "dead": false,
+      "x": 2663,
+      "y": 1640,
+      "families": [
+        {
+          "id": "mi",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "uryu",
+      "personId": "p_uryu",
+      "primary": true,
+      "name": "卯柳",
+      "role": "里樹之父",
+      "note": "【卯】里樹的父親，入贅成為家主。誤以為里樹不是親生，長年冷落她，後來失勢。\n\n日文：卯柳\n\n【全部關係】\n・里樹：父女(冷落)\n・卯純：父子\n・里樹的異母姊：父女\n・里樹之母：夫妻\n・里樹的外公：逐出家門",
+      "kind": "main",
+      "dead": false,
+      "x": 3195,
+      "y": 260,
+      "families": [
+        {
+          "id": "u",
+          "kind": "married"
+        }
+      ]
+    },
+    {
+      "id": "ujun",
+      "personId": "p_ujun",
+      "primary": true,
+      "name": "卯純",
+      "role": "里樹的異母兄",
+      "note": "【卯】里樹的異母兄長，擅長暗中散布流言。李白的部下，被雀看中。\n\n日文：卯純\n\n【全部關係】\n・雀：收為己用\n・卯柳：父子\n・里樹：異母兄妹\n・李白：部下",
+      "kind": "main",
+      "dead": false,
+      "x": 3271,
+      "y": 540,
+      "families": [
+        {
+          "id": "u",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "yako",
+      "personId": "p_yako",
+      "primary": true,
+      "name": "里樹的異母姊",
+      "role": "又名夜光",
+      "note": "【卯】從小欺負里樹。網路版中名為夜光。\n\n日文：夜光\n\n【全部關係】\n・卯柳：父女\n・里樹：欺負妹妹",
+      "kind": "main",
+      "dead": false,
+      "x": 3443,
+      "y": 540,
+      "families": [
+        {
+          "id": "u",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "ugrandpa",
+      "personId": "p_ugrandpa",
+      "primary": true,
+      "name": "里樹的外公",
+      "role": "卯家前家主",
+      "note": "【卯】重新掌權的前任家主，非常疼愛里樹。\n\n日文：里樹の祖父\n\n【全部關係】\n・里樹：疼愛外孫女\n・里樹之母：父女\n・卯柳：逐出家門\n・辰家老夫人：解開數十年心結",
+      "kind": "main",
+      "dead": false,
+      "x": 3002,
+      "y": 0,
+      "families": [
+        {
+          "id": "u",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "lishumom",
+      "personId": "p_lishumom",
+      "primary": true,
+      "name": "里樹之母",
+      "role": "阿多的摯友",
+      "note": "【卯】皇帝與阿多的青梅竹馬，在里樹年幼時過世。\n\n日文：里樹の母\n\n【全部關係】\n・里樹的外公：父女\n・里樹：母女\n・卯柳：夫妻\n・阿多：摯友\n・皇帝：青梅竹馬",
+      "kind": "main",
+      "dead": true,
+      "x": 3002,
+      "y": 260,
+      "families": [
+        {
+          "id": "u",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "youyan",
+      "personId": "p_youyan",
+      "primary": true,
+      "name": "憂炎",
+      "role": "辰家・糾纏姚",
+      "note": "【辰】糾纏姚，與羅半他哥決鬥落敗。之後又放火燒了天祐父親的家。\n\n日文：憂炎\n\n【全部關係】\n・天祐的父親：縱火\n・辰家老夫人：同族\n・姚：糾纏\n・羅半他哥：決鬥獲勝\n・馬閃：為里樹教訓他",
+      "kind": "main",
+      "dead": false,
+      "x": 3436,
+      "y": 260,
+      "families": [
+        {
+          "id": "tatsu",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "tatsulady",
+      "personId": "p_tatsulady",
+      "primary": true,
+      "name": "辰家老夫人",
+      "role": "辰家長輩",
+      "note": "【辰】因為傳家寶，與卯家不和數十年，後來在羅家協助下解開心結。\n\n日文：辰の大奥さま\n\n【全部關係】\n・里樹的外公：解開數十年心結\n・憂炎：同族",
+      "kind": "main",
+      "dead": false,
+      "x": 3436,
+      "y": 0,
+      "families": [
+        {
+          "id": "tatsu",
+          "kind": "married"
+        }
+      ]
+    },
+    {
+      "id": "liu",
+      "personId": "p_liu",
+      "primary": true,
+      "name": "劉醫官",
+      "role": "宮廷醫官之首",
+      "note": "上級醫官。與羅門一起留學西方，救過他的命。對貓貓要求嚴格。\n\n日文：劉医官\n\n【全部關係】\n・羅門：留學同伴・恩人\n・貓貓：嚴格的上司\n・劉小母：兄妹",
+      "kind": "main",
+      "dead": false,
+      "x": 2070,
+      "y": 2200,
+      "families": [
+        {
+          "id": "med",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "liuaunt",
+      "personId": "p_liuaunt",
+      "primary": true,
+      "name": "劉小母",
+      "role": "劉醫官的妹妹",
+      "note": "劉醫官的妹妹，醫學知識不輸醫官。\n\n日文：劉小母\n\n【全部關係】\n・劉醫官：兄妹\n・水蓮：意氣相投",
+      "kind": "main",
+      "dead": false,
+      "x": 2249,
+      "y": 2200,
+      "families": [
+        {
+          "id": "med",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "yang",
+      "personId": "p_yang",
+      "primary": true,
+      "name": "楊醫官",
+      "role": "專司解剖的醫官",
+      "note": "上級醫官，西都出身，個性隨和。發掘了天祐。\n\n日文：楊医官\n\n【全部關係】\n・羅門：同僚\n・天祐：師徒",
+      "kind": "main",
+      "dead": false,
+      "x": 1849,
+      "y": 2200,
+      "families": [
+        {
+          "id": "med",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "li",
+      "personId": "p_li",
+      "primary": true,
+      "name": "李醫官",
+      "role": "貓貓的前輩",
+      "note": "中級醫官。西都之行後練出一身肌肉，連同事都認不出來。\n\n日文：李医官\n\n【全部關係】\n・貓貓：前輩\n・王旺：同期\n・熊貓：介紹書店",
+      "kind": "main",
+      "dead": false,
+      "x": 2070,
+      "y": 1960,
+      "families": [
+        {
+          "id": "med",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "lao",
+      "personId": "p_lao",
+      "primary": true,
+      "name": "老醫官",
+      "role": "天花倖存者",
+      "note": "資深醫官，出身醫師世家，得過天花。克用受傷後在他家休養。\n\n日文：老医官\n\n【全部關係】\n・妤：天花倖存者\n・克用：收容療傷",
+      "kind": "main",
+      "dead": false,
+      "x": 2788,
+      "y": 1960,
+      "families": [
+        {
+          "id": "med",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "yao",
+      "personId": "p_yao",
+      "primary": true,
+      "name": "姚",
+      "role": "魯侍郎的姪女",
+      "note": "貓貓的同事，好強的大小姐。對羅半抱有好感。網路版中已搬回老家。\n\n日文：姚\n\n【全部關係】\n・羅半：好感\n・三番：情敵\n・魯侍郎：叔姪\n・憂炎：糾纏\n・貓貓：同期好友\n・燕燕：愛重的小姐\n・長紗：直言不諱\n・羅半他哥：受他相助",
+      "kind": "main",
+      "dead": false,
+      "x": 1297,
+      "y": 1960,
+      "families": [
+        {
+          "id": "med",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "enen",
+      "personId": "p_enen",
+      "primary": true,
+      "name": "燕燕",
+      "role": "姚的侍女兼同事",
+      "note": "貓貓的同事，原本是姚的侍女，一切以姚為中心。\n\n日文：燕燕\n\n【全部關係】\n・羅半他哥：一見傾心\n・天祐：單戀\n・貓貓：同期好友\n・姚：愛重的小姐\n・長紗：後輩",
+      "kind": "main",
+      "dead": false,
+      "x": 1504,
+      "y": 1960,
+      "families": [
+        {
+          "id": "med",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "tianyu",
+      "personId": "p_tianyu",
+      "primary": true,
+      "name": "天祐",
+      "role": "愛解剖的醫官",
+      "note": "醫官，解剖技術一流，但個性輕浮。華佗的後代，女華的堂弟。\n\n日文：天祐\n\n【全部關係】\n・女華：堂姊弟\n・華佗：祖先\n・天祐的父親：父子\n・楊醫官：師徒\n・貓貓：損友同事\n・燕燕：單戀",
+      "kind": "main",
+      "dead": false,
+      "x": 1849,
+      "y": 1960,
+      "families": [
+        {
+          "id": "med",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "tianyudad",
+      "personId": "p_tianyudad",
+      "primary": true,
+      "name": "天祐的父親",
+      "role": "獵戶",
+      "note": "正派的獵人。家中藏有華佗的線索，房子被憂炎等人燒毀。\n\n日文：天祐の父\n\n【全部關係】\n・天祐：父子\n・女華：伯叔與姪女\n・憂炎：縱火",
+      "kind": "main",
+      "dead": false,
+      "x": 2277,
+      "y": 1680,
+      "families": []
+    },
+    {
+      "id": "kada",
+      "personId": "p_kada",
+      "primary": true,
+      "name": "華佗",
+      "role": "皇族醫官",
+      "note": "很久以前的皇族醫官，因解剖皇子遺體而遭處死。天祐與女華的祖先。\n\n日文：華佗\n\n【全部關係】\n・天祐：祖先\n・女華：祖先",
+      "kind": "main",
+      "dead": true,
+      "x": 2470,
+      "y": 1680,
+      "families": []
+    },
+    {
+      "id": "yo",
+      "personId": "p_yo",
+      "primary": true,
+      "name": "妤",
+      "role": "天花倖存者",
+      "note": "醫官助手，貓貓的後輩。因為克用事先接種而躲過天花，再會時卻先揍了他一拳。\n\n日文：妤\n\n【全部關係】\n・克用：接種救命恩人\n・妤村的村長：同村\n・老醫官：天花倖存者\n・貓貓：後輩\n・長紗：同期",
+      "kind": "main",
+      "dead": false,
+      "x": 2608,
+      "y": 1960,
+      "families": [
+        {
+          "id": "med",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "changsha",
+      "personId": "p_changsha",
+      "primary": true,
+      "name": "長紗",
+      "role": "新進醫官助手",
+      "note": "醫官助手，貓貓的後輩。祖母是咒術師，說話很直接。\n\n日文：長紗\n\n【全部關係】\n・貓貓：後輩\n・姚：直言不諱\n・妤：同期\n・燕燕：後輩",
+      "kind": "main",
+      "dead": false,
+      "x": 2608,
+      "y": 2200,
+      "families": [
+        {
+          "id": "med",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "wangwang",
+      "personId": "p_wangwang",
+      "primary": true,
+      "name": "王旺",
+      "role": "掌管藥材",
+      "note": "高個子前輩醫官，貓貓心裡叫他「汪汪前輩」。很會照顧後輩。\n\n日文：王旺／長先輩\n\n【全部關係】\n・李醫官：同期\n・貓貓：前輩・共管藥材",
+      "kind": "main",
+      "dead": false,
+      "x": 2249,
+      "y": 1960,
+      "families": [
+        {
+          "id": "med",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "tairan",
+      "personId": "p_tairan",
+      "primary": true,
+      "name": "泰然",
+      "role": "醫官",
+      "note": "擅長麻醉的醫官。曾想向翠苓求婚，因協助她詐死而被降職。\n\n日文：泰然\n\n【全部關係】\n・翠苓：被他單戀",
+      "kind": "main",
+      "dead": false,
+      "x": 2429,
+      "y": 2200,
+      "families": [
+        {
+          "id": "med",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "villagehead",
+      "personId": "p_villagehead",
+      "primary": true,
+      "name": "妤村的村長",
+      "role": "曾驅逐克用",
+      "note": "村長兼咒術師，當年趕走了克用。後來模仿他替孩子接種，引發第 16 卷的天花事件，又刺傷克用。最後登場時在獄中已經病危。\n\n日文：妤の村の村長\n\n【全部關係】\n・克用：驅逐・刺傷\n・妤：同村",
+      "kind": "main",
+      "dead": false,
+      "x": 2981,
+      "y": 2200,
+      "families": [
+        {
+          "id": "pox",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "lihaku",
+      "personId": "p_lihaku",
+      "primary": true,
+      "name": "李白",
+      "role": "武官",
+      "note": "熱血武官，貓貓私下叫他「駄犬」。迷上白鈴，為了替她贖身而努力升官。\n\n日文：李白\n\n【全部關係】\n・白鈴：想替她贖身\n・貓貓：可靠的朋友\n・壬氏：信任的部下\n・卯純：部下",
+      "kind": "main",
+      "dead": false,
+      "x": 1697,
+      "y": 1440,
+      "families": []
+    },
+    {
+      "id": "onso",
+      "personId": "p_onso",
+      "primary": true,
+      "name": "音操",
+      "role": "羅漢的副官",
+      "note": "羅漢的副官，整天胃痛。\n\n日文：音操\n\n【全部關係】\n・羅漢：副官",
+      "kind": "main",
+      "dead": false,
+      "x": 28,
+      "y": 1640,
+      "families": [
+        {
+          "id": "lakan",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "rikuson",
+      "personId": "p_rikuson",
+      "primary": true,
+      "name": "陸孫",
+      "role": "戌家遺孤・羅漢前副官",
+      "note": "羅漢的前副官，過目不忘人臉。真實身分是被滅門的戌家遺孤。在西都刺殺了仇人玉鶯。\n\n日文：陸孫\n\n【全部關係】\n・羅漢：前副官\n・玉鶯：滅門之仇・刺殺\n・白羽・黑羽・赤羽：表兄妹\n・玉袁：保護戌家遺孤\n・玉葉：幼時相識\n・飛龍：共事\n・鴟梟：輔佐\n・貓貓：舊識",
+      "kind": "main",
+      "dead": false,
+      "x": 3836,
+      "y": 820,
+      "families": []
+    },
+    {
+      "id": "gyokuen",
+      "personId": "p_gyokuen",
+      "primary": true,
+      "name": "玉袁",
+      "role": "西都之主・玉葉養父",
+      "note": "玉葉等 13 名子女的父親，西都的大商人兼領主。子女其實都沒有血緣，他是刻意隱瞞的養父。\n\n日文：玉袁\n\n【全部關係】\n・玉葉：名為父女，無血緣\n・玉鶯：名為父子，無血緣\n・大海：名為父子，無血緣\n・西母：夫妻\n・陸孫：保護戌家遺孤",
+      "kind": "main",
+      "dead": false,
+      "x": 3892,
+      "y": 260,
+      "families": [
+        {
+          "id": "gyoku",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "seibo",
+      "personId": "p_seibo",
+      "primary": true,
+      "name": "西母",
+      "role": "玉鶯之母",
+      "note": "玉袁的正妻，風讀之民出身。曾被賣為奴隸，期間懷了玉鶯。\n\n日文：西母\n\n【全部關係】\n・玉袁：夫妻\n・玉鶯：母子",
+      "kind": "main",
+      "dead": true,
+      "x": 4181,
+      "y": 260,
+      "families": [
+        {
+          "id": "gyoku",
+          "kind": "married"
+        }
+      ]
+    },
+    {
+      "id": "gyokuou",
+      "personId": "p_gyokuou",
+      "primary": true,
+      "name": "玉鶯",
+      "role": "西都代理領主",
+      "note": "玉袁的長子，憎恨異族。為了隱瞞身世而害戌家滅門，又想對砂歐開戰，最後死於陸孫之手。\n\n日文：玉鶯\n\n【全部關係】\n・玉袁：名為父子，無血緣\n・西母：母子\n・拓跋：異母兄弟・殺害\n・玉鶯夫人：夫妻\n・玉葉：排擠胡人妹妹\n・陸孫：滅門之仇・刺殺\n・雅琴：養女\n・鴟梟：父子\n・銀星：父女\n・飛龍：父子\n・虎狼：父子\n・壬氏：政治角力",
+      "kind": "main",
+      "dead": true,
+      "x": 4195,
+      "y": 540,
+      "families": [
+        {
+          "id": "gyoku",
+          "kind": "adopted"
+        }
+      ]
+    },
+    {
+      "id": "gyokuouwife",
+      "personId": "p_gyokuouwife",
+      "primary": true,
+      "name": "玉鶯夫人",
+      "role": "雀的生母",
+      "note": "巳家的間諜。流落砂歐時與商人生下雀，之後拋夫棄女回到西都。\n\n日文：玉鶯の妻\n\n【全部關係】\n・雀：拋棄她的生母\n・魯侍郎：同屬巳家\n・玉鶯：夫妻\n・鴟梟：母子\n・虎狼：母子・栽培為諜",
+      "kind": "main",
+      "dead": false,
+      "x": 4388,
+      "y": 540,
+      "families": [
+        {
+          "id": "gyoku",
+          "kind": "married"
+        },
+        {
+          "id": "mi",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "takubatsu",
+      "personId": "p_takubatsu",
+      "primary": true,
+      "name": "拓跋",
+      "role": "化名林小人",
+      "note": "玉鶯的乳兄弟，其實是同父異母的親兄弟。化名「林小人」，最後被玉鶯殺害。\n\n日文：拓跋／林小人\n\n【全部關係】\n・玉鶯：異母兄弟・殺害\n・林大人：假扮親戚照顧",
+      "kind": "main",
+      "dead": true,
+      "x": 4002,
+      "y": 540,
+      "families": []
+    },
+    {
+      "id": "lintaijin",
+      "personId": "p_lintaijin",
+      "primary": true,
+      "name": "林大人",
+      "role": "羅漢棋友・曾照顧拓跋",
+      "note": "西都的前史官，將棋名人，羅漢的舊識。\n\n日文：林大人\n\n【全部關係】\n・羅漢：棋友舊識\n・拓跋：假扮親戚照顧",
+      "kind": "main",
+      "dead": false,
+      "x": 207,
+      "y": 1640,
+      "families": [
+        {
+          "id": "lakan",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "shikyo",
+      "personId": "p_shikyo",
+      "primary": true,
+      "name": "鴟梟",
+      "role": "長男",
+      "note": "玉鶯的長子，經營鏢局的豪爽男子。最後接下西都領主之位。\n\n日文：鴟梟\n\n【全部關係】\n・玉鶯：父子\n・玉鶯夫人：母子\n・虎狼：暗算長兄\n・玉隼：父子\n・小紅：親近的舅舅\n・貓貓：治療重傷\n・陸孫：輔佐",
+      "kind": "main",
+      "dead": false,
+      "x": 4030,
+      "y": 820,
+      "families": [
+        {
+          "id": "gyoku",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "yinxing",
+      "personId": "p_yinxing",
+      "primary": true,
+      "name": "銀星",
+      "role": "長女",
+      "note": "玉鶯的長女，小紅的母親。\n\n日文：銀星\n\n【全部關係】\n・玉鶯：父女\n・小紅：母女",
+      "kind": "main",
+      "dead": false,
+      "x": 4209,
+      "y": 820,
+      "families": [
+        {
+          "id": "gyoku",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "feilong",
+      "personId": "p_feilong",
+      "primary": true,
+      "name": "飛龍",
+      "role": "次男",
+      "note": "玉鶯的次子，認真的文官。\n\n日文：飛龍\n\n【全部關係】\n・玉鶯：父子\n・陸孫：共事",
+      "kind": "main",
+      "dead": false,
+      "x": 4375,
+      "y": 820,
+      "families": [
+        {
+          "id": "gyoku",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "hulan",
+      "personId": "p_hulan",
+      "primary": true,
+      "name": "虎狼",
+      "role": "三男・害貓貓被綁",
+      "note": "玉鶯的三子，受母親栽培為巳家的人。企圖害死長兄，讓壬氏統治西都，失敗後被帶回京城做事。\n\n日文：虎狼\n\n【全部關係】\n・雀：同母異父姊弟\n・玉鶯：父子\n・玉鶯夫人：母子・栽培為諜\n・鴟梟：暗算長兄\n・壬氏：帶回京城效力\n・貓貓：害她被綁架\n・理人國四王子：安排看診",
+      "kind": "main",
+      "dead": false,
+      "x": 4540,
+      "y": 820,
+      "families": [
+        {
+          "id": "gyoku",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "gyokujun",
+      "personId": "p_gyokujun",
+      "primary": true,
+      "name": "玉隼",
+      "role": "鴟梟之子",
+      "note": "鴟梟的兒子，被寵壞的小霸王。\n\n日文：玉隼\n\n【全部關係】\n・鴟梟：父子\n・小紅：欺負表妹",
+      "kind": "main",
+      "dead": false,
+      "x": 4030,
+      "y": 1100,
+      "families": [
+        {
+          "id": "gyoku",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "xiaohong",
+      "personId": "p_xiaohong",
+      "primary": true,
+      "name": "小紅",
+      "role": "銀星之女",
+      "note": "銀星的女兒，髮色偏淺。曾因吞食頭髮造成腸阻塞，由貓貓等人開刀救回。\n\n日文：小紅\n\n【全部關係】\n・銀星：母女\n・玉隼：欺負表妹\n・鴟梟：親近的舅舅\n・貓貓：開刀救治",
+      "kind": "main",
+      "dead": false,
+      "x": 4209,
+      "y": 1100,
+      "families": [
+        {
+          "id": "gyoku",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "dahai",
+      "personId": "p_dahai",
+      "primary": true,
+      "name": "大海",
+      "role": "玉葉的兄長",
+      "note": "玉袁的三子，掌管港口，支持玉葉。\n\n日文：大海\n\n【全部關係】\n・玉袁：名為父子，無血緣\n・玉葉：兄妹・支持者",
+      "kind": "main",
+      "dead": false,
+      "x": 3836,
+      "y": 540,
+      "families": [
+        {
+          "id": "gyoku",
+          "kind": "adopted"
+        }
+      ]
+    },
+    {
+      "id": "ailin",
+      "personId": "p_ailin",
+      "primary": true,
+      "name": "愛凜",
+      "role": "砂歐特使→中級妃",
+      "note": "砂歐使節，之後尋求庇護而成為中級妃。\n\n日文：愛凛\n\n【全部關係】\n・姶良：堂姊妹(決裂)\n・砂歐的巫女：尊敬的恩師\n・羅半：尋求庇護\n・皇帝：中級妃",
+      "kind": "main",
+      "dead": false,
+      "x": 4775,
+      "y": 540,
+      "families": [
+        {
+          "id": "shaoh",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "aila",
+      "personId": "p_aila",
+      "primary": true,
+      "name": "姶良",
+      "role": "砂歐特使",
+      "note": "砂歐使節，愛凜的堂姊妹。向子家走私火槍，並指使白娘娘。\n\n日文：姶良\n\n【全部關係】\n・愛凜：堂姊妹(決裂)\n・砂歐的巫女：陷害\n・白娘娘：指使\n・子昌：火槍交易",
+      "kind": "main",
+      "dead": false,
+      "x": 4968,
+      "y": 540,
+      "families": [
+        {
+          "id": "shaoh",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "miko",
+      "personId": "p_miko",
+      "primary": true,
+      "name": "砂歐的巫女",
+      "role": "假死後由阿多收留",
+      "note": "白子。療養為名來到茘國，假死後由阿多收留。\n\n日文：巫女\n\n【全部關係】\n・愛凜：尊敬的恩師\n・姶良：陷害\n・阿多：收留\n・貓貓：假死協議",
+      "kind": "main",
+      "dead": false,
+      "x": 5161,
+      "y": 540,
+      "families": [
+        {
+          "id": "shaoh",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "bainiang",
+      "personId": "p_bainiang",
+      "primary": true,
+      "name": "白娘娘",
+      "role": "受姶良指使陷害里樹",
+      "note": "白髮紅眼的「白蛇仙女」，在各地作亂，並陷害里樹。\n\n日文：白娘々\n\n【全部關係】\n・姶良：指使\n・里樹：陷害",
+      "kind": "main",
+      "dead": false,
+      "x": 4968,
+      "y": 820,
+      "families": [
+        {
+          "id": "shaoh",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "prince4",
+      "personId": "p_prince4",
+      "primary": true,
+      "name": "理人國四王子",
+      "role": "由虎狼牽線求診",
+      "note": "男扮女裝潛入茘國，虎狼請貓貓為他看診。\n\n日文：第四王子\n\n【全部關係】\n・虎狼：安排看診\n・貓貓：患者",
+      "kind": "main",
+      "dead": false,
+      "x": 4775,
+      "y": 820,
+      "families": [
+        {
+          "id": "shaoh",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "ruoqing",
+      "personId": "p_ruoqing",
+      "primary": true,
+      "name": "若晴",
+      "role": "已故的中級妃",
+      "note": "【未】五年前過世的中級妃。曾被水賊擄走並生下沐清，刺傷化蛇後逃出，為了避禍而入宮。頭皮上刺有藏寶圖。\n\n日文：若晴\n\n【全部關係】\n・沐清：親生母子\n・化蛇：擄走・遭她刺傷\n・銀山：一起逃出・侍女長\n・未滝：父女\n・秋雨：母女\n・皇帝：已故中級妃\n・壬氏：護送遺體返鄉",
+      "kind": "main",
+      "dead": true,
+      "x": 593,
+      "y": 540,
+      "families": [
+        {
+          "id": "wei",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "muqing",
+      "personId": "p_muqing",
+      "primary": true,
+      "name": "沐清",
+      "role": "未家庶子",
+      "note": "【未】以未滝庶子的身分長大，其實是若晴與化蛇之子。最後把若晴、銀山、秋雨都視為母親。\n\n日文：沐清\n\n【全部關係】\n・若晴：親生母子\n・化蛇：親生父子\n・銀山：異母姊弟・捨命相護\n・未滝：名為父子，實為祖孫\n・秋雨：育養之母，實為外婆\n・貓貓：一起被擄・相救\n・水蛇：綁架\n・壬氏：不追究身世",
+      "kind": "main",
+      "dead": false,
+      "x": 400,
+      "y": 820,
+      "families": [
+        {
+          "id": "wei",
+          "kind": "adopted"
+        }
+      ]
+    },
+    {
+      "id": "weilong",
+      "personId": "p_weilong",
+      "primary": true,
+      "name": "未滝",
+      "role": "若晴之父",
+      "note": "【未】未南州的領主，未家家主。知道沐清的身世，仍把他當家人保護。\n\n日文：未滝\n\n【全部關係】\n・若晴：父女\n・秋雨：夫妻\n・未泉：父子\n・沐清：名為父子，實為祖孫\n・皇帝：臣屬",
+      "kind": "main",
+      "dead": false,
+      "x": 580,
+      "y": 260,
+      "families": [
+        {
+          "id": "wei",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "qiuyu",
+      "personId": "p_qiuyu",
+      "primary": true,
+      "name": "秋雨",
+      "role": "若晴之母",
+      "note": "【未】未滝之妻，名義上是沐清的嫡母，實際上是外婆。\n\n日文：秋雨\n\n【全部關係】\n・若晴：母女\n・未滝：夫妻\n・沐清：育養之母，實為外婆",
+      "kind": "main",
+      "dead": false,
+      "x": 773,
+      "y": 260,
+      "families": [
+        {
+          "id": "wei",
+          "kind": "married"
+        }
+      ]
+    },
+    {
+      "id": "weiquan",
+      "personId": "p_weiquan",
+      "primary": true,
+      "name": "未泉",
+      "role": "若晴的兄弟",
+      "note": "【未】未家長子。\n\n日文：未泉\n\n【全部關係】\n・未滝：父子",
+      "kind": "main",
+      "dead": false,
+      "x": 773,
+      "y": 540,
+      "families": [
+        {
+          "id": "wei",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "yinshan",
+      "personId": "p_yinshan",
+      "primary": true,
+      "name": "銀山",
+      "role": "若晴的侍女長",
+      "note": "若晴的侍女長，現在侍奉沐清。真實身分是水賊頭領之女青青。為保護沐清而中槍，留在崩塌的洞窟中，遺體沒有被找到。\n\n（生死不明）\n\n日文：銀山／青々\n\n【全部關係】\n・化蛇：父女\n・水蛇：姊弟・遭怨恨\n・若晴：一起逃出・侍女長\n・沐清：異母姊弟・捨命相護",
+      "kind": "main",
+      "dead": false,
+      "x": 207,
+      "y": 1100,
+      "families": []
+    },
+    {
+      "id": "shuishe",
+      "personId": "p_shuishe",
+      "primary": true,
+      "name": "水蛇",
+      "role": "盜賊首領",
+      "note": "水賊「化蛇團」現任頭領。認為姊姊青青拋棄了自己，懷恨在心。\n\n日文：水蛇\n\n【全部關係】\n・化蛇：父子\n・銀山：姊弟・遭怨恨\n・永昌：撫養・部下\n・沐清：綁架\n・貓貓：挾持",
+      "kind": "main",
+      "dead": true,
+      "x": 28,
+      "y": 820,
+      "families": [
+        {
+          "id": "bandit",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "huashe",
+      "personId": "p_huashe",
+      "primary": true,
+      "name": "化蛇",
+      "role": "前任盜賊首領",
+      "note": "化蛇團前任頭領，把藏寶圖分別刺在若晴與沐清的頭皮上。\n\n日文：化蛇\n\n【全部關係】\n・沐清：親生父子\n・若晴：擄走・遭她刺傷\n・銀山：父女\n・水蛇：父子",
+      "kind": "main",
+      "dead": true,
+      "x": 193,
+      "y": 540,
+      "families": [
+        {
+          "id": "bandit",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "yongchang",
+      "personId": "p_yongchang",
+      "primary": true,
+      "name": "永昌",
+      "role": "撫養水蛇的部下",
+      "note": "水蛇的部下，原本是他母親的護衛，一手帶大水蛇。\n\n日文：永昌\n\n【全部關係】\n・水蛇：撫養・部下",
+      "kind": "main",
+      "dead": false,
+      "x": 28,
+      "y": 1100,
+      "families": [
+        {
+          "id": "bandit",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "xiongmao",
+      "personId": "p_xiongmao",
+      "primary": true,
+      "name": "熊貓",
+      "role": "桃花書店老闆娘",
+      "note": "「桃花書店」的老闆娘，名字讀作「Xiongmao」。正在幫貓貓追查惡女小說的抄寫者。\n\n日文：熊猫\n\n【全部關係】\n・貓貓：協助追查\n・張三：追查抄寫者\n・李醫官：介紹書店",
+      "kind": "main",
+      "dead": false,
+      "x": 621,
+      "y": 1100,
+      "families": []
+    },
+    {
+      "id": "zhangsan",
+      "personId": "p_zhangsan",
+      "primary": true,
+      "name": "張三",
+      "role": "把樓蘭寫成惡女",
+      "note": "惡女小說《樓蘭》的匿名作者。書中細節與子家城寨吻合，真實身分未明。\n\n日文：張三\n\n【全部關係】\n・熊貓：追查抄寫者\n・樓蘭：寫成惡女小說\n・趙迂：熱讀其書\n・左膳：看出城寨細節",
+      "kind": "main",
+      "dead": false,
+      "x": 800,
+      "y": 1100,
+      "families": []
+    },
+    {
+      "id": "ruiyue",
+      "personId": "p_jinshi",
+      "primary": false,
+      "name": "華瑞月",
+      "role": "皇弟・人稱月君",
+      "note": "和「壬氏」是同一人，詳細介紹請看該卡片。",
+      "kind": "title",
+      "linkLabel": "真實身分",
+      "secret": true,
+      "x": 2194,
+      "y": 540,
+      "families": [
+        {
+          "id": "royal",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "zicui",
+      "personId": "p_loulan",
+      "primary": false,
+      "name": "子翠",
+      "role": "愛蟲的下級宮女",
+      "note": "和「樓蘭」是同一人，詳細介紹請看該卡片。",
+      "kind": "disguise",
+      "linkLabel": "扮成宮女",
+      "secret": true,
+      "x": 1159,
+      "y": 1100,
+      "families": []
+    },
+    {
+      "id": "yuzao",
+      "personId": "p_loulan",
+      "primary": false,
+      "name": "玉藻",
+      "role": "子家覆滅後",
+      "note": "和「樓蘭」是同一人，詳細介紹請看該卡片。",
+      "kind": "alias",
+      "linkLabel": "改名遠走",
+      "secret": true,
+      "x": 980,
+      "y": 1100,
+      "families": []
+    },
+    {
+      "id": "qingqing",
+      "personId": "p_yinshan",
+      "primary": false,
+      "name": "青青",
+      "role": "水賊頭領之女",
+      "note": "和「銀山」是同一人，詳細介紹請看該卡片。",
+      "kind": "other",
+      "linkLabel": "真實身分",
+      "secret": true,
+      "x": 207,
+      "y": 820,
+      "families": [
+        {
+          "id": "bandit",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "xiangyu",
+      "personId": "p_chou",
+      "primary": false,
+      "name": "響迂",
+      "role": "子家的孩子",
+      "note": "和「趙迂」是同一人，詳細介紹請看該卡片。",
+      "kind": "other",
+      "linkLabel": "失憶前",
+      "secret": true,
+      "x": 952,
+      "y": 820,
+      "families": [
+        {
+          "id": "shi",
+          "kind": "birth"
+        }
+      ]
+    }
+  ],
+  "unions": [
+    {
+      "id": "u1",
+      "kind": "marriage",
+      "label": "",
+      "partners": [
+        "weilong",
+        "qiuyu"
+      ],
+      "children": [
+        {
+          "id": "ruoqing",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "weiquan",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "muqing",
+          "kind": "nominal",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "kind": "marriage",
+      "label": "",
+      "partners": [
+        "ruoqing"
+      ],
+      "children": [
+        {
+          "id": "muqing",
+          "kind": "blood",
+          "secret": true
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "kind": "marriage",
+      "label": "",
+      "partners": [
+        "huashe"
+      ],
+      "children": [
+        {
+          "id": "muqing",
+          "kind": "blood",
+          "secret": true
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "kind": "marriage",
+      "label": "",
+      "partners": [
+        "huashe"
+      ],
+      "children": [
+        {
+          "id": "qingqing",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "shuishe",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u5",
+      "kind": "marriage",
+      "label": "",
+      "partners": [
+        "jotei"
+      ],
+      "children": [
+        {
+          "id": "senka",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u6",
+      "kind": "marriage",
+      "label": "",
+      "partners": [
+        "senka",
+        "anshi"
+      ],
+      "children": [
+        {
+          "id": "emperor",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "baby",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "ruiyue",
+          "kind": "nominal",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u7",
+      "kind": "concubine",
+      "label": "臨幸",
+      "partners": [
+        "senka",
+        "taihou"
+      ],
+      "children": [
+        {
+          "id": "suireimom",
+          "kind": "illegit",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u8",
+      "kind": "marriage",
+      "label": "前妻",
+      "partners": [
+        "suireimom",
+        "shisho"
+      ],
+      "children": [
+        {
+          "id": "suirei",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u9",
+      "kind": "marriage",
+      "label": "",
+      "partners": [
+        "shisho",
+        "shenmei"
+      ],
+      "children": [
+        {
+          "id": "loulan",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u10",
+      "kind": "concubine",
+      "label": "前淑妃",
+      "partners": [
+        "emperor",
+        "ado"
+      ],
+      "children": [
+        {
+          "id": "jinshi",
+          "kind": "blood",
+          "secret": true
+        }
+      ]
+    },
+    {
+      "id": "u11",
+      "kind": "marriage",
+      "label": "",
+      "partners": [
+        "suiren"
+      ],
+      "children": [
+        {
+          "id": "ado",
+          "kind": "blood",
+          "secret": true
+        }
+      ]
+    },
+    {
+      "id": "u12",
+      "kind": "concubine",
+      "label": "中級妃",
+      "partners": [
+        "emperor",
+        "ruoqing"
+      ],
+      "children": []
+    },
+    {
+      "id": "u13",
+      "kind": "concubine",
+      "label": "淑妃",
+      "partners": [
+        "emperor",
+        "loulan"
+      ],
+      "children": []
+    },
+    {
+      "id": "u14",
+      "kind": "concubine",
+      "label": "賢妃",
+      "partners": [
+        "emperor",
+        "lihua"
+      ],
+      "children": [
+        {
+          "id": "rihuason",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u15",
+      "kind": "concubine",
+      "label": "前德妃",
+      "partners": [
+        "emperor",
+        "lishu"
+      ],
+      "children": []
+    },
+    {
+      "id": "u16",
+      "kind": "marriage",
+      "label": "皇后",
+      "partners": [
+        "emperor",
+        "gyokuyo"
+      ],
+      "children": [
+        {
+          "id": "lingli",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "togu",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u17",
+      "kind": "concubine",
+      "label": "中級妃",
+      "partners": [
+        "emperor",
+        "ailin"
+      ],
+      "children": []
+    },
+    {
+      "id": "u18",
+      "kind": "marriage",
+      "label": "",
+      "partners": [
+        "haowife",
+        "hao"
+      ],
+      "children": [
+        {
+          "id": "lai",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u19",
+      "kind": "concubine",
+      "label": "",
+      "partners": [
+        "hao",
+        "haomistress"
+      ],
+      "children": [
+        {
+          "id": "zhizi",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u20",
+      "kind": "marriage",
+      "label": "",
+      "partners": [
+        "ugrandpa"
+      ],
+      "children": [
+        {
+          "id": "lishumom",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u21",
+      "kind": "marriage",
+      "label": "",
+      "partners": [
+        "lishumom",
+        "uryu"
+      ],
+      "children": [
+        {
+          "id": "lishu",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u22",
+      "kind": "marriage",
+      "label": "",
+      "partners": [
+        "uryu"
+      ],
+      "children": [
+        {
+          "id": "ujun",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "yako",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u23",
+      "kind": "marriage",
+      "label": "",
+      "partners": [
+        "gyokuen",
+        "seibo"
+      ],
+      "children": [
+        {
+          "id": "gyokuou",
+          "kind": "nominal",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u24",
+      "kind": "marriage",
+      "label": "",
+      "partners": [
+        "gyokuen"
+      ],
+      "children": [
+        {
+          "id": "gyokuyo",
+          "kind": "nominal",
+          "secret": false
+        },
+        {
+          "id": "dahai",
+          "kind": "nominal",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u25",
+      "kind": "marriage",
+      "label": "",
+      "partners": [
+        "gyokuou",
+        "gyokuouwife"
+      ],
+      "children": [
+        {
+          "id": "shikyo",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "yinxing",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "feilong",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "hulan",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u26",
+      "kind": "marriage",
+      "label": "",
+      "partners": [
+        "shikyo"
+      ],
+      "children": [
+        {
+          "id": "gyokujun",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u27",
+      "kind": "marriage",
+      "label": "",
+      "partners": [
+        "yinxing"
+      ],
+      "children": [
+        {
+          "id": "xiaohong",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u28",
+      "kind": "marriage",
+      "label": "",
+      "partners": [
+        "gaoshun",
+        "taomei"
+      ],
+      "children": [
+        {
+          "id": "maamei",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "baryo",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "basen",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u29",
+      "kind": "marriage",
+      "label": "",
+      "partners": [
+        "bakin",
+        "maamei"
+      ],
+      "children": []
+    },
+    {
+      "id": "u30",
+      "kind": "marriage",
+      "label": "",
+      "partners": [
+        "baryo",
+        "chue"
+      ],
+      "children": []
+    },
+    {
+      "id": "u31",
+      "kind": "marriage",
+      "label": "",
+      "partners": [
+        "lagrandpa"
+      ],
+      "children": [
+        {
+          "id": "lafather",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "lakan",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u32",
+      "kind": "marriage",
+      "label": "",
+      "partners": [
+        "lafather"
+      ],
+      "children": [
+        {
+          "id": "lahanbro",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "lahan",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u33",
+      "kind": "marriage",
+      "label": "",
+      "partners": [
+        "lakan"
+      ],
+      "children": [
+        {
+          "id": "lahan",
+          "kind": "adopted",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u34",
+      "kind": "marriage",
+      "label": "",
+      "partners": [
+        "lakan",
+        "fengxian"
+      ],
+      "children": [
+        {
+          "id": "maomao",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u35",
+      "kind": "marriage",
+      "label": "",
+      "partners": [
+        "luomen"
+      ],
+      "children": [
+        {
+          "id": "maomao",
+          "kind": "adopted",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u36",
+      "kind": "marriage",
+      "label": "",
+      "partners": [
+        "tianyudad"
+      ],
+      "children": [
+        {
+          "id": "tianyu",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "r1",
+      "from": "jinshi",
+      "to": "maomao",
+      "kind": "love",
+      "label": "兩情相悅",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r2",
+      "from": "ruiyue",
+      "to": "baby",
+      "kind": "swap",
+      "label": "嬰兒時對調",
+      "arrow": "none",
+      "secret": true,
+      "bend": null
+    },
+    {
+      "id": "r3",
+      "from": "huashe",
+      "to": "ruoqing",
+      "kind": "hate",
+      "label": "擄走",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r4",
+      "from": "yinshan",
+      "to": "muqing",
+      "kind": "bond",
+      "label": "捨命相護",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r5",
+      "from": "yongchang",
+      "to": "shuishe",
+      "kind": "bond",
+      "label": "撫養",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r6",
+      "from": "shenlu",
+      "to": "taihou",
+      "kind": "bond",
+      "label": "朋友",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r7",
+      "from": "shenmei",
+      "to": "senka",
+      "kind": "hate",
+      "label": "受冷落而怨恨",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r8",
+      "from": "loulan",
+      "to": "suirei",
+      "kind": "kin",
+      "label": "異母姊妹",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r9",
+      "from": "oldmed",
+      "to": "suirei",
+      "kind": "bond",
+      "label": "養育・授藥",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r10",
+      "from": "suirei",
+      "to": "shikids",
+      "kind": "bond",
+      "label": "照顧",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r11",
+      "from": "zicui",
+      "to": "xiaolan",
+      "kind": "bond",
+      "label": "朋友",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r12",
+      "from": "zhangsan",
+      "to": "yuzao",
+      "kind": "other",
+      "label": "寫成惡女小說",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r13",
+      "from": "xiongmao",
+      "to": "zhangsan",
+      "kind": "other",
+      "label": "追查",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r14",
+      "from": "xin",
+      "to": "lihua",
+      "kind": "hate",
+      "label": "嫉妒",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r15",
+      "from": "fengming",
+      "to": "baby",
+      "kind": "hate",
+      "label": "誤餵蜂蜜",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r16",
+      "from": "anshi",
+      "to": "hao",
+      "kind": "kin",
+      "label": "異母兄妹・不睦",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r17",
+      "from": "gaoshun",
+      "to": "jinshi",
+      "kind": "duty",
+      "label": "輔佐",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r18",
+      "from": "tatsulady",
+      "to": "ugrandpa",
+      "kind": "bond",
+      "label": "解開心結",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r19",
+      "from": "tatsulady",
+      "to": "youyan",
+      "kind": "kin",
+      "label": "同族",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r20",
+      "from": "kanan",
+      "to": "lishu",
+      "kind": "duty",
+      "label": "侍女長",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r21",
+      "from": "basen",
+      "to": "lishu",
+      "kind": "love",
+      "label": "兩情相悅",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r22",
+      "from": "takubatsu",
+      "to": "gyokuou",
+      "kind": "kin",
+      "label": "異母兄弟・遭殺害",
+      "arrow": "none",
+      "secret": true,
+      "bend": null
+    },
+    {
+      "id": "r23",
+      "from": "rikuson",
+      "to": "gyokuou",
+      "kind": "hate",
+      "label": "滅門之仇",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r24",
+      "from": "rikuson",
+      "to": "sanyu",
+      "kind": "kin",
+      "label": "表兄妹",
+      "arrow": "none",
+      "secret": true,
+      "bend": null
+    },
+    {
+      "id": "r25",
+      "from": "gyokujun",
+      "to": "xiaohong",
+      "kind": "hate",
+      "label": "欺負",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r26",
+      "from": "honnyan",
+      "to": "gyokuyo",
+      "kind": "duty",
+      "label": "侍女長",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r27",
+      "from": "sanjijo",
+      "to": "gyokuyo",
+      "kind": "duty",
+      "label": "侍女",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r28",
+      "from": "lu",
+      "to": "chue",
+      "kind": "bond",
+      "label": "師徒",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r29",
+      "from": "ailin",
+      "to": "aila",
+      "kind": "kin",
+      "label": "堂姊妹・決裂",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r30",
+      "from": "aila",
+      "to": "miko",
+      "kind": "hate",
+      "label": "陷害",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r31",
+      "from": "aila",
+      "to": "bainiang",
+      "kind": "other",
+      "label": "指使",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r32",
+      "from": "lagrandpa",
+      "to": "luomen",
+      "kind": "hate",
+      "label": "趕走弟弟",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r33",
+      "from": "madam",
+      "to": "fengxian",
+      "kind": "kin",
+      "label": "母女（暗示）",
+      "arrow": "none",
+      "secret": true,
+      "bend": null
+    },
+    {
+      "id": "r34",
+      "from": "sanban",
+      "to": "lahan",
+      "kind": "love",
+      "label": "單戀",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r35",
+      "from": "kisei",
+      "to": "meimei",
+      "kind": "bond",
+      "label": "贖身收徒",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r36",
+      "from": "lihaku",
+      "to": "pairin",
+      "kind": "love",
+      "label": "想替她贖身",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r37",
+      "from": "maomao",
+      "to": "sazen",
+      "kind": "bond",
+      "label": "託付藥鋪",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r38",
+      "from": "sazen",
+      "to": "chou",
+      "kind": "bond",
+      "label": "照顧",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r39",
+      "from": "chou",
+      "to": "zulin",
+      "kind": "bond",
+      "label": "玩伴",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r40",
+      "from": "yao",
+      "to": "maomao",
+      "kind": "bond",
+      "label": "同期好友",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r41",
+      "from": "enen",
+      "to": "yao",
+      "kind": "love",
+      "label": "愛重的小姐",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r42",
+      "from": "tianyu",
+      "to": "enen",
+      "kind": "love",
+      "label": "單戀",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r43",
+      "from": "yang",
+      "to": "tianyu",
+      "kind": "bond",
+      "label": "師徒",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r44",
+      "from": "kada",
+      "to": "tianyudad",
+      "kind": "kin",
+      "label": "後人",
+      "arrow": "none",
+      "secret": true,
+      "bend": null
+    },
+    {
+      "id": "r45",
+      "from": "joka",
+      "to": "kada",
+      "kind": "kin",
+      "label": "後人",
+      "arrow": "none",
+      "secret": true,
+      "bend": null
+    },
+    {
+      "id": "r46",
+      "from": "liu",
+      "to": "liuaunt",
+      "kind": "kin",
+      "label": "兄妹",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r47",
+      "from": "li",
+      "to": "wangwang",
+      "kind": "bond",
+      "label": "同期",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r48",
+      "from": "changsha",
+      "to": "yo",
+      "kind": "bond",
+      "label": "同期",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r49",
+      "from": "lao",
+      "to": "yo",
+      "kind": "bond",
+      "label": "天花倖存者",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r50",
+      "from": "lao",
+      "to": "kokuyo",
+      "kind": "bond",
+      "label": "收容療傷",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r51",
+      "from": "kokuyo",
+      "to": "kokuyobro",
+      "kind": "kin",
+      "label": "雙胞胎",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r52",
+      "from": "kokuyobro",
+      "to": "kokuyomaster",
+      "kind": "hate",
+      "label": "了結師父",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r53",
+      "from": "villagehead",
+      "to": "kokuyo",
+      "kind": "hate",
+      "label": "驅逐・刺傷",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    }
+  ]
+}
