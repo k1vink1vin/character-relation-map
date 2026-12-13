@@ -1,0 +1,9411 @@
+{
+  "version": 1,
+  "title": "小書痴的下剋上 人物關係圖・完整版",
+  "theme": "navy",
+  "families": [
+    {
+      "id": "quinta",
+      "name": "平民・昆特家",
+      "color": "#4fa876",
+      "box": true,
+      "wide": false
+    },
+    {
+      "id": "lutz",
+      "name": "平民・路茲家",
+      "color": "#86a83c",
+      "box": true,
+      "wide": false
+    },
+    {
+      "id": "gilberta",
+      "name": "奇爾博塔・普朗坦商會",
+      "color": "#d9883b",
+      "box": true,
+      "wide": false
+    },
+    {
+      "id": "othmar",
+      "name": "渥多摩爾商會",
+      "color": "#d1a520",
+      "box": true,
+      "wide": false
+    },
+    {
+      "id": "guten",
+      "name": "古騰堡・專屬工匠",
+      "color": "#946b4d",
+      "box": true,
+      "wide": false
+    },
+    {
+      "id": "temple",
+      "name": "神殿・孤兒院",
+      "color": "#58abc9",
+      "box": true,
+      "wide": false
+    },
+    {
+      "id": "karstedt",
+      "name": "波尼法狄斯・卡斯泰德家",
+      "color": "#3d8fd1",
+      "box": true,
+      "wide": false
+    },
+    {
+      "id": "aub",
+      "name": "艾倫菲斯特領主一族",
+      "color": "#9b6fc4",
+      "box": true,
+      "wide": false
+    },
+    {
+      "id": "grasch",
+      "name": "葛雷修伯爵家",
+      "color": "#cf5568",
+      "box": true,
+      "wide": false
+    },
+    {
+      "id": "leise",
+      "name": "萊瑟岡古伯爵家",
+      "color": "#b59a2e",
+      "box": true,
+      "wide": false
+    },
+    {
+      "id": "hald",
+      "name": "哈爾登查爾伯爵家",
+      "color": "#5fb89a",
+      "box": true,
+      "wide": false
+    },
+    {
+      "id": "rihy",
+      "name": "黎希達家",
+      "color": "#a99adf",
+      "box": true,
+      "wide": false
+    },
+    {
+      "id": "veron",
+      "name": "舊薇羅妮卡派",
+      "color": "#a84d86",
+      "box": true,
+      "wide": false
+    },
+    {
+      "id": "ikuna",
+      "name": "伊庫那子爵家",
+      "color": "#7d7a35",
+      "box": true,
+      "wide": false
+    },
+    {
+      "id": "philine",
+      "name": "菲里妮家",
+      "color": "#e5806a",
+      "box": true,
+      "wide": false
+    },
+    {
+      "id": "retr",
+      "name": "羅潔梅茵的近侍",
+      "color": "#d9739f",
+      "box": true,
+      "wide": false
+    },
+    {
+      "id": "reta",
+      "name": "領主一族的近侍",
+      "color": "#7c879c",
+      "box": true,
+      "wide": false
+    },
+    {
+      "id": "alex",
+      "name": "亞歷山卓（新領地）",
+      "color": "#5a6fd0",
+      "box": true,
+      "wide": false
+    },
+    {
+      "id": "ahren",
+      "name": "亞倫斯伯罕領主一族",
+      "color": "#b8583f",
+      "box": true,
+      "wide": false
+    },
+    {
+      "id": "frebel",
+      "name": "法雷培爾塔克領主一族",
+      "color": "#3f7d5c",
+      "box": true,
+      "wide": false
+    },
+    {
+      "id": "drewan",
+      "name": "多雷凡赫領主一族",
+      "color": "#2fa3a3",
+      "box": true,
+      "wide": false
+    },
+    {
+      "id": "klassen",
+      "name": "庫拉森博克領主一族",
+      "color": "#cf5568",
+      "box": true,
+      "wide": false
+    },
+    {
+      "id": "dunkel",
+      "name": "戴肯弗爾格領主一族",
+      "color": "#2f6f94",
+      "box": true,
+      "wide": false
+    },
+    {
+      "id": "royal",
+      "name": "尤根施密特王族",
+      "color": "#d1a520",
+      "box": true,
+      "wide": false
+    },
+    {
+      "id": "lanz",
+      "name": "蘭翠奈維・阿妲姬莎離宮",
+      "color": "#7d4f9e",
+      "box": true,
+      "wide": false
+    },
+    {
+      "id": "central",
+      "name": "中央騎士團・中央神殿",
+      "color": "#5c6470",
+      "box": true,
+      "wide": false
+    },
+    {
+      "id": "acad",
+      "name": "貴族院教職員",
+      "color": "#946b4d",
+      "box": true,
+      "wide": false
+    }
+  ],
+  "identities": [
+    {
+      "id": "urano",
+      "personId": "p_rose2",
+      "primary": false,
+      "name": "本須麗乃",
+      "reading": "",
+      "role": "前世・日本的愛書人",
+      "note": "被書壓死後轉生為梅茵，帶著前世的知識。",
+      "kind": "reborn",
+      "linkLabel": "轉生",
+      "linkBend": null,
+      "secret": true,
+      "dead": true,
+      "x": -92,
+      "y": 437,
+      "families": []
+    },
+    {
+      "id": "myne",
+      "personId": "p_rose2",
+      "primary": false,
+      "name": "梅茵",
+      "reading": "",
+      "role": "昆特的次女",
+      "note": "天生身蝕。第二部結尾對外宣稱死亡。",
+      "kind": "reborn",
+      "linkLabel": "假死後改名",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1449,
+      "y": -823,
+      "families": [
+        {
+          "id": "quinta",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "mynet",
+      "personId": "p_rose2",
+      "primary": false,
+      "name": "梅茵",
+      "reading": "",
+      "role": "見習青衣巫女・孤兒院長",
+      "note": "",
+      "kind": "title",
+      "linkLabel": "進入神殿",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 749,
+      "y": 431,
+      "families": [
+        {
+          "id": "temple",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "rose1",
+      "personId": "p_rose2",
+      "primary": false,
+      "name": "羅潔梅茵",
+      "reading": "",
+      "role": "上級貴族之女（設定）",
+      "note": "對外設定是卡斯泰德與第三夫人羅潔瑪麗之女，受洗時以艾薇拉之女的名義登記。",
+      "kind": "adopted",
+      "linkLabel": "以貴族身分受洗",
+      "linkBend": null,
+      "secret": true,
+      "dead": false,
+      "x": 1148,
+      "y": 1627,
+      "families": [
+        {
+          "id": "karstedt",
+          "kind": "adopted"
+        }
+      ]
+    },
+    {
+      "id": "rose2",
+      "personId": "p_rose2",
+      "primary": true,
+      "name": "羅潔梅茵",
+      "reading": "",
+      "role": "領主養女・神殿長",
+      "note": "全書主角。同一人另有本須麗乃、梅茵、卡斯泰德之女、亞歷山卓領主等身分。",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -293,
+      "y": 437,
+      "families": [
+        {
+          "id": "aub",
+          "kind": "adopted"
+        }
+      ]
+    },
+    {
+      "id": "rose3",
+      "personId": "p_rose2",
+      "primary": false,
+      "name": "羅潔梅茵",
+      "reading": "",
+      "role": "亞歷山卓初代領主",
+      "note": "",
+      "kind": "title",
+      "linkLabel": "女神的化身",
+      "linkBend": null,
+      "secret": true,
+      "dead": false,
+      "x": -1006,
+      "y": -689,
+      "families": [
+        {
+          "id": "alex",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "gunther",
+      "personId": "p_gunther",
+      "primary": true,
+      "name": "昆特",
+      "reading": "",
+      "role": "士兵・後升士長",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1535,
+      "y": -1013,
+      "families": [
+        {
+          "id": "quinta",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "effa",
+      "personId": "p_effa",
+      "primary": true,
+      "name": "伊娃",
+      "reading": "",
+      "role": "染色工坊",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1699,
+      "y": -1013,
+      "families": [
+        {
+          "id": "quinta",
+          "kind": "married"
+        }
+      ]
+    },
+    {
+      "id": "tuuli",
+      "personId": "p_tuuli",
+      "primary": true,
+      "name": "多莉",
+      "reading": "",
+      "role": "長女・髮飾工藝師",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1782,
+      "y": -823,
+      "families": [
+        {
+          "id": "quinta",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "kamil",
+      "personId": "p_kamil",
+      "primary": true,
+      "name": "加米爾",
+      "reading": "",
+      "role": "么子",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1609,
+      "y": -823,
+      "families": [
+        {
+          "id": "quinta",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "deid",
+      "personId": "p_deid",
+      "primary": true,
+      "name": "狄多",
+      "reading": "",
+      "role": "父親・建築工匠",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 2276,
+      "y": -1013,
+      "families": [
+        {
+          "id": "lutz",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "karla",
+      "personId": "p_karla",
+      "primary": true,
+      "name": "卡蘿拉",
+      "reading": "",
+      "role": "母親",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 2444,
+      "y": -1013,
+      "families": [
+        {
+          "id": "lutz",
+          "kind": "married"
+        }
+      ]
+    },
+    {
+      "id": "zasha",
+      "personId": "p_zasha",
+      "primary": true,
+      "name": "札薩",
+      "reading": "",
+      "role": "長男",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 2159,
+      "y": -823,
+      "families": [
+        {
+          "id": "lutz",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "sieg",
+      "personId": "p_sieg",
+      "primary": true,
+      "name": "奇庫",
+      "reading": "",
+      "role": "次男・木工",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 2315,
+      "y": -823,
+      "families": [
+        {
+          "id": "lutz",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "ralph",
+      "personId": "p_ralph",
+      "primary": true,
+      "name": "拉爾法",
+      "reading": "",
+      "role": "三男・木工",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 2475,
+      "y": -823,
+      "families": [
+        {
+          "id": "lutz",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "lutz",
+      "personId": "p_lutz",
+      "primary": true,
+      "name": "路茲",
+      "reading": "",
+      "role": "四男・見習商人",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1960,
+      "y": -823,
+      "families": [
+        {
+          "id": "lutz",
+          "kind": "birth"
+        },
+        {
+          "id": "gilberta",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "fey",
+      "personId": "p_fey",
+      "primary": true,
+      "name": "弗伊",
+      "reading": "",
+      "role": "堂兄",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 2112,
+      "y": -1013,
+      "families": [
+        {
+          "id": "lutz",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "bfa",
+      "personId": "p_bfa",
+      "primary": true,
+      "name": "班諾之父",
+      "reading": "",
+      "role": "奇爾博塔商會前代",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": true,
+      "x": 2256,
+      "y": -653,
+      "families": [
+        {
+          "id": "gilberta",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "emil",
+      "personId": "p_emil",
+      "primary": true,
+      "name": "耶密爾",
+      "reading": "",
+      "role": "班諾的伯父",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 2082,
+      "y": -653,
+      "families": [
+        {
+          "id": "gilberta",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "benno",
+      "personId": "p_benno",
+      "primary": true,
+      "name": "班諾",
+      "reading": "",
+      "role": "普朗坦商會會長",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1960,
+      "y": -463,
+      "families": [
+        {
+          "id": "gilberta",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "milda",
+      "personId": "p_milda",
+      "primary": true,
+      "name": "米兒達",
+      "reading": "",
+      "role": "班諾的妹妹",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 2149,
+      "y": -463,
+      "families": [
+        {
+          "id": "gilberta",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "corinna",
+      "personId": "p_corinna",
+      "primary": true,
+      "name": "珂琳娜",
+      "reading": "",
+      "role": "奇爾博塔商會・裁縫",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 2329,
+      "y": -463,
+      "families": [
+        {
+          "id": "gilberta",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "otto",
+      "personId": "p_otto",
+      "primary": true,
+      "name": "歐托",
+      "reading": "",
+      "role": "前士兵會計",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 2505,
+      "y": -463,
+      "families": [
+        {
+          "id": "gilberta",
+          "kind": "married"
+        }
+      ]
+    },
+    {
+      "id": "renate",
+      "personId": "p_renate",
+      "primary": true,
+      "name": "睿娜特",
+      "reading": "",
+      "role": "長女・商會繼承人",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 2256,
+      "y": -273,
+      "families": [
+        {
+          "id": "gilberta",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "knut",
+      "personId": "p_knut",
+      "primary": true,
+      "name": "克努特",
+      "reading": "",
+      "role": "長子",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 2429,
+      "y": -273,
+      "families": [
+        {
+          "id": "gilberta",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "liz",
+      "personId": "p_liz",
+      "primary": true,
+      "name": "莉絲",
+      "reading": "",
+      "role": "班諾的未婚妻",
+      "note": "同為身蝕，年少病逝。",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": true,
+      "x": 1794,
+      "y": -463,
+      "families": []
+    },
+    {
+      "id": "mark",
+      "personId": "p_mark",
+      "primary": true,
+      "name": "馬克",
+      "reading": "",
+      "role": "都帕里・班諾左右手",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1802,
+      "y": -273,
+      "families": [
+        {
+          "id": "gilberta",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "leon",
+      "personId": "p_leon",
+      "primary": true,
+      "name": "萊昂",
+      "reading": "",
+      "role": "都帕里",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1978,
+      "y": -273,
+      "families": [
+        {
+          "id": "gilberta",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "theo",
+      "personId": "p_theo",
+      "primary": true,
+      "name": "提歐",
+      "reading": "",
+      "role": "歐托的助手",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 2589,
+      "y": -273,
+      "families": [
+        {
+          "id": "gilberta",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "gustav",
+      "personId": "p_gustav",
+      "primary": true,
+      "name": "谷斯塔夫",
+      "reading": "",
+      "role": "商業公會會長",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1205,
+      "y": -653,
+      "families": [
+        {
+          "id": "othmar",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "freip",
+      "personId": "p_freip",
+      "primary": true,
+      "name": "芙麗妲的雙親",
+      "reading": "",
+      "role": "姓名未詳",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1396,
+      "y": -463,
+      "families": [
+        {
+          "id": "othmar",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "damian",
+      "personId": "p_damian",
+      "primary": true,
+      "name": "達米安",
+      "reading": "",
+      "role": "孫子・後入普朗坦商會",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1584,
+      "y": -273,
+      "families": [
+        {
+          "id": "othmar",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "freida",
+      "personId": "p_freida",
+      "primary": true,
+      "name": "芙麗妲",
+      "reading": "",
+      "role": "孫女・成年後為漢力克愛妾",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 994,
+      "y": -273,
+      "families": [
+        {
+          "id": "othmar",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "ilse",
+      "personId": "p_ilse",
+      "primary": true,
+      "name": "尹勒絲",
+      "reading": "",
+      "role": "廚師",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1035,
+      "y": -463,
+      "families": [
+        {
+          "id": "othmar",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "cosimo",
+      "personId": "p_cosimo",
+      "primary": true,
+      "name": "康吉莫",
+      "reading": "",
+      "role": "都帕里",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1198,
+      "y": -463,
+      "families": [
+        {
+          "id": "othmar",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "jutte",
+      "personId": "p_jutte",
+      "primary": true,
+      "name": "伊蒂",
+      "reading": "",
+      "role": "女僕",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 987,
+      "y": -83,
+      "families": [
+        {
+          "id": "othmar",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "johann",
+      "personId": "p_johann",
+      "primary": true,
+      "name": "約翰",
+      "reading": "",
+      "role": "鍛造工匠・活字",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1861,
+      "y": 1427,
+      "families": [
+        {
+          "id": "guten",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "zack",
+      "personId": "p_zack",
+      "primary": true,
+      "name": "薩克",
+      "reading": "",
+      "role": "鍛造工匠・設計",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1701,
+      "y": 1273,
+      "families": [
+        {
+          "id": "guten",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "danilo",
+      "personId": "p_danilo",
+      "primary": true,
+      "name": "丹尼諾",
+      "reading": "",
+      "role": "約翰的徒弟",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1861,
+      "y": 1273,
+      "families": [
+        {
+          "id": "guten",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "ingo",
+      "personId": "p_ingo",
+      "primary": true,
+      "name": "英格",
+      "reading": "",
+      "role": "木工工坊師傅",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1695,
+      "y": 1129,
+      "families": [
+        {
+          "id": "guten",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "anika",
+      "personId": "p_anika",
+      "primary": true,
+      "name": "阿妮嘉",
+      "reading": "",
+      "role": "英格之妻",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1857,
+      "y": 1129,
+      "families": []
+    },
+    {
+      "id": "bierce",
+      "personId": "p_bierce",
+      "primary": true,
+      "name": "比爾斯",
+      "reading": "",
+      "role": "墨水工坊師傅",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1391,
+      "y": 1093,
+      "families": [
+        {
+          "id": "guten",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "heidi",
+      "personId": "p_heidi",
+      "primary": true,
+      "name": "海蒂",
+      "reading": "",
+      "role": "墨水工匠",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1391,
+      "y": 1283,
+      "families": [
+        {
+          "id": "guten",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "josef",
+      "personId": "p_josef",
+      "primary": true,
+      "name": "約瑟夫",
+      "reading": "",
+      "role": "墨水工匠",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1550,
+      "y": 1283,
+      "families": [
+        {
+          "id": "guten",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "hugo",
+      "personId": "p_hugo",
+      "primary": true,
+      "name": "雨果",
+      "reading": "",
+      "role": "專屬廚師",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1397,
+      "y": 1427,
+      "families": [
+        {
+          "id": "guten",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "ella",
+      "personId": "p_ella",
+      "primary": true,
+      "name": "艾拉",
+      "reading": "",
+      "role": "專屬廚師",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1553,
+      "y": 1427,
+      "families": [
+        {
+          "id": "guten",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "todd",
+      "personId": "p_todd",
+      "primary": true,
+      "name": "陶德",
+      "reading": "",
+      "role": "義大利餐廳廚師",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -2020,
+      "y": 1273,
+      "families": [
+        {
+          "id": "guten",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "bezewanst",
+      "personId": "p_bezewanst",
+      "primary": true,
+      "name": "拜瑟馮斯",
+      "reading": "",
+      "role": "前任神殿長",
+      "note": "薇羅妮卡的同母弟。神殿襲擊事件後被處決。",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": true,
+      "x": 396,
+      "y": 765,
+      "families": [
+        {
+          "id": "temple",
+          "kind": "member"
+        },
+        {
+          "id": "grasch",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "ferdt",
+      "personId": "p_ferdinand",
+      "primary": false,
+      "name": "斐迪南",
+      "reading": "",
+      "role": "神官長",
+      "note": "",
+      "kind": "title",
+      "linkLabel": "進神殿避難",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 768,
+      "y": 97,
+      "families": [
+        {
+          "id": "temple",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "sylt",
+      "personId": "p_sylvester",
+      "primary": false,
+      "name": "青衣神官",
+      "reading": "",
+      "role": "齊爾維斯特的偽裝",
+      "note": "",
+      "kind": "disguise",
+      "linkLabel": "祈福儀式時微服同行",
+      "linkBend": null,
+      "secret": true,
+      "dead": false,
+      "x": 577,
+      "y": 919,
+      "families": [
+        {
+          "id": "temple",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "fran",
+      "personId": "p_fran",
+      "primary": true,
+      "name": "法藍",
+      "reading": "",
+      "role": "首席侍從",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 90,
+      "y": 621,
+      "families": [
+        {
+          "id": "temple",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "gil",
+      "personId": "p_gil",
+      "primary": true,
+      "name": "吉魯",
+      "reading": "",
+      "role": "侍從・管理工坊",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 254,
+      "y": 621,
+      "families": [
+        {
+          "id": "temple",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "delia",
+      "personId": "p_delia",
+      "primary": true,
+      "name": "戴莉雅",
+      "reading": "",
+      "role": "前侍從",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1419,
+      "y": 621,
+      "families": [
+        {
+          "id": "temple",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "dirk",
+      "personId": "p_dirk",
+      "primary": true,
+      "name": "戴爾克",
+      "reading": "",
+      "role": "身蝕孤兒・見習青衣神官",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 950,
+      "y": 919,
+      "families": [
+        {
+          "id": "temple",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "wilma",
+      "personId": "p_wilma",
+      "primary": true,
+      "name": "葳瑪",
+      "reading": "",
+      "role": "侍從・畫師",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 418,
+      "y": 621,
+      "families": [
+        {
+          "id": "temple",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "rosina",
+      "personId": "p_rosina",
+      "primary": true,
+      "name": "羅吉娜",
+      "reading": "",
+      "role": "專屬樂師",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 577,
+      "y": 621,
+      "families": [
+        {
+          "id": "temple",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "nicola",
+      "personId": "p_nicola",
+      "primary": true,
+      "name": "妮可拉",
+      "reading": "",
+      "role": "侍從・廚房助手",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 745,
+      "y": 621,
+      "families": [
+        {
+          "id": "temple",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "monika",
+      "personId": "p_monika",
+      "primary": true,
+      "name": "莫妮卡",
+      "reading": "",
+      "role": "侍從",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 912,
+      "y": 621,
+      "families": [
+        {
+          "id": "temple",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "fritz",
+      "personId": "p_fritz",
+      "primary": true,
+      "name": "弗利茲",
+      "reading": "",
+      "role": "侍從・管理工坊",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1080,
+      "y": 621,
+      "families": [
+        {
+          "id": "temple",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "zahm",
+      "personId": "p_zahm",
+      "primary": true,
+      "name": "薩姆",
+      "reading": "",
+      "role": "侍從・神殿長室",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1252,
+      "y": 621,
+      "families": [
+        {
+          "id": "temple",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "arno",
+      "personId": "p_arno",
+      "primary": true,
+      "name": "阿爾諾",
+      "reading": "",
+      "role": "神官長侍從",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": true,
+      "x": 425,
+      "y": 287,
+      "families": [
+        {
+          "id": "temple",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "lothar",
+      "personId": "p_lothar",
+      "primary": true,
+      "name": "羅塔爾",
+      "reading": "",
+      "role": "神官長室首席侍從",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 598,
+      "y": 287,
+      "families": [
+        {
+          "id": "temple",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "imil",
+      "personId": "p_imil",
+      "primary": true,
+      "name": "伊米爾",
+      "reading": "",
+      "role": "神官長侍從",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 772,
+      "y": 287,
+      "families": [
+        {
+          "id": "temple",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "jenni",
+      "personId": "p_jenni",
+      "primary": true,
+      "name": "葉妮",
+      "reading": "",
+      "role": "前神殿長侍從",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": true,
+      "x": 396,
+      "y": 955,
+      "families": [
+        {
+          "id": "temple",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "egmont",
+      "personId": "p_egmont",
+      "primary": true,
+      "name": "艾格蒙",
+      "reading": "",
+      "role": "青衣神官",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 278,
+      "y": 97,
+      "families": [
+        {
+          "id": "temple",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "lily",
+      "personId": "p_lily",
+      "primary": true,
+      "name": "莉莉",
+      "reading": "",
+      "role": "灰衣巫女",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 278,
+      "y": 287,
+      "families": [
+        {
+          "id": "temple",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "kampfer",
+      "personId": "p_kampfer",
+      "primary": true,
+      "name": "坎菲爾",
+      "reading": "",
+      "role": "青衣神官",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 935,
+      "y": 287,
+      "families": [
+        {
+          "id": "temple",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "frietack",
+      "personId": "p_frietack",
+      "primary": true,
+      "name": "法瑞塔克",
+      "reading": "",
+      "role": "青衣神官",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1109,
+      "y": 287,
+      "families": [
+        {
+          "id": "temple",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "margaret",
+      "personId": "p_margaret",
+      "primary": true,
+      "name": "瑪格麗特",
+      "reading": "",
+      "role": "前任孤兒院長",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": true,
+      "x": 755,
+      "y": 919,
+      "families": [
+        {
+          "id": "temple",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "christine",
+      "personId": "p_christine",
+      "primary": true,
+      "name": "克莉絲汀妮",
+      "reading": "",
+      "role": "前見習青衣巫女",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 620,
+      "y": 765,
+      "families": [
+        {
+          "id": "temple",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "nora",
+      "personId": "p_nora",
+      "primary": true,
+      "name": "諾拉",
+      "reading": "",
+      "role": "哈塞孤兒・姊",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 797,
+      "y": 765,
+      "families": [
+        {
+          "id": "temple",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "thore",
+      "personId": "p_thore",
+      "primary": true,
+      "name": "托爾",
+      "reading": "",
+      "role": "哈塞孤兒・弟",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 949,
+      "y": 765,
+      "families": [
+        {
+          "id": "temple",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "rick",
+      "personId": "p_rick",
+      "primary": true,
+      "name": "瑞克",
+      "reading": "",
+      "role": "哈塞孤兒・兄",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 696,
+      "y": 1073,
+      "families": [
+        {
+          "id": "temple",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "marthe",
+      "personId": "p_marthe",
+      "primary": true,
+      "name": "瑪塔",
+      "reading": "",
+      "role": "哈塞孤兒・妹",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 848,
+      "y": 1073,
+      "families": [
+        {
+          "id": "temple",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "aub5",
+      "personId": "p_aub5",
+      "primary": true,
+      "name": "第5任領主",
+      "reading": "",
+      "role": "奧伯・艾倫菲斯特",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": true,
+      "x": -382,
+      "y": -133,
+      "families": [
+        {
+          "id": "aub",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "aub5w",
+      "personId": "p_aub5w",
+      "primary": true,
+      "name": "第一夫人",
+      "reading": "",
+      "role": "第5任領主正妻",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": true,
+      "x": -575,
+      "y": -133,
+      "families": [
+        {
+          "id": "aub",
+          "kind": "married"
+        }
+      ]
+    },
+    {
+      "id": "bonifatius",
+      "personId": "p_bonifatius",
+      "primary": true,
+      "name": "波尼法狄斯",
+      "reading": "",
+      "role": "前騎士團長・第5任領主長子",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 965,
+      "y": 1247,
+      "families": [
+        {
+          "id": "karstedt",
+          "kind": "birth"
+        },
+        {
+          "id": "aub",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "adelbert",
+      "personId": "p_adelbert",
+      "primary": true,
+      "name": "亞德貝特",
+      "reading": "",
+      "role": "第6任領主",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": true,
+      "x": -505,
+      "y": 57,
+      "families": [
+        {
+          "id": "aub",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "irmhilde",
+      "personId": "p_irmhilde",
+      "primary": true,
+      "name": "伊繆荷黛",
+      "reading": "",
+      "role": "第5任領主之女",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": true,
+      "x": -319,
+      "y": 57,
+      "families": [
+        {
+          "id": "aub",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "veronica",
+      "personId": "p_veronica",
+      "primary": true,
+      "name": "薇羅妮卡",
+      "reading": "",
+      "role": "第6任領主正妻",
+      "note": "薇羅妮卡派之首，後被幽禁於白塔。",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -691,
+      "y": 57,
+      "families": [
+        {
+          "id": "aub",
+          "kind": "married"
+        },
+        {
+          "id": "grasch",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "georgine",
+      "personId": "p_georgine",
+      "primary": true,
+      "name": "喬琪娜",
+      "reading": "",
+      "role": "領主第一夫人",
+      "note": "齊爾維斯特的長姊，原為下任領主人選，弟弟出生後被迫外嫁。",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -583,
+      "y": 909,
+      "families": [
+        {
+          "id": "ahren",
+          "kind": "married"
+        },
+        {
+          "id": "aub",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "constanze",
+      "personId": "p_constanze",
+      "primary": true,
+      "name": "康絲丹翠",
+      "reading": "",
+      "role": "領主第一夫人",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1245,
+      "y": -235,
+      "families": [
+        {
+          "id": "frebel",
+          "kind": "married"
+        },
+        {
+          "id": "aub",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "sylvester",
+      "personId": "p_sylvester",
+      "primary": true,
+      "name": "齊爾維斯特",
+      "reading": "",
+      "role": "第7任領主",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -623,
+      "y": 247,
+      "families": [
+        {
+          "id": "aub",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "florencia",
+      "personId": "p_florencia",
+      "primary": true,
+      "name": "芙蘿洛翠亞",
+      "reading": "",
+      "role": "領主第一夫人",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -832,
+      "y": 247,
+      "families": [
+        {
+          "id": "aub",
+          "kind": "married"
+        },
+        {
+          "id": "frebel",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "wilfried",
+      "personId": "p_wilfried",
+      "primary": true,
+      "name": "韋菲利特",
+      "reading": "",
+      "role": "長子・領主候補生",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -479,
+      "y": 437,
+      "families": [
+        {
+          "id": "aub",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "charlotte",
+      "personId": "p_charlotte",
+      "primary": true,
+      "name": "夏綠蒂",
+      "reading": "",
+      "role": "長女・領主候補生",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -664,
+      "y": 437,
+      "families": [
+        {
+          "id": "aub",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "melchior",
+      "personId": "p_melchior",
+      "primary": true,
+      "name": "麥西歐爾",
+      "reading": "",
+      "role": "次子・下任神殿長",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -849,
+      "y": 437,
+      "families": [
+        {
+          "id": "aub",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "henriette",
+      "personId": "p_henriette",
+      "primary": true,
+      "name": "亨莉葉塔",
+      "reading": "",
+      "role": "次女",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1035,
+      "y": 437,
+      "families": [
+        {
+          "id": "aub",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "ferdinand",
+      "personId": "p_ferdinand",
+      "primary": true,
+      "name": "斐迪南",
+      "reading": "",
+      "role": "領主異母弟",
+      "note": "神官長、羅潔梅茵的監護人。對外是前任領主與愛妾之子。",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -437,
+      "y": 247,
+      "families": [
+        {
+          "id": "aub",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "gabriele",
+      "personId": "p_gabriele",
+      "primary": true,
+      "name": "嘉柏耶麗",
+      "reading": "",
+      "role": "葛雷修第一夫人",
+      "note": "亞倫斯伯罕的領主候補生，強行下嫁，為兩派對立的起點。",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": true,
+      "x": -592,
+      "y": -877,
+      "families": [
+        {
+          "id": "grasch",
+          "kind": "married"
+        },
+        {
+          "id": "ahren",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "grasch1",
+      "personId": "p_grasch1",
+      "primary": true,
+      "name": "初代葛雷修伯爵",
+      "reading": "",
+      "role": "原領主候補生",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": true,
+      "x": -372,
+      "y": -877,
+      "families": [
+        {
+          "id": "grasch",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "leid1",
+      "personId": "p_leid1",
+      "primary": true,
+      "name": "萊瑟岡古長女",
+      "reading": "",
+      "role": "由正妻降為第二夫人",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": true,
+      "x": -128,
+      "y": -877,
+      "families": [
+        {
+          "id": "grasch",
+          "kind": "married"
+        },
+        {
+          "id": "leise",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "grasch2",
+      "personId": "p_grasch2",
+      "primary": true,
+      "name": "前代葛雷修伯爵",
+      "reading": "",
+      "role": "薇羅妮卡的異母兄",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": true,
+      "x": -238,
+      "y": -687,
+      "families": [
+        {
+          "id": "grasch",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "grasch3",
+      "personId": "p_grasch3",
+      "primary": true,
+      "name": "基貝・葛雷修",
+      "reading": "",
+      "role": "現任伯爵",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -228,
+      "y": -497,
+      "families": [
+        {
+          "id": "grasch",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "brunhilde",
+      "personId": "p_brunhilde",
+      "primary": true,
+      "name": "布倫希爾德",
+      "reading": "",
+      "role": "長女・侍從",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -323,
+      "y": -307,
+      "families": [
+        {
+          "id": "grasch",
+          "kind": "birth"
+        },
+        {
+          "id": "retr",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "bertilde",
+      "personId": "p_bertilde",
+      "primary": true,
+      "name": "貝兒朵黛",
+      "reading": "",
+      "role": "次女・見習侍從",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -125,
+      "y": -307,
+      "families": [
+        {
+          "id": "grasch",
+          "kind": "birth"
+        },
+        {
+          "id": "retr",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "leise0",
+      "personId": "p_leise0",
+      "primary": true,
+      "name": "前萊瑟岡古伯爵",
+      "reading": "",
+      "role": "羅潔梅茵的曾外祖父",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": true,
+      "x": 530,
+      "y": -647,
+      "families": [
+        {
+          "id": "leise",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "leise1",
+      "personId": "p_leise1",
+      "primary": true,
+      "name": "基貝之父",
+      "reading": "",
+      "role": "姓名未詳",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 530,
+      "y": -457,
+      "families": [
+        {
+          "id": "leise",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "leid2",
+      "personId": "p_leid2",
+      "primary": true,
+      "name": "萊瑟岡古么女",
+      "reading": "",
+      "role": "波尼法狄斯第一夫人",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1200,
+      "y": 1247,
+      "families": [
+        {
+          "id": "karstedt",
+          "kind": "married"
+        },
+        {
+          "id": "leise",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "leise2",
+      "personId": "p_leise2",
+      "primary": true,
+      "name": "基貝・萊瑟岡古",
+      "reading": "",
+      "role": "現任伯爵",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 730,
+      "y": -267,
+      "families": [
+        {
+          "id": "leise",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "leberecht",
+      "personId": "p_leberecht",
+      "primary": true,
+      "name": "雷柏赫特",
+      "reading": "",
+      "role": "芙蘿洛翠亞的文官",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 277,
+      "y": -267,
+      "families": [
+        {
+          "id": "leise",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "ottilie",
+      "personId": "p_ottilie",
+      "primary": true,
+      "name": "奧黛麗",
+      "reading": "",
+      "role": "羅潔梅茵的侍從",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 98,
+      "y": -267,
+      "families": [
+        {
+          "id": "leise",
+          "kind": "married"
+        },
+        {
+          "id": "retr",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "hartmut",
+      "personId": "p_hartmut",
+      "primary": true,
+      "name": "哈特姆特",
+      "reading": "",
+      "role": "文官・聖女狂信徒",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 220,
+      "y": -77,
+      "families": [
+        {
+          "id": "leise",
+          "kind": "birth"
+        },
+        {
+          "id": "retr",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "leom",
+      "personId": "p_leom",
+      "primary": true,
+      "name": "萊歐諾蕾之母",
+      "reading": "",
+      "role": "基貝的同母妹",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 486,
+      "y": -267,
+      "families": [
+        {
+          "id": "leise",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "leonore",
+      "personId": "p_leonore",
+      "primary": true,
+      "name": "萊歐諾蕾",
+      "reading": "",
+      "role": "護衛騎士",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 519,
+      "y": -77,
+      "families": [
+        {
+          "id": "leise",
+          "kind": "birth"
+        },
+        {
+          "id": "retr",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "hald0",
+      "personId": "p_hald0",
+      "primary": true,
+      "name": "前哈爾登查爾伯爵",
+      "reading": "",
+      "role": "艾薇拉之父",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 342,
+      "y": -1011,
+      "families": [
+        {
+          "id": "hald",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "haldw",
+      "personId": "p_haldw",
+      "primary": true,
+      "name": "伯爵夫人",
+      "reading": "",
+      "role": "萊瑟岡古之女",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 574,
+      "y": -1011,
+      "families": [
+        {
+          "id": "hald",
+          "kind": "married"
+        },
+        {
+          "id": "leise",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "claudio",
+      "personId": "p_claudio",
+      "primary": true,
+      "name": "克勞迪奧",
+      "reading": "",
+      "role": "基貝・哈爾登查爾",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 435,
+      "y": -821,
+      "families": [
+        {
+          "id": "hald",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "karstedt",
+      "personId": "p_karstedt",
+      "primary": true,
+      "name": "卡斯泰德",
+      "reading": "",
+      "role": "騎士團長",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 840,
+      "y": 1437,
+      "families": [
+        {
+          "id": "karstedt",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "elvira",
+      "personId": "p_elvira",
+      "primary": true,
+      "name": "艾薇拉",
+      "reading": "",
+      "role": "第一夫人",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 666,
+      "y": 1437,
+      "families": [
+        {
+          "id": "karstedt",
+          "kind": "married"
+        },
+        {
+          "id": "hald",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "trude",
+      "personId": "p_trude",
+      "primary": true,
+      "name": "朵黛麗緹",
+      "reading": "",
+      "role": "第二夫人",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1026,
+      "y": 1437,
+      "families": [
+        {
+          "id": "karstedt",
+          "kind": "married"
+        },
+        {
+          "id": "veron",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "rosemary",
+      "personId": "p_rosemary",
+      "primary": true,
+      "name": "羅潔瑪麗",
+      "reading": "",
+      "role": "第三夫人",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": true,
+      "x": 1212,
+      "y": 1437,
+      "families": [
+        {
+          "id": "karstedt",
+          "kind": "married"
+        }
+      ]
+    },
+    {
+      "id": "karbro",
+      "personId": "p_karbro",
+      "primary": true,
+      "name": "卡斯泰德的異母弟",
+      "reading": "",
+      "role": "姓名未詳",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1444,
+      "y": 1437,
+      "families": [
+        {
+          "id": "karstedt",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "eckhart",
+      "personId": "p_eckhart",
+      "primary": true,
+      "name": "艾克哈特",
+      "reading": "",
+      "role": "長子・斐迪南護衛騎士",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 522,
+      "y": 1627,
+      "families": [
+        {
+          "id": "karstedt",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "lamprecht",
+      "personId": "p_lamprecht",
+      "primary": true,
+      "name": "蘭普雷特",
+      "reading": "",
+      "role": "次子・韋菲利特護衛騎士",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 122,
+      "y": 1627,
+      "families": [
+        {
+          "id": "karstedt",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "cornelius",
+      "personId": "p_cornelius",
+      "primary": true,
+      "name": "柯尼留斯",
+      "reading": "",
+      "role": "三子・護衛騎士",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 951,
+      "y": 1627,
+      "families": [
+        {
+          "id": "karstedt",
+          "kind": "birth"
+        },
+        {
+          "id": "retr",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "nikolaus",
+      "personId": "p_nikolaus",
+      "primary": true,
+      "name": "尼可拉斯",
+      "reading": "",
+      "role": "異母弟",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1345,
+      "y": 1627,
+      "families": [
+        {
+          "id": "karstedt",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "heidemarie",
+      "personId": "p_heidemarie",
+      "primary": true,
+      "name": "海德瑪莉",
+      "reading": "",
+      "role": "艾克哈特亡妻・斐迪南文官",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": true,
+      "x": 742,
+      "y": 1627,
+      "families": [
+        {
+          "id": "karstedt",
+          "kind": "married"
+        }
+      ]
+    },
+    {
+      "id": "aurelia",
+      "personId": "p_aurelia",
+      "primary": true,
+      "name": "奧蕾麗亞",
+      "reading": "",
+      "role": "蘭普雷特之妻",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 325,
+      "y": 1627,
+      "families": [
+        {
+          "id": "karstedt",
+          "kind": "married"
+        },
+        {
+          "id": "ahren",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "siegrecht",
+      "personId": "p_siegrecht",
+      "primary": true,
+      "name": "傑克雷特",
+      "reading": "",
+      "role": "蘭普雷特長子",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 242,
+      "y": 1817,
+      "families": [
+        {
+          "id": "karstedt",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "traugott",
+      "personId": "p_traugott",
+      "primary": true,
+      "name": "托勞戈特",
+      "reading": "",
+      "role": "前護衛騎士",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1693,
+      "y": 1627,
+      "families": [
+        {
+          "id": "karstedt",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "rihyarda",
+      "personId": "p_rihyarda",
+      "primary": true,
+      "name": "黎希達",
+      "reading": "",
+      "role": "歷任領主一族的侍從",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1497,
+      "y": 1607,
+      "families": [
+        {
+          "id": "rihy",
+          "kind": "birth"
+        },
+        {
+          "id": "retr",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "justus",
+      "personId": "p_justus",
+      "primary": true,
+      "name": "尤修塔斯",
+      "reading": "",
+      "role": "斐迪南的文官兼侍從",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1408,
+      "y": 1797,
+      "families": [
+        {
+          "id": "rihy",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "justusw",
+      "personId": "p_justus",
+      "primary": false,
+      "name": "古德倫（冒名）",
+      "reading": "",
+      "role": "女裝收集情報",
+      "note": "",
+      "kind": "disguise",
+      "linkLabel": "借用姊姊的名字",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1409,
+      "y": 1987,
+      "families": [
+        {
+          "id": "rihy",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "gudrun",
+      "personId": "p_gudrun",
+      "primary": true,
+      "name": "古德倫",
+      "reading": "",
+      "role": "黎希達之女",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1587,
+      "y": 1797,
+      "families": [
+        {
+          "id": "rihy",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "damuel",
+      "personId": "p_damuel",
+      "primary": true,
+      "name": "達穆爾",
+      "reading": "",
+      "role": "護衛騎士・下級貴族",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -216,
+      "y": 2161,
+      "families": [
+        {
+          "id": "retr",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "angelica",
+      "personId": "p_angelica",
+      "primary": true,
+      "name": "安潔莉卡",
+      "reading": "",
+      "role": "護衛騎士",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 145,
+      "y": 2161,
+      "families": [
+        {
+          "id": "retr",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "liseleta",
+      "personId": "p_liseleta",
+      "primary": true,
+      "name": "莉瑟蕾塔",
+      "reading": "",
+      "role": "侍從",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 206,
+      "y": 2315,
+      "families": [
+        {
+          "id": "retr",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "judithe",
+      "personId": "p_judithe",
+      "primary": true,
+      "name": "優蒂特",
+      "reading": "",
+      "role": "護衛騎士",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -293,
+      "y": 2315,
+      "families": [
+        {
+          "id": "retr",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "theodore",
+      "personId": "p_theodore",
+      "primary": true,
+      "name": "泰奧多",
+      "reading": "",
+      "role": "見習護衛騎士",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -138,
+      "y": 2315,
+      "families": [
+        {
+          "id": "retr",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "roderick",
+      "personId": "p_roderick",
+      "primary": true,
+      "name": "羅德里希",
+      "reading": "",
+      "role": "文官・獻名",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 28,
+      "y": 2315,
+      "families": [
+        {
+          "id": "retr",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "gretia",
+      "personId": "p_gretia",
+      "primary": true,
+      "name": "谷麗媞亞",
+      "reading": "",
+      "role": "侍從・獻名",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -33,
+      "y": 2161,
+      "families": [
+        {
+          "id": "retr",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "muriella",
+      "personId": "p_muriella",
+      "primary": true,
+      "name": "繆芮拉",
+      "reading": "",
+      "role": "文官・後轉向艾薇拉獻名",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -38,
+      "y": 2469,
+      "families": [
+        {
+          "id": "retr",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "clarissa",
+      "personId": "p_clarissa",
+      "primary": true,
+      "name": "克拉麗莎",
+      "reading": "",
+      "role": "文官・獻名",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 2228,
+      "y": 1001,
+      "families": [
+        {
+          "id": "dunkel",
+          "kind": "birth"
+        },
+        {
+          "id": "retr",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "henrik",
+      "personId": "p_henrik",
+      "primary": true,
+      "name": "漢力克",
+      "reading": "",
+      "role": "達穆爾之兄・文官",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1202,
+      "y": -273,
+      "families": []
+    },
+    {
+      "id": "giuliana",
+      "personId": "p_giuliana",
+      "primary": true,
+      "name": "茱莉安娜",
+      "reading": "",
+      "role": "漢力克之妻",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1387,
+      "y": -273,
+      "families": []
+    },
+    {
+      "id": "ikuna",
+      "personId": "p_ikuna",
+      "primary": true,
+      "name": "基貝・伊庫那",
+      "reading": "",
+      "role": "子爵",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -673,
+      "y": 2299,
+      "families": [
+        {
+          "id": "ikuna",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "brigitte",
+      "personId": "p_brigitte",
+      "primary": true,
+      "name": "布麗姬娣",
+      "reading": "",
+      "role": "前護衛騎士",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -673,
+      "y": 2155,
+      "families": [
+        {
+          "id": "ikuna",
+          "kind": "birth"
+        },
+        {
+          "id": "retr",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "viktor",
+      "personId": "p_viktor",
+      "primary": true,
+      "name": "維克多",
+      "reading": "",
+      "role": "布麗姬娣之夫",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -847,
+      "y": 2155,
+      "families": [
+        {
+          "id": "ikuna",
+          "kind": "married"
+        }
+      ]
+    },
+    {
+      "id": "hassheit",
+      "personId": "p_hassheit",
+      "primary": true,
+      "name": "哈斯海特",
+      "reading": "",
+      "role": "布麗姬娣前未婚夫",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -487,
+      "y": 2155,
+      "families": []
+    },
+    {
+      "id": "volk",
+      "personId": "p_volk",
+      "primary": true,
+      "name": "沃克",
+      "reading": "",
+      "role": "灰衣神官・後被買下",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -761,
+      "y": 2489,
+      "families": [
+        {
+          "id": "ikuna",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "gaya",
+      "personId": "p_gaya",
+      "primary": true,
+      "name": "伽雅",
+      "reading": "",
+      "role": "宅邸女僕",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -585,
+      "y": 2489,
+      "families": [
+        {
+          "id": "ikuna",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "cashick",
+      "personId": "p_cashick",
+      "primary": true,
+      "name": "卡席克",
+      "reading": "",
+      "role": "父親・入贅",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1385,
+      "y": 2155,
+      "families": [
+        {
+          "id": "philine",
+          "kind": "married"
+        }
+      ]
+    },
+    {
+      "id": "theresia",
+      "personId": "p_theresia",
+      "primary": true,
+      "name": "特蕾西亞",
+      "reading": "",
+      "role": "母親",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": true,
+      "x": -1559,
+      "y": 2155,
+      "families": [
+        {
+          "id": "philine",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "jonasara",
+      "personId": "p_jonasara",
+      "primary": true,
+      "name": "約娜莎拉",
+      "reading": "",
+      "role": "繼母",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1210,
+      "y": 2155,
+      "families": [
+        {
+          "id": "philine",
+          "kind": "married"
+        }
+      ]
+    },
+    {
+      "id": "philine",
+      "personId": "p_philine",
+      "primary": true,
+      "name": "菲里妮",
+      "reading": "",
+      "role": "文官・下級貴族",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1466,
+      "y": 2345,
+      "families": [
+        {
+          "id": "philine",
+          "kind": "birth"
+        },
+        {
+          "id": "retr",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "konrad",
+      "personId": "p_konrad",
+      "primary": true,
+      "name": "康拉德",
+      "reading": "",
+      "role": "弟弟・後入神殿",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1294,
+      "y": 2345,
+      "families": [
+        {
+          "id": "philine",
+          "kind": "birth"
+        },
+        {
+          "id": "temple",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "jenea",
+      "personId": "p_jenea",
+      "primary": true,
+      "name": "耶涅菈",
+      "reading": "",
+      "role": "約娜莎拉的伯母",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1031,
+      "y": 2155,
+      "families": []
+    },
+    {
+      "id": "gerlach",
+      "personId": "p_gerlach",
+      "primary": true,
+      "name": "戈雷札姆",
+      "reading": "",
+      "role": "基貝・格拉罕（子爵）",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -726,
+      "y": 1797,
+      "families": [
+        {
+          "id": "veron",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "roeya",
+      "personId": "p_roeya",
+      "primary": true,
+      "name": "勞埃雅",
+      "reading": "",
+      "role": "格拉罕子爵夫人",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -536,
+      "y": 1797,
+      "families": [
+        {
+          "id": "veron",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "jarek",
+      "personId": "p_jarek",
+      "primary": true,
+      "name": "約厲克",
+      "reading": "",
+      "role": "格拉罕次子",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -732,
+      "y": 1987,
+      "families": [
+        {
+          "id": "veron",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "matthias",
+      "personId": "p_matthias",
+      "primary": true,
+      "name": "馬提亞斯",
+      "reading": "",
+      "role": "格拉罕么子・護衛騎士",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -547,
+      "y": 1987,
+      "families": [
+        {
+          "id": "veron",
+          "kind": "member"
+        },
+        {
+          "id": "retr",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "wiltord",
+      "personId": "p_wiltord",
+      "primary": true,
+      "name": "史德諾斯",
+      "reading": "",
+      "role": "基貝・威圖爾（子爵）",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": true,
+      "x": -621,
+      "y": 1463,
+      "families": [
+        {
+          "id": "veron",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "freudel",
+      "personId": "p_freudel",
+      "primary": true,
+      "name": "弗洛登",
+      "reading": "",
+      "role": "威圖爾長子",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -977,
+      "y": 1653,
+      "families": [
+        {
+          "id": "veron",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "laurenz",
+      "personId": "p_laurenz",
+      "primary": true,
+      "name": "勞倫斯",
+      "reading": "",
+      "role": "威圖爾次子・護衛騎士",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -547,
+      "y": 1653,
+      "families": [
+        {
+          "id": "veron",
+          "kind": "member"
+        },
+        {
+          "id": "retr",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "bertram",
+      "personId": "p_bertram",
+      "primary": true,
+      "name": "貝特朗",
+      "reading": "",
+      "role": "異母弟・見習青衣神官",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -339,
+      "y": 1653,
+      "families": [
+        {
+          "id": "veron",
+          "kind": "member"
+        },
+        {
+          "id": "temple",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "bettina",
+      "personId": "p_bettina",
+      "primary": true,
+      "name": "貝緹娜",
+      "reading": "",
+      "role": "弗洛登之妻・來自亞倫斯伯罕",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -773,
+      "y": 1653,
+      "families": [
+        {
+          "id": "veron",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "dahldolf",
+      "personId": "p_dahldolf",
+      "primary": true,
+      "name": "達道夫子爵",
+      "reading": "",
+      "role": "基貝・達道夫",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -302,
+      "y": 1797,
+      "families": [
+        {
+          "id": "veron",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "gloria",
+      "personId": "p_gloria",
+      "primary": true,
+      "name": "葛洛麗亞",
+      "reading": "",
+      "role": "達道夫子爵夫人",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": true,
+      "x": -105,
+      "y": 1797,
+      "families": [
+        {
+          "id": "veron",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "jeremias",
+      "personId": "p_jeremias",
+      "primary": true,
+      "name": "耶雷米斯",
+      "reading": "",
+      "role": "達道夫繼承人",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -366,
+      "y": 1987,
+      "families": [
+        {
+          "id": "veron",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "shikza",
+      "personId": "p_shikza",
+      "primary": true,
+      "name": "斯基科薩",
+      "reading": "",
+      "role": "前青衣神官・騎士",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": true,
+      "x": -180,
+      "y": 1987,
+      "families": [
+        {
+          "id": "veron",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "barthold",
+      "personId": "p_barthold",
+      "primary": true,
+      "name": "巴托特",
+      "reading": "",
+      "role": "韋菲利特近侍・獻名",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -912,
+      "y": 1951,
+      "families": [
+        {
+          "id": "veron",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "cassandra",
+      "personId": "p_cassandra",
+      "primary": true,
+      "name": "卡珊朵拉",
+      "reading": "",
+      "role": "夏綠蒂近侍・獻名",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -958,
+      "y": 1797,
+      "families": [
+        {
+          "id": "veron",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "tibelta",
+      "personId": "p_tibelta",
+      "primary": true,
+      "name": "媞貝塔",
+      "reading": "",
+      "role": "見習青衣巫女",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1125,
+      "y": 1797,
+      "families": [
+        {
+          "id": "veron",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "joisontak",
+      "personId": "p_joisontak",
+      "primary": true,
+      "name": "喬伊索塔克子爵",
+      "reading": "",
+      "role": "羅潔瑪麗之兄",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": true,
+      "x": -1130,
+      "y": 1951,
+      "families": [
+        {
+          "id": "veron",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "norbert",
+      "personId": "p_norbert",
+      "primary": true,
+      "name": "諾伯特",
+      "reading": "",
+      "role": "領主首席侍從",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1579,
+      "y": 611,
+      "families": [
+        {
+          "id": "reta",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "oswald",
+      "personId": "p_oswald",
+      "primary": true,
+      "name": "奧斯華德",
+      "reading": "",
+      "role": "韋菲利特前首席侍從",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1407,
+      "y": 611,
+      "families": [
+        {
+          "id": "reta",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "ignaz",
+      "personId": "p_ignaz",
+      "primary": true,
+      "name": "伊格納茲",
+      "reading": "",
+      "role": "韋菲利特文官",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1732,
+      "y": 919,
+      "families": [
+        {
+          "id": "reta",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "isidor",
+      "personId": "p_isidor",
+      "primary": true,
+      "name": "伊西多",
+      "reading": "",
+      "role": "韋菲利特侍從",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1391,
+      "y": 765,
+      "families": [
+        {
+          "id": "reta",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "alexis",
+      "personId": "p_alexis",
+      "primary": true,
+      "name": "亞歷克斯",
+      "reading": "",
+      "role": "韋菲利特護衛騎士",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -2268,
+      "y": 801,
+      "families": [
+        {
+          "id": "reta",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "gregor",
+      "personId": "p_gregor",
+      "primary": true,
+      "name": "格雷果",
+      "reading": "",
+      "role": "韋菲利特護衛騎士",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1555,
+      "y": 919,
+      "families": [
+        {
+          "id": "reta",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "kirnberger",
+      "personId": "p_kirnberger",
+      "primary": true,
+      "name": "基貝・克倫伯格",
+      "reading": "",
+      "role": "伯爵・亞歷克斯之父",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -2268,
+      "y": 611,
+      "families": []
+    },
+    {
+      "id": "vanessa",
+      "personId": "p_vanessa",
+      "primary": true,
+      "name": "瓦妮莎",
+      "reading": "",
+      "role": "夏綠蒂首席侍從",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1715,
+      "y": 765,
+      "families": [
+        {
+          "id": "reta",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "ernesta",
+      "personId": "p_ernesta",
+      "primary": true,
+      "name": "鄂妮思塔",
+      "reading": "",
+      "role": "夏綠蒂護衛騎士",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1910,
+      "y": 919,
+      "families": [
+        {
+          "id": "reta",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "marianne",
+      "personId": "p_marianne",
+      "primary": true,
+      "name": "瑪麗安妮",
+      "reading": "",
+      "role": "夏綠蒂文官",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1886,
+      "y": 765,
+      "families": [
+        {
+          "id": "reta",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "natalie",
+      "personId": "p_natalie",
+      "primary": true,
+      "name": "娜塔莉",
+      "reading": "",
+      "role": "夏綠蒂見習騎士",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1738,
+      "y": 611,
+      "families": [
+        {
+          "id": "reta",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "marwin",
+      "personId": "p_marwin",
+      "primary": true,
+      "name": "馬文",
+      "reading": "",
+      "role": "夏綠蒂指導文官",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1551,
+      "y": 765,
+      "families": [
+        {
+          "id": "reta",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "drogget",
+      "personId": "p_drogget",
+      "primary": true,
+      "name": "卓格赫特",
+      "reading": "",
+      "role": "麥西歐爾首席侍從",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -2064,
+      "y": 765,
+      "families": [
+        {
+          "id": "reta",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "lasfam",
+      "personId": "p_lasfam",
+      "primary": true,
+      "name": "拉塞法姆",
+      "reading": "",
+      "role": "斐迪南侍從・獻名",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1909,
+      "y": 611,
+      "families": [
+        {
+          "id": "reta",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "moritz",
+      "personId": "p_moritz",
+      "primary": true,
+      "name": "莫里茲",
+      "reading": "",
+      "role": "兒童室教師",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -2076,
+      "y": 611,
+      "families": [
+        {
+          "id": "reta",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "ferd3",
+      "personId": "p_ferdinand",
+      "primary": false,
+      "name": "斐迪南",
+      "reading": "",
+      "role": "領主未婚夫・日後成婚",
+      "note": "",
+      "kind": "title",
+      "linkLabel": "隨羅潔梅茵建立新領地",
+      "linkBend": null,
+      "secret": true,
+      "dead": false,
+      "x": -809,
+      "y": -689,
+      "families": [
+        {
+          "id": "alex",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "leti3",
+      "personId": "p_letizia",
+      "primary": false,
+      "name": "萊蒂希雅",
+      "reading": "",
+      "role": "領主候補生",
+      "note": "",
+      "kind": "title",
+      "linkLabel": "戰後留在新領地",
+      "linkBend": null,
+      "secret": true,
+      "dead": false,
+      "x": -826,
+      "y": -499,
+      "families": [
+        {
+          "id": "alex",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "strahl",
+      "personId": "p_strahl",
+      "primary": true,
+      "name": "休特朗",
+      "reading": "",
+      "role": "騎士團長",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1001,
+      "y": -499,
+      "families": [
+        {
+          "id": "alex",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "fiagile",
+      "personId": "p_fiagile",
+      "primary": true,
+      "name": "菲亞吉黎",
+      "reading": "",
+      "role": "萊蒂希雅見習侍從",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -891,
+      "y": -309,
+      "families": [
+        {
+          "id": "alex",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "giesel",
+      "personId": "p_giesel",
+      "primary": true,
+      "name": "格傑弗里德",
+      "reading": "",
+      "role": "奧伯・亞倫斯伯罕",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": true,
+      "x": -769,
+      "y": 909,
+      "families": [
+        {
+          "id": "ahren",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "ahw1",
+      "personId": "p_ahw1",
+      "primary": true,
+      "name": "原第一夫人",
+      "reading": "",
+      "role": "萊蒂希雅的外祖母",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -978,
+      "y": 909,
+      "families": [
+        {
+          "id": "ahren",
+          "kind": "married"
+        }
+      ]
+    },
+    {
+      "id": "ahw2",
+      "personId": "p_ahw2",
+      "primary": true,
+      "name": "第二夫人",
+      "reading": "",
+      "role": "舊孛克史德克出身",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": true,
+      "x": -1176,
+      "y": 909,
+      "families": [
+        {
+          "id": "ahren",
+          "kind": "married"
+        }
+      ]
+    },
+    {
+      "id": "ahbro",
+      "personId": "p_ahbro",
+      "primary": true,
+      "name": "領主之弟",
+      "reading": "",
+      "role": "姓名未詳",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -105,
+      "y": 1099,
+      "families": [
+        {
+          "id": "ahren",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "ah3",
+      "personId": "p_ah3",
+      "primary": true,
+      "name": "三女",
+      "reading": "",
+      "role": "萊蒂希雅之母",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1446,
+      "y": 2355,
+      "families": [
+        {
+          "id": "drewan",
+          "kind": "married"
+        },
+        {
+          "id": "ahren",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "alstede",
+      "personId": "p_alstede",
+      "primary": true,
+      "name": "亞絲娣德",
+      "reading": "",
+      "role": "喬琪娜長女",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1007,
+      "y": 1099,
+      "families": [
+        {
+          "id": "ahren",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "wolfram",
+      "personId": "p_wolfram",
+      "primary": true,
+      "name": "渥夫勒姆",
+      "reading": "",
+      "role": "喬琪娜長子",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": true,
+      "x": -625,
+      "y": 1099,
+      "families": [
+        {
+          "id": "ahren",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "detlinde",
+      "personId": "p_detlinde",
+      "primary": true,
+      "name": "蒂緹琳朵",
+      "reading": "",
+      "role": "喬琪娜次女",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -439,
+      "y": 1099,
+      "families": [
+        {
+          "id": "ahren",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "blasius",
+      "personId": "p_blasius",
+      "primary": true,
+      "name": "布拉修斯",
+      "reading": "",
+      "role": "第二夫人之子",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1193,
+      "y": 1099,
+      "families": [
+        {
+          "id": "ahren",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "benedikta",
+      "personId": "p_benedikta",
+      "primary": true,
+      "name": "蓓妮蒂塔",
+      "reading": "",
+      "role": "亞絲娣德之女",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1086,
+      "y": 1289,
+      "families": [
+        {
+          "id": "ahren",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "letizia",
+      "personId": "p_letizia",
+      "primary": true,
+      "name": "萊蒂希雅",
+      "reading": "",
+      "role": "領主養女（外孫女）",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -816,
+      "y": 1099,
+      "families": [
+        {
+          "id": "ahren",
+          "kind": "adopted"
+        },
+        {
+          "id": "drewan",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "martina",
+      "personId": "p_martina",
+      "primary": true,
+      "name": "瑪蒂娜",
+      "reading": "",
+      "role": "蒂緹琳朵的侍從",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -105,
+      "y": 1289,
+      "families": [
+        {
+          "id": "ahren",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "selte",
+      "personId": "p_selte",
+      "primary": true,
+      "name": "賽兒緹",
+      "reading": "",
+      "role": "喬琪娜的侍從",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -264,
+      "y": 1099,
+      "families": [
+        {
+          "id": "ahren",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "fatie",
+      "personId": "p_fatie",
+      "primary": true,
+      "name": "法緹亞",
+      "reading": "",
+      "role": "蒂緹琳朵的文官",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -425,
+      "y": 1289,
+      "families": [
+        {
+          "id": "ahren",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "sergius",
+      "personId": "p_sergius",
+      "primary": true,
+      "name": "賽吉烏斯",
+      "reading": "",
+      "role": "斐迪南的侍從",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -640,
+      "y": 611,
+      "families": [
+        {
+          "id": "ahren",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "raimund",
+      "personId": "p_raimund",
+      "primary": true,
+      "name": "雷蒙特",
+      "reading": "",
+      "role": "斐迪南的弟子・文官",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -823,
+      "y": 611,
+      "families": [
+        {
+          "id": "ahren",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "roswitha",
+      "personId": "p_roswitha",
+      "primary": true,
+      "name": "璐思薇塔",
+      "reading": "",
+      "role": "萊蒂希雅首席侍從",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": true,
+      "x": -802,
+      "y": 1289,
+      "families": [
+        {
+          "id": "ahren",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "bindewald",
+      "personId": "p_bindewald",
+      "primary": true,
+      "name": "賓德瓦德伯爵",
+      "reading": "",
+      "role": "上級貴族",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -734,
+      "y": 765,
+      "families": [
+        {
+          "id": "ahren",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "fr0",
+      "personId": "p_fr0",
+      "primary": true,
+      "name": "前任奧伯",
+      "reading": "",
+      "role": "肅清時被處決",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": true,
+      "x": -1582,
+      "y": -425,
+      "families": [
+        {
+          "id": "frebel",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "fr0w",
+      "personId": "p_fr0w",
+      "primary": true,
+      "name": "第三夫人",
+      "reading": "",
+      "role": "前任領主夫人",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1396,
+      "y": -425,
+      "families": [
+        {
+          "id": "frebel",
+          "kind": "married"
+        }
+      ]
+    },
+    {
+      "id": "fr1",
+      "personId": "p_fr1",
+      "primary": true,
+      "name": "奧伯・法雷培爾塔克",
+      "reading": "",
+      "role": "現任領主",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1489,
+      "y": -235,
+      "families": [
+        {
+          "id": "frebel",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "rudiger",
+      "personId": "p_rudiger",
+      "primary": true,
+      "name": "盧第格",
+      "reading": "",
+      "role": "領主候補生",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1386,
+      "y": -45,
+      "families": [
+        {
+          "id": "frebel",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "dr1",
+      "personId": "p_dr1",
+      "primary": true,
+      "name": "奧伯・多雷凡赫",
+      "reading": "",
+      "role": "領主",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1653,
+      "y": 2355,
+      "families": [
+        {
+          "id": "drewan",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "drw",
+      "personId": "p_drw",
+      "primary": true,
+      "name": "第一夫人",
+      "reading": "",
+      "role": "領主正妻",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1874,
+      "y": 2355,
+      "families": [
+        {
+          "id": "drewan",
+          "kind": "married"
+        }
+      ]
+    },
+    {
+      "id": "adolphine",
+      "personId": "p_adolphine",
+      "primary": true,
+      "name": "阿道芬妮",
+      "reading": "",
+      "role": "領主之女",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1677,
+      "y": 2545,
+      "families": [
+        {
+          "id": "drewan",
+          "kind": "birth"
+        },
+        {
+          "id": "royal",
+          "kind": "married"
+        }
+      ]
+    },
+    {
+      "id": "ortwin",
+      "personId": "p_ortwin",
+      "primary": true,
+      "name": "奧爾特溫",
+      "reading": "",
+      "role": "領主候補生",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1863,
+      "y": 2545,
+      "families": [
+        {
+          "id": "drewan",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "kl0",
+      "personId": "p_kl0",
+      "primary": true,
+      "name": "前任奧伯",
+      "reading": "",
+      "role": "艾格蘭緹娜的外祖父",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 3296,
+      "y": 1175,
+      "families": [
+        {
+          "id": "klassen",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "kl1",
+      "personId": "p_kl1",
+      "primary": true,
+      "name": "奧伯・庫拉森博克",
+      "reading": "",
+      "role": "現任領主",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 3418,
+      "y": 1365,
+      "families": [
+        {
+          "id": "klassen",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "klp",
+      "personId": "p_klp",
+      "primary": true,
+      "name": "領主之女",
+      "reading": "",
+      "role": "前第三王子妃",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": true,
+      "x": 2350,
+      "y": 1365,
+      "families": [
+        {
+          "id": "royal",
+          "kind": "married"
+        },
+        {
+          "id": "klassen",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "egl",
+      "personId": "p_eglr",
+      "primary": false,
+      "name": "艾格蘭緹娜",
+      "reading": "",
+      "role": "領主養女",
+      "note": "",
+      "kind": "adopted",
+      "linkLabel": "由外祖父收養",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 3175,
+      "y": 1365,
+      "families": [
+        {
+          "id": "klassen",
+          "kind": "adopted"
+        }
+      ]
+    },
+    {
+      "id": "hansfan",
+      "personId": "p_hansfan",
+      "primary": true,
+      "name": "漢斯凡",
+      "reading": "",
+      "role": "第二夫人之子",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 3314,
+      "y": 1555,
+      "families": [
+        {
+          "id": "klassen",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "jensiana",
+      "personId": "p_jensiana",
+      "primary": true,
+      "name": "珍希安娜",
+      "reading": "",
+      "role": "第三夫人之女",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 3488,
+      "y": 1555,
+      "families": [
+        {
+          "id": "klassen",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "du0",
+      "personId": "p_du0",
+      "primary": true,
+      "name": "前任奧伯",
+      "reading": "",
+      "role": "上一代領主",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 2486,
+      "y": 97,
+      "families": [
+        {
+          "id": "dunkel",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "du1",
+      "personId": "p_du1",
+      "primary": true,
+      "name": "奧伯・戴肯弗爾格",
+      "reading": "",
+      "role": "領主・迪塔狂熱者",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 2228,
+      "y": 287,
+      "families": [
+        {
+          "id": "dunkel",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "sieglinde",
+      "personId": "p_sieglinde",
+      "primary": true,
+      "name": "齊格琳德",
+      "reading": "",
+      "role": "第一夫人",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1996,
+      "y": 287,
+      "families": [
+        {
+          "id": "dunkel",
+          "kind": "married"
+        }
+      ]
+    },
+    {
+      "id": "reichl",
+      "personId": "p_reichl",
+      "primary": true,
+      "name": "萊希蕾奴",
+      "reading": "",
+      "role": "第二夫人",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 2460,
+      "y": 287,
+      "families": [
+        {
+          "id": "dunkel",
+          "kind": "married"
+        }
+      ]
+    },
+    {
+      "id": "dubro",
+      "personId": "p_dubro",
+      "primary": true,
+      "name": "領主的兄弟",
+      "reading": "",
+      "role": "姓名未詳",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 2745,
+      "y": 287,
+      "families": [
+        {
+          "id": "dunkel",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "lestilaut",
+      "personId": "p_lestilaut",
+      "primary": true,
+      "name": "藍斯特勞德",
+      "reading": "",
+      "role": "下任領主",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1815,
+      "y": 477,
+      "families": [
+        {
+          "id": "dunkel",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "hannelore",
+      "personId": "p_hannelore",
+      "primary": true,
+      "name": "漢娜蘿蕾",
+      "reading": "",
+      "role": "羅潔梅茵的好友",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 2013,
+      "y": 477,
+      "families": [
+        {
+          "id": "dunkel",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "raufer",
+      "personId": "p_raufer",
+      "primary": true,
+      "name": "勞佛列格",
+      "reading": "",
+      "role": "第二夫人之子",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 2385,
+      "y": 477,
+      "families": [
+        {
+          "id": "dunkel",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "ringe",
+      "personId": "p_ringe",
+      "primary": true,
+      "name": "琳格塔琴",
+      "reading": "",
+      "role": "第二夫人之女",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 2571,
+      "y": 477,
+      "families": [
+        {
+          "id": "dunkel",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "einlif",
+      "personId": "p_einlif",
+      "primary": true,
+      "name": "愛茵麗芙",
+      "reading": "",
+      "role": "藍斯特勞德之妻",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1618,
+      "y": 477,
+      "families": [
+        {
+          "id": "dunkel",
+          "kind": "married"
+        }
+      ]
+    },
+    {
+      "id": "kenntrips",
+      "personId": "p_kenntrips",
+      "primary": true,
+      "name": "肯特普斯",
+      "reading": "",
+      "role": "未婚夫候補・堂兄",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 2768,
+      "y": 477,
+      "families": [
+        {
+          "id": "dunkel",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "rasantark",
+      "personId": "p_rasantark",
+      "primary": true,
+      "name": "拉薩塔克",
+      "reading": "",
+      "role": "未婚夫候補・堂兄",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 2954,
+      "y": 477,
+      "families": [
+        {
+          "id": "dunkel",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "redmond",
+      "personId": "p_redmond",
+      "primary": true,
+      "name": "瑞德蒙",
+      "reading": "",
+      "role": "領主護衛騎士",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 2228,
+      "y": 811,
+      "families": [
+        {
+          "id": "dunkel",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "heisshitze",
+      "personId": "p_heisshitze",
+      "primary": true,
+      "name": "海斯赫崔",
+      "reading": "",
+      "role": "上級騎士",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 2199,
+      "y": 477,
+      "families": [
+        {
+          "id": "dunkel",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "cordula",
+      "personId": "p_cordula",
+      "primary": true,
+      "name": "柯朵拉",
+      "reading": "",
+      "role": "漢娜蘿蕾首席侍從",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 2017,
+      "y": 667,
+      "families": [
+        {
+          "id": "dunkel",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "rauftark",
+      "personId": "p_rauftark",
+      "primary": true,
+      "name": "勞爾塔克",
+      "reading": "",
+      "role": "見習騎士",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1820,
+      "y": 667,
+      "families": [
+        {
+          "id": "dunkel",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "zent0",
+      "personId": "p_zent0",
+      "primary": true,
+      "name": "前任君騰",
+      "reading": "",
+      "role": "尤根施密特國王",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": true,
+      "x": 2275,
+      "y": 1175,
+      "families": [
+        {
+          "id": "royal",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "waldi",
+      "personId": "p_waldi",
+      "primary": true,
+      "name": "沃迪弗里德",
+      "reading": "",
+      "role": "前第二王子・原定繼承人",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": true,
+      "x": 1938,
+      "y": 1365,
+      "families": [
+        {
+          "id": "royal",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "prince3",
+      "personId": "p_prince3",
+      "primary": true,
+      "name": "前第三王子",
+      "reading": "",
+      "role": "政變中身亡",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": true,
+      "x": 2152,
+      "y": 1365,
+      "families": [
+        {
+          "id": "royal",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "trauerqual",
+      "personId": "p_trauerqual",
+      "primary": true,
+      "name": "特羅克瓦爾",
+      "reading": "",
+      "role": "君騰・原第五王子",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 2733,
+      "y": 1365,
+      "families": [
+        {
+          "id": "royal",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "roflida",
+      "personId": "p_roflida",
+      "primary": true,
+      "name": "羅芙莉妲",
+      "reading": "",
+      "role": "第一夫人",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 2536,
+      "y": 1365,
+      "families": [
+        {
+          "id": "royal",
+          "kind": "married"
+        }
+      ]
+    },
+    {
+      "id": "magdalena",
+      "personId": "p_magdalena",
+      "primary": true,
+      "name": "瑪格達莉娜",
+      "reading": "",
+      "role": "第三夫人",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 2942,
+      "y": 1365,
+      "families": [
+        {
+          "id": "royal",
+          "kind": "married"
+        },
+        {
+          "id": "dunkel",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "sigiswald",
+      "personId": "p_sigiswald",
+      "primary": true,
+      "name": "席格斯瓦德",
+      "reading": "",
+      "role": "第一王子",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 2751,
+      "y": 1555,
+      "families": [
+        {
+          "id": "royal",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "nahel",
+      "personId": "p_nahel",
+      "primary": true,
+      "name": "娜葉拉耶",
+      "reading": "",
+      "role": "第一王子之妻",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 2948,
+      "y": 1555,
+      "families": [
+        {
+          "id": "royal",
+          "kind": "married"
+        }
+      ]
+    },
+    {
+      "id": "anasta",
+      "personId": "p_anasta",
+      "primary": true,
+      "name": "亞納索塔瓊斯",
+      "reading": "",
+      "role": "第二王子",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 2312,
+      "y": 1555,
+      "families": [
+        {
+          "id": "royal",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "hilde",
+      "personId": "p_hilde",
+      "primary": true,
+      "name": "錫爾布蘭德",
+      "reading": "",
+      "role": "第三王子",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 2542,
+      "y": 1555,
+      "families": [
+        {
+          "id": "royal",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "eglr",
+      "personId": "p_eglr",
+      "primary": true,
+      "name": "艾格蘭緹娜",
+      "reading": "",
+      "role": "公主・日後的新任君騰",
+      "note": "父母在政變中身亡後由庫拉森博克的外祖父收養，嫁給第二王子後重回王族，最終成為君騰。",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 2091,
+      "y": 1555,
+      "families": [
+        {
+          "id": "royal",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "oswin",
+      "personId": "p_oswin",
+      "primary": true,
+      "name": "歐斯溫",
+      "reading": "",
+      "role": "第二王子首席侍從",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 2300,
+      "y": 1745,
+      "families": [
+        {
+          "id": "royal",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "arthur",
+      "personId": "p_arthur",
+      "primary": true,
+      "name": "阿度爾",
+      "reading": "",
+      "role": "第三王子首席侍從",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 2523,
+      "y": 1745,
+      "families": [
+        {
+          "id": "royal",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "flower",
+      "personId": "p_flower",
+      "primary": true,
+      "name": "離宮之「花」",
+      "reading": "",
+      "role": "蘭柏萊亞家的公主",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": true,
+      "dead": true,
+      "x": 723,
+      "y": 1991,
+      "families": [
+        {
+          "id": "lanz",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "seradina",
+      "personId": "p_seradina",
+      "primary": true,
+      "name": "賽拉迪娜",
+      "reading": "",
+      "role": "斐迪南的生母",
+      "note": "替兒子喝下即死藥，化為魔石。",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": true,
+      "dead": true,
+      "x": 549,
+      "y": 2181,
+      "families": [
+        {
+          "id": "lanz",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "valama",
+      "personId": "p_valama",
+      "primary": true,
+      "name": "瓦拉瑪莉娜",
+      "reading": "",
+      "role": "同母異父的妹妹",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": true,
+      "x": 746,
+      "y": 2181,
+      "families": [
+        {
+          "id": "lanz",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "gervasio",
+      "personId": "p_gervasio",
+      "primary": true,
+      "name": "傑瓦吉歐",
+      "reading": "",
+      "role": "蘭翠奈維國王",
+      "note": "幼名泰爾札。與賽拉迪娜同母異父，與特羅克瓦爾同父異母。",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 970,
+      "y": 2181,
+      "families": [
+        {
+          "id": "lanz",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "quinta2",
+      "personId": "p_ferdinand",
+      "primary": false,
+      "name": "庫因特",
+      "reading": "",
+      "role": "阿妲姬莎之實",
+      "note": "",
+      "kind": "alias",
+      "linkLabel": "被帶回後改名",
+      "linkBend": null,
+      "secret": true,
+      "dead": false,
+      "x": 539,
+      "y": 2371,
+      "families": [
+        {
+          "id": "lanz",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "giafredi",
+      "personId": "p_giafredi",
+      "primary": true,
+      "name": "基亞弗雷迪",
+      "reading": "",
+      "role": "前任國王",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1238,
+      "y": 1991,
+      "families": [
+        {
+          "id": "lanz",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "gerw",
+      "personId": "p_gerw",
+      "primary": true,
+      "name": "前國王之女",
+      "reading": "",
+      "role": "傑瓦吉歐之妻",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1167,
+      "y": 2181,
+      "families": [
+        {
+          "id": "lanz",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "leonzio",
+      "personId": "p_leonzio",
+      "primary": true,
+      "name": "雷昂齊歐",
+      "reading": "",
+      "role": "基亞弗雷迪之孫",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1041,
+      "y": 1991,
+      "families": [
+        {
+          "id": "lanz",
+          "kind": "birth"
+        }
+      ]
+    },
+    {
+      "id": "raoblut",
+      "personId": "p_raoblut",
+      "primary": true,
+      "name": "勞布隆托",
+      "reading": "",
+      "role": "中央騎士團長",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1629,
+      "y": 1991,
+      "families": [
+        {
+          "id": "central",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "hortensia",
+      "personId": "p_hortensia",
+      "primary": true,
+      "name": "歐丹西雅",
+      "reading": "",
+      "role": "上級圖書館員",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": true,
+      "x": 1815,
+      "y": 1991,
+      "families": [
+        {
+          "id": "central",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "dimila",
+      "personId": "p_dimila",
+      "primary": true,
+      "name": "荻蜜拉",
+      "reading": "",
+      "role": "歐丹西雅的侍從",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": true,
+      "x": 1816,
+      "y": 2181,
+      "families": [
+        {
+          "id": "central",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "loyalty",
+      "personId": "p_loyalty",
+      "primary": true,
+      "name": "洛亞里提",
+      "reading": "",
+      "role": "中央騎士團副團長",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1629,
+      "y": 2181,
+      "families": [
+        {
+          "id": "central",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "reliq",
+      "personId": "p_reliq",
+      "primary": true,
+      "name": "雷利吉歐",
+      "reading": "",
+      "role": "前中央神殿長",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": true,
+      "x": 2005,
+      "y": 1991,
+      "families": [
+        {
+          "id": "central",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "immanuel",
+      "personId": "p_immanuel",
+      "primary": true,
+      "name": "以馬內利",
+      "reading": "",
+      "role": "中央神殿長",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1459,
+      "y": 1991,
+      "families": [
+        {
+          "id": "central",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "curtiss",
+      "personId": "p_curtiss",
+      "primary": true,
+      "name": "柯蒂斯",
+      "reading": "",
+      "role": "青衣神官",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": 1459,
+      "y": 2181,
+      "families": [
+        {
+          "id": "central",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "hirschur",
+      "personId": "p_hirschur",
+      "primary": true,
+      "name": "赫思爾",
+      "reading": "",
+      "role": "艾倫菲斯特舍監",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1238,
+      "y": 129,
+      "families": [
+        {
+          "id": "acad",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "solange",
+      "personId": "p_solange",
+      "primary": true,
+      "name": "索蘭芝",
+      "reading": "",
+      "role": "圖書館員",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1722,
+      "y": 129,
+      "families": [
+        {
+          "id": "acad",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "cathrin",
+      "personId": "p_cathrin",
+      "primary": true,
+      "name": "卡特琳",
+      "reading": "",
+      "role": "索蘭芝的侍從",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1722,
+      "y": 319,
+      "families": [
+        {
+          "id": "acad",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "gundolf",
+      "personId": "p_gundolf",
+      "primary": true,
+      "name": "賈鐸夫",
+      "reading": "",
+      "role": "多雷凡赫舍監",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1397,
+      "y": 129,
+      "families": [
+        {
+          "id": "acad",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "primevere",
+      "personId": "p_primevere",
+      "primary": true,
+      "name": "普琳蓓兒",
+      "reading": "",
+      "role": "庫拉森博克舍監",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1564,
+      "y": 129,
+      "families": [
+        {
+          "id": "acad",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "rauffen",
+      "personId": "p_rauffen",
+      "primary": true,
+      "name": "洛飛",
+      "reading": "",
+      "role": "戴肯弗爾格舍監",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1567,
+      "y": 283,
+      "families": [
+        {
+          "id": "acad",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "fraularm",
+      "personId": "p_fraularm",
+      "primary": true,
+      "name": "傅萊芮默",
+      "reading": "",
+      "role": "亞倫斯伯罕舍監",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1248,
+      "y": 283,
+      "families": [
+        {
+          "id": "acad",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "pauline",
+      "personId": "p_pauline",
+      "primary": true,
+      "name": "鮑琳",
+      "reading": "",
+      "role": "音樂教師",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1411,
+      "y": 283,
+      "families": [
+        {
+          "id": "acad",
+          "kind": "member"
+        }
+      ]
+    },
+    {
+      "id": "schwartz",
+      "personId": "p_schwartz",
+      "primary": true,
+      "name": "休華茲與懷斯",
+      "reading": "",
+      "role": "圖書館魔導具",
+      "note": "",
+      "kind": "main",
+      "linkLabel": "",
+      "linkBend": null,
+      "secret": false,
+      "dead": false,
+      "x": -1404,
+      "y": 437,
+      "families": [
+        {
+          "id": "acad",
+          "kind": "member"
+        }
+      ]
+    }
+  ],
+  "unions": [
+    {
+      "id": "u0",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "gunther",
+        "effa"
+      ],
+      "children": [
+        {
+          "id": "tuuli",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "myne",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "kamil",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u1",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "deid",
+        "karla"
+      ],
+      "children": [
+        {
+          "id": "zasha",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "sieg",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "ralph",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "lutz",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "kind": "engaged",
+      "label": "婚約",
+      "secret": true,
+      "partners": [
+        "tuuli",
+        "lutz"
+      ],
+      "children": []
+    },
+    {
+      "id": "u3",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "bfa"
+      ],
+      "children": [
+        {
+          "id": "benno",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "milda",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "corinna",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "otto",
+        "corinna"
+      ],
+      "children": [
+        {
+          "id": "renate",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "knut",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u5",
+      "kind": "engaged",
+      "label": "婚約",
+      "secret": false,
+      "partners": [
+        "benno",
+        "liz"
+      ],
+      "children": []
+    },
+    {
+      "id": "u6",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "gustav"
+      ],
+      "children": [
+        {
+          "id": "freip",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u7",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "freip"
+      ],
+      "children": [
+        {
+          "id": "damian",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "freida",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u8",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "ingo",
+        "anika"
+      ],
+      "children": []
+    },
+    {
+      "id": "u9",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "bierce"
+      ],
+      "children": [
+        {
+          "id": "heidi",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u10",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "heidi",
+        "josef"
+      ],
+      "children": []
+    },
+    {
+      "id": "u11",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "hugo",
+        "ella"
+      ],
+      "children": []
+    },
+    {
+      "id": "u12",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "aub5",
+        "aub5w"
+      ],
+      "children": [
+        {
+          "id": "bonifatius",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "adelbert",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u13",
+      "kind": "marriage",
+      "label": "與第二夫人",
+      "secret": false,
+      "partners": [
+        "aub5"
+      ],
+      "children": [
+        {
+          "id": "irmhilde",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u14",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "adelbert",
+        "veronica"
+      ],
+      "children": [
+        {
+          "id": "georgine",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "constanze",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "sylvester",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u15",
+      "kind": "marriage",
+      "label": "名義上的愛妾之子",
+      "secret": false,
+      "partners": [
+        "adelbert"
+      ],
+      "children": [
+        {
+          "id": "ferdinand",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u16",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "sylvester",
+        "florencia"
+      ],
+      "children": [
+        {
+          "id": "wilfried",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "charlotte",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "melchior",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "henriette",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "rose2",
+          "kind": "adopted",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u17",
+      "kind": "engaged",
+      "label": "曾訂婚",
+      "secret": false,
+      "partners": [
+        "rose2",
+        "wilfried"
+      ],
+      "children": []
+    },
+    {
+      "id": "u18",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "grasch1",
+        "gabriele"
+      ],
+      "children": [
+        {
+          "id": "veronica",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "bezewanst",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u19",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "grasch1",
+        "leid1"
+      ],
+      "children": [
+        {
+          "id": "grasch2",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u20",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "grasch2"
+      ],
+      "children": [
+        {
+          "id": "grasch3",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u21",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "grasch3"
+      ],
+      "children": [
+        {
+          "id": "brunhilde",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "bertilde",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u22",
+      "kind": "engaged",
+      "label": "將成第二夫人",
+      "secret": false,
+      "partners": [
+        "sylvester",
+        "brunhilde"
+      ],
+      "children": []
+    },
+    {
+      "id": "u23",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "leise0"
+      ],
+      "children": [
+        {
+          "id": "leid1",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "leise1",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "haldw",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "leid2",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u24",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "leise1"
+      ],
+      "children": [
+        {
+          "id": "leise2",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "leom",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "leberecht",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u25",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "leberecht",
+        "ottilie"
+      ],
+      "children": [
+        {
+          "id": "hartmut",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u26",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "leom"
+      ],
+      "children": [
+        {
+          "id": "leonore",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u27",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "hald0",
+        "haldw"
+      ],
+      "children": [
+        {
+          "id": "claudio",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "elvira",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u28",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "bonifatius",
+        "leid2"
+      ],
+      "children": [
+        {
+          "id": "karstedt",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u29",
+      "kind": "marriage",
+      "label": "與另一位夫人",
+      "secret": false,
+      "partners": [
+        "bonifatius"
+      ],
+      "children": [
+        {
+          "id": "karbro",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u30",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "karbro",
+        "gudrun"
+      ],
+      "children": [
+        {
+          "id": "traugott",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u31",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "karstedt",
+        "elvira"
+      ],
+      "children": [
+        {
+          "id": "eckhart",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "lamprecht",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "cornelius",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "rose1",
+          "kind": "nominal",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u32",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "karstedt",
+        "trude"
+      ],
+      "children": [
+        {
+          "id": "nikolaus",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u33",
+      "kind": "marriage",
+      "label": "設定上的生母",
+      "secret": false,
+      "partners": [
+        "karstedt",
+        "rosemary"
+      ],
+      "children": [
+        {
+          "id": "rose1",
+          "kind": "nominal",
+          "secret": true
+        }
+      ]
+    },
+    {
+      "id": "u34",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "eckhart",
+        "heidemarie"
+      ],
+      "children": []
+    },
+    {
+      "id": "u35",
+      "kind": "engaged",
+      "label": "解除後再次訂婚",
+      "secret": false,
+      "partners": [
+        "eckhart",
+        "angelica"
+      ],
+      "children": []
+    },
+    {
+      "id": "u36",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "lamprecht",
+        "aurelia"
+      ],
+      "children": [
+        {
+          "id": "siegrecht",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u37",
+      "kind": "engaged",
+      "label": "婚約",
+      "secret": false,
+      "partners": [
+        "cornelius",
+        "leonore"
+      ],
+      "children": []
+    },
+    {
+      "id": "u38",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "rihyarda"
+      ],
+      "children": [
+        {
+          "id": "gudrun",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "justus",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u39",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "henrik",
+        "giuliana"
+      ],
+      "children": []
+    },
+    {
+      "id": "u40",
+      "kind": "engaged",
+      "label": "契約",
+      "secret": false,
+      "partners": [
+        "henrik",
+        "freida"
+      ],
+      "children": []
+    },
+    {
+      "id": "u41",
+      "kind": "engaged",
+      "label": "婚約",
+      "secret": false,
+      "partners": [
+        "hartmut",
+        "clarissa"
+      ],
+      "children": []
+    },
+    {
+      "id": "u42",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "brigitte",
+        "viktor"
+      ],
+      "children": []
+    },
+    {
+      "id": "u43",
+      "kind": "divorced",
+      "label": "解除婚約",
+      "secret": false,
+      "partners": [
+        "brigitte",
+        "hassheit"
+      ],
+      "children": []
+    },
+    {
+      "id": "u44",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "volk",
+        "gaya"
+      ],
+      "children": []
+    },
+    {
+      "id": "u45",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "cashick",
+        "theresia"
+      ],
+      "children": [
+        {
+          "id": "philine",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "konrad",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u46",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "cashick",
+        "jonasara"
+      ],
+      "children": []
+    },
+    {
+      "id": "u47",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "gerlach",
+        "roeya"
+      ],
+      "children": [
+        {
+          "id": "jarek",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "matthias",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u48",
+      "kind": "marriage",
+      "label": "與第一夫人",
+      "secret": false,
+      "partners": [
+        "wiltord"
+      ],
+      "children": [
+        {
+          "id": "freudel",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "laurenz",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u49",
+      "kind": "marriage",
+      "label": "與第二夫人",
+      "secret": false,
+      "partners": [
+        "wiltord"
+      ],
+      "children": [
+        {
+          "id": "bertram",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u50",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "freudel",
+        "bettina"
+      ],
+      "children": []
+    },
+    {
+      "id": "u51",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "dahldolf",
+        "gloria"
+      ],
+      "children": [
+        {
+          "id": "shikza",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u52",
+      "kind": "marriage",
+      "label": "與前第一夫人",
+      "secret": false,
+      "partners": [
+        "dahldolf"
+      ],
+      "children": [
+        {
+          "id": "jeremias",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u53",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "kirnberger"
+      ],
+      "children": [
+        {
+          "id": "alexis",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u54",
+      "kind": "engaged",
+      "label": "婚約",
+      "secret": true,
+      "partners": [
+        "rose3",
+        "ferd3"
+      ],
+      "children": []
+    },
+    {
+      "id": "u55",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "strahl"
+      ],
+      "children": [
+        {
+          "id": "fiagile",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u56",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "giesel",
+        "ahw1"
+      ],
+      "children": [
+        {
+          "id": "ah3",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "letizia",
+          "kind": "adopted",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u57",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "giesel",
+        "ahw2"
+      ],
+      "children": [
+        {
+          "id": "blasius",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u58",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "giesel",
+        "georgine"
+      ],
+      "children": [
+        {
+          "id": "alstede",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "wolfram",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "detlinde",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u59",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "blasius",
+        "alstede"
+      ],
+      "children": [
+        {
+          "id": "benedikta",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u60",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "ahbro"
+      ],
+      "children": [
+        {
+          "id": "aurelia",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "martina",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u61",
+      "kind": "engaged",
+      "label": "王命婚約（後告終）",
+      "secret": false,
+      "partners": [
+        "detlinde",
+        "ferdinand"
+      ],
+      "children": []
+    },
+    {
+      "id": "u62",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "fr0",
+        "fr0w"
+      ],
+      "children": [
+        {
+          "id": "fr1",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "florencia",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u63",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "fr1",
+        "constanze"
+      ],
+      "children": [
+        {
+          "id": "rudiger",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u64",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "dr1",
+        "drw"
+      ],
+      "children": [
+        {
+          "id": "adolphine",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "ortwin",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u65",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "dr1",
+        "ah3"
+      ],
+      "children": [
+        {
+          "id": "letizia",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u66",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "kl0"
+      ],
+      "children": [
+        {
+          "id": "kl1",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "klp",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "egl",
+          "kind": "adopted",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u67",
+      "kind": "marriage",
+      "label": "與第二夫人",
+      "secret": false,
+      "partners": [
+        "kl1"
+      ],
+      "children": [
+        {
+          "id": "hansfan",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u68",
+      "kind": "marriage",
+      "label": "與第三夫人",
+      "secret": false,
+      "partners": [
+        "kl1"
+      ],
+      "children": [
+        {
+          "id": "jensiana",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u69",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "du0"
+      ],
+      "children": [
+        {
+          "id": "du1",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "magdalena",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "dubro",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u70",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "du1",
+        "sieglinde"
+      ],
+      "children": [
+        {
+          "id": "lestilaut",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "hannelore",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u71",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "du1",
+        "reichl"
+      ],
+      "children": [
+        {
+          "id": "raufer",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "ringe",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u72",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "dubro"
+      ],
+      "children": [
+        {
+          "id": "kenntrips",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "rasantark",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u73",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "lestilaut",
+        "einlif"
+      ],
+      "children": []
+    },
+    {
+      "id": "u74",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "redmond"
+      ],
+      "children": [
+        {
+          "id": "clarissa",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u75",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "zent0"
+      ],
+      "children": [
+        {
+          "id": "waldi",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "prince3",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "trauerqual",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u76",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "prince3",
+        "klp"
+      ],
+      "children": [
+        {
+          "id": "eglr",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u77",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "trauerqual",
+        "roflida"
+      ],
+      "children": [
+        {
+          "id": "sigiswald",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "anasta",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u78",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "trauerqual",
+        "magdalena"
+      ],
+      "children": [
+        {
+          "id": "hilde",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u79",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "sigiswald",
+        "nahel"
+      ],
+      "children": []
+    },
+    {
+      "id": "u80",
+      "kind": "divorced",
+      "label": "政治聯姻後離婚",
+      "secret": false,
+      "partners": [
+        "sigiswald",
+        "adolphine"
+      ],
+      "children": []
+    },
+    {
+      "id": "u81",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "anasta",
+        "eglr"
+      ],
+      "children": []
+    },
+    {
+      "id": "u82",
+      "kind": "engaged",
+      "label": "婚約",
+      "secret": false,
+      "partners": [
+        "hilde",
+        "letizia"
+      ],
+      "children": []
+    },
+    {
+      "id": "u83",
+      "kind": "marriage",
+      "label": "",
+      "secret": true,
+      "partners": [
+        "flower"
+      ],
+      "children": [
+        {
+          "id": "seradina",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "valama",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u84",
+      "kind": "concubine",
+      "label": "離宮",
+      "secret": true,
+      "partners": [
+        "zent0",
+        "flower"
+      ],
+      "children": [
+        {
+          "id": "gervasio",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u85",
+      "kind": "concubine",
+      "label": "真正的生父母",
+      "secret": true,
+      "partners": [
+        "adelbert",
+        "seradina"
+      ],
+      "children": [
+        {
+          "id": "quinta2",
+          "kind": "blood",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u86",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "giafredi"
+      ],
+      "children": [
+        {
+          "id": "gerw",
+          "kind": "blood",
+          "secret": false
+        },
+        {
+          "id": "gervasio",
+          "kind": "adopted",
+          "secret": false
+        }
+      ]
+    },
+    {
+      "id": "u87",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "gervasio",
+        "gerw"
+      ],
+      "children": []
+    },
+    {
+      "id": "u88",
+      "kind": "marriage",
+      "label": "",
+      "secret": false,
+      "partners": [
+        "raoblut",
+        "hortensia"
+      ],
+      "children": []
+    },
+    {
+      "id": "u89",
+      "kind": "divorced",
+      "label": "被迫廢除婚約",
+      "secret": true,
+      "partners": [
+        "raoblut",
+        "valama"
+      ],
+      "children": []
+    }
+  ],
+  "relations": [
+    {
+      "id": "r0",
+      "from": "fey",
+      "to": "deid",
+      "kind": "kin",
+      "label": "姪子",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r1",
+      "from": "myne",
+      "to": "lutz",
+      "kind": "bond",
+      "label": "青梅竹馬",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r2",
+      "from": "ralph",
+      "to": "tuuli",
+      "kind": "love",
+      "label": "單戀",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r3",
+      "from": "emil",
+      "to": "bfa",
+      "kind": "kin",
+      "label": "兄弟",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r4",
+      "from": "mark",
+      "to": "benno",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r5",
+      "from": "lutz",
+      "to": "benno",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r6",
+      "from": "leon",
+      "to": "benno",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r7",
+      "from": "theo",
+      "to": "otto",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r8",
+      "from": "benno",
+      "to": "myne",
+      "kind": "bond",
+      "label": "商業夥伴與後盾",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r9",
+      "from": "otto",
+      "to": "gunther",
+      "kind": "bond",
+      "label": "士兵同僚",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r10",
+      "from": "ilse",
+      "to": "gustav",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r11",
+      "from": "cosimo",
+      "to": "gustav",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r12",
+      "from": "jutte",
+      "to": "freida",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r13",
+      "from": "gustav",
+      "to": "benno",
+      "kind": "hate",
+      "label": "商場對手",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r14",
+      "from": "zack",
+      "to": "johann",
+      "kind": "bond",
+      "label": "競爭對手",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r15",
+      "from": "danilo",
+      "to": "johann",
+      "kind": "bond",
+      "label": "師徒",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r16",
+      "from": "johann",
+      "to": "rose2",
+      "kind": "boss",
+      "label": "專屬",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r17",
+      "from": "zack",
+      "to": "rose2",
+      "kind": "boss",
+      "label": "專屬",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r18",
+      "from": "ingo",
+      "to": "rose2",
+      "kind": "boss",
+      "label": "專屬",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r19",
+      "from": "bierce",
+      "to": "rose2",
+      "kind": "boss",
+      "label": "專屬",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r20",
+      "from": "hugo",
+      "to": "rose2",
+      "kind": "boss",
+      "label": "專屬",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r21",
+      "from": "ella",
+      "to": "rose2",
+      "kind": "boss",
+      "label": "專屬",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r22",
+      "from": "fran",
+      "to": "mynet",
+      "kind": "boss",
+      "label": "侍從",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r23",
+      "from": "gil",
+      "to": "mynet",
+      "kind": "boss",
+      "label": "侍從",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r24",
+      "from": "wilma",
+      "to": "mynet",
+      "kind": "boss",
+      "label": "侍從",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r25",
+      "from": "rosina",
+      "to": "mynet",
+      "kind": "boss",
+      "label": "侍從",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r26",
+      "from": "nicola",
+      "to": "mynet",
+      "kind": "boss",
+      "label": "侍從",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r27",
+      "from": "monika",
+      "to": "mynet",
+      "kind": "boss",
+      "label": "侍從",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r28",
+      "from": "fritz",
+      "to": "mynet",
+      "kind": "boss",
+      "label": "侍從",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r29",
+      "from": "zahm",
+      "to": "mynet",
+      "kind": "boss",
+      "label": "侍從",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r30",
+      "from": "delia",
+      "to": "mynet",
+      "kind": "boss",
+      "label": "侍從",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r31",
+      "from": "arno",
+      "to": "ferdt",
+      "kind": "boss",
+      "label": "侍從",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r32",
+      "from": "lothar",
+      "to": "ferdt",
+      "kind": "boss",
+      "label": "侍從",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r33",
+      "from": "imil",
+      "to": "ferdt",
+      "kind": "boss",
+      "label": "侍從",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r34",
+      "from": "jenni",
+      "to": "bezewanst",
+      "kind": "boss",
+      "label": "侍從",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r35",
+      "from": "lily",
+      "to": "egmont",
+      "kind": "boss",
+      "label": "前侍從",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r36",
+      "from": "kampfer",
+      "to": "ferdt",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r37",
+      "from": "frietack",
+      "to": "ferdt",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r38",
+      "from": "delia",
+      "to": "dirk",
+      "kind": "kin",
+      "label": "義姊弟",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r39",
+      "from": "nora",
+      "to": "thore",
+      "kind": "kin",
+      "label": "姊弟",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r40",
+      "from": "rick",
+      "to": "marthe",
+      "kind": "kin",
+      "label": "兄妹",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r41",
+      "from": "margaret",
+      "to": "fran",
+      "kind": "hate",
+      "label": "強迫服侍",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r42",
+      "from": "christine",
+      "to": "rosina",
+      "kind": "duty",
+      "label": "前主人",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r43",
+      "from": "christine",
+      "to": "wilma",
+      "kind": "duty",
+      "label": "前主人",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r44",
+      "from": "bezewanst",
+      "to": "mynet",
+      "kind": "hate",
+      "label": "敵視",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r45",
+      "from": "gil",
+      "to": "lutz",
+      "kind": "bond",
+      "label": "工坊搭檔",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r46",
+      "from": "ferdinand",
+      "to": "rose2",
+      "kind": "bond",
+      "label": "監護人",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r47",
+      "from": "veronica",
+      "to": "ferdinand",
+      "kind": "hate",
+      "label": "長年下毒迫害",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r48",
+      "from": "georgine",
+      "to": "sylvester",
+      "kind": "hate",
+      "label": "奪位之恨",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r49",
+      "from": "leberecht",
+      "to": "florencia",
+      "kind": "boss",
+      "label": "文官",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r50",
+      "from": "karstedt",
+      "to": "sylvester",
+      "kind": "boss",
+      "label": "護衛騎士",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r51",
+      "from": "eckhart",
+      "to": "ferdinand",
+      "kind": "boss",
+      "label": "獻名",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r52",
+      "from": "heidemarie",
+      "to": "ferdinand",
+      "kind": "boss",
+      "label": "獻名",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r53",
+      "from": "lamprecht",
+      "to": "wilfried",
+      "kind": "boss",
+      "label": "護衛騎士",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r54",
+      "from": "justus",
+      "to": "ferdinand",
+      "kind": "boss",
+      "label": "獻名",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r55",
+      "from": "rihyarda",
+      "to": "ferdinand",
+      "kind": "bond",
+      "label": "奶媽",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r56",
+      "from": "henrik",
+      "to": "damuel",
+      "kind": "kin",
+      "label": "兄弟",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r57",
+      "from": "angelica",
+      "to": "liseleta",
+      "kind": "kin",
+      "label": "姊妹",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r58",
+      "from": "judithe",
+      "to": "theodore",
+      "kind": "kin",
+      "label": "姊弟",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r59",
+      "from": "bonifatius",
+      "to": "angelica",
+      "kind": "bond",
+      "label": "師徒",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r60",
+      "from": "damuel",
+      "to": "rose2",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r61",
+      "from": "angelica",
+      "to": "rose2",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r62",
+      "from": "liseleta",
+      "to": "rose2",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r63",
+      "from": "judithe",
+      "to": "rose2",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r64",
+      "from": "theodore",
+      "to": "rose2",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r65",
+      "from": "brigitte",
+      "to": "rose2",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r66",
+      "from": "philine",
+      "to": "rose2",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r67",
+      "from": "hartmut",
+      "to": "rose2",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r68",
+      "from": "leonore",
+      "to": "rose2",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r69",
+      "from": "cornelius",
+      "to": "rose2",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r70",
+      "from": "brunhilde",
+      "to": "rose2",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r71",
+      "from": "bertilde",
+      "to": "rose2",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r72",
+      "from": "ottilie",
+      "to": "rose2",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r73",
+      "from": "rihyarda",
+      "to": "rose2",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r74",
+      "from": "roderick",
+      "to": "rose2",
+      "kind": "boss",
+      "label": "獻名",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r75",
+      "from": "gretia",
+      "to": "rose2",
+      "kind": "boss",
+      "label": "獻名",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r76",
+      "from": "matthias",
+      "to": "rose2",
+      "kind": "boss",
+      "label": "獻名",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r77",
+      "from": "laurenz",
+      "to": "rose2",
+      "kind": "boss",
+      "label": "獻名",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r78",
+      "from": "clarissa",
+      "to": "rose2",
+      "kind": "boss",
+      "label": "獻名",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r79",
+      "from": "hartmut",
+      "to": "rose2",
+      "kind": "bond",
+      "label": "奉為聖女",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r80",
+      "from": "elvira",
+      "to": "muriella",
+      "kind": "duty",
+      "label": "獻名對象",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r81",
+      "from": "ikuna",
+      "to": "brigitte",
+      "kind": "kin",
+      "label": "兄妹",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r82",
+      "from": "volk",
+      "to": "ikuna",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r83",
+      "from": "gaya",
+      "to": "ikuna",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r84",
+      "from": "damuel",
+      "to": "brigitte",
+      "kind": "love",
+      "label": "曾經相戀",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r85",
+      "from": "jenea",
+      "to": "jonasara",
+      "kind": "kin",
+      "label": "伯母兼侍從",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r86",
+      "from": "philine",
+      "to": "damuel",
+      "kind": "love",
+      "label": "心儀",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r87",
+      "from": "jonasara",
+      "to": "konrad",
+      "kind": "hate",
+      "label": "虐待",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r88",
+      "from": "konrad",
+      "to": "dirk",
+      "kind": "bond",
+      "label": "一起守護孤兒院",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r89",
+      "from": "barthold",
+      "to": "cassandra",
+      "kind": "kin",
+      "label": "兄妹",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r90",
+      "from": "cassandra",
+      "to": "tibelta",
+      "kind": "kin",
+      "label": "姊妹",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r91",
+      "from": "barthold",
+      "to": "matthias",
+      "kind": "kin",
+      "label": "表兄弟",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r92",
+      "from": "joisontak",
+      "to": "rosemary",
+      "kind": "kin",
+      "label": "兄妹",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r93",
+      "from": "matthias",
+      "to": "laurenz",
+      "kind": "bond",
+      "label": "好友",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r94",
+      "from": "shikza",
+      "to": "mynet",
+      "kind": "hate",
+      "label": "襲擊",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r95",
+      "from": "joisontak",
+      "to": "charlotte",
+      "kind": "hate",
+      "label": "企圖綁架",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r96",
+      "from": "gerlach",
+      "to": "georgine",
+      "kind": "boss",
+      "label": "獻名",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r97",
+      "from": "roeya",
+      "to": "georgine",
+      "kind": "boss",
+      "label": "獻名",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r98",
+      "from": "wiltord",
+      "to": "georgine",
+      "kind": "boss",
+      "label": "獻名",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r99",
+      "from": "dahldolf",
+      "to": "veronica",
+      "kind": "boss",
+      "label": "獻名",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r100",
+      "from": "trude",
+      "to": "veronica",
+      "kind": "boss",
+      "label": "獻名",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r101",
+      "from": "jeremias",
+      "to": "sylvester",
+      "kind": "boss",
+      "label": "獻名",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r102",
+      "from": "barthold",
+      "to": "wilfried",
+      "kind": "boss",
+      "label": "獻名",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r103",
+      "from": "cassandra",
+      "to": "charlotte",
+      "kind": "boss",
+      "label": "獻名",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r104",
+      "from": "norbert",
+      "to": "sylvester",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r105",
+      "from": "oswald",
+      "to": "wilfried",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r106",
+      "from": "ignaz",
+      "to": "wilfried",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r107",
+      "from": "isidor",
+      "to": "wilfried",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r108",
+      "from": "alexis",
+      "to": "wilfried",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r109",
+      "from": "gregor",
+      "to": "wilfried",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r110",
+      "from": "vanessa",
+      "to": "charlotte",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r111",
+      "from": "ernesta",
+      "to": "charlotte",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r112",
+      "from": "marianne",
+      "to": "charlotte",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r113",
+      "from": "natalie",
+      "to": "charlotte",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r114",
+      "from": "marwin",
+      "to": "charlotte",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r115",
+      "from": "drogget",
+      "to": "melchior",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r116",
+      "from": "lasfam",
+      "to": "ferdinand",
+      "kind": "boss",
+      "label": "獻名",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r117",
+      "from": "oswald",
+      "to": "veronica",
+      "kind": "duty",
+      "label": "曾獻名",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r118",
+      "from": "strahl",
+      "to": "rose3",
+      "kind": "boss",
+      "label": "護衛騎士",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r119",
+      "from": "fiagile",
+      "to": "leti3",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r120",
+      "from": "giesel",
+      "to": "ahbro",
+      "kind": "kin",
+      "label": "兄弟",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r121",
+      "from": "selte",
+      "to": "georgine",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r122",
+      "from": "martina",
+      "to": "detlinde",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r123",
+      "from": "fatie",
+      "to": "detlinde",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r124",
+      "from": "sergius",
+      "to": "ferdinand",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r125",
+      "from": "raimund",
+      "to": "ferdinand",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r126",
+      "from": "roswitha",
+      "to": "letizia",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r127",
+      "from": "selte",
+      "to": "gerlach",
+      "kind": "kin",
+      "label": "兄妹",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r128",
+      "from": "bindewald",
+      "to": "bezewanst",
+      "kind": "swap",
+      "label": "共謀",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r129",
+      "from": "bindewald",
+      "to": "mynet",
+      "kind": "hate",
+      "label": "企圖綁架",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r130",
+      "from": "detlinde",
+      "to": "rose2",
+      "kind": "hate",
+      "label": "敵視",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r131",
+      "from": "redmond",
+      "to": "du1",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r132",
+      "from": "heisshitze",
+      "to": "du1",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r133",
+      "from": "cordula",
+      "to": "hannelore",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r134",
+      "from": "rauftark",
+      "to": "lestilaut",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r135",
+      "from": "hannelore",
+      "to": "rose2",
+      "kind": "bond",
+      "label": "書友",
+      "arrow": "both",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r136",
+      "from": "hannelore",
+      "to": "wilfried",
+      "kind": "love",
+      "label": "心儀",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r137",
+      "from": "lestilaut",
+      "to": "rose2",
+      "kind": "love",
+      "label": "提出搶婚迪塔",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r138",
+      "from": "heisshitze",
+      "to": "ferdinand",
+      "kind": "bond",
+      "label": "迪塔宿敵",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r139",
+      "from": "magdalena",
+      "to": "ferdinand",
+      "kind": "other",
+      "label": "曾被安排訂婚",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r140",
+      "from": "eglr",
+      "to": "rose3",
+      "kind": "duty",
+      "label": "獻名",
+      "arrow": "to",
+      "secret": true,
+      "bend": null
+    },
+    {
+      "id": "r141",
+      "from": "hilde",
+      "to": "rose2",
+      "kind": "love",
+      "label": "好感",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r142",
+      "from": "oswin",
+      "to": "anasta",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r143",
+      "from": "arthur",
+      "to": "hilde",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r144",
+      "from": "giafredi",
+      "to": "leonzio",
+      "kind": "kin",
+      "label": "祖孫",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r145",
+      "from": "leonzio",
+      "to": "detlinde",
+      "kind": "swap",
+      "label": "勾結",
+      "arrow": "both",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r146",
+      "from": "loyalty",
+      "to": "raoblut",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r147",
+      "from": "dimila",
+      "to": "hortensia",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r148",
+      "from": "raoblut",
+      "to": "trauerqual",
+      "kind": "boss",
+      "label": "護衛騎士",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r149",
+      "from": "raoblut",
+      "to": "gervasio",
+      "kind": "duty",
+      "label": "真正效忠",
+      "arrow": "to",
+      "secret": true,
+      "bend": null
+    },
+    {
+      "id": "r150",
+      "from": "raoblut",
+      "to": "immanuel",
+      "kind": "swap",
+      "label": "合謀",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r151",
+      "from": "immanuel",
+      "to": "reliq",
+      "kind": "hate",
+      "label": "謀害",
+      "arrow": "to",
+      "secret": true,
+      "bend": null
+    },
+    {
+      "id": "r152",
+      "from": "raoblut",
+      "to": "ferdinand",
+      "kind": "hate",
+      "label": "揭發身世",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r153",
+      "from": "curtiss",
+      "to": "immanuel",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r154",
+      "from": "cathrin",
+      "to": "solange",
+      "kind": "boss",
+      "label": "",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r155",
+      "from": "hirschur",
+      "to": "ferdinand",
+      "kind": "bond",
+      "label": "師徒",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r156",
+      "from": "hirschur",
+      "to": "norbert",
+      "kind": "kin",
+      "label": "叔姪",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r157",
+      "from": "hirschur",
+      "to": "raimund",
+      "kind": "bond",
+      "label": "師徒",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r158",
+      "from": "fraularm",
+      "to": "rose2",
+      "kind": "hate",
+      "label": "敵視",
+      "arrow": "to",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r159",
+      "from": "schwartz",
+      "to": "rose2",
+      "kind": "boss",
+      "label": "主人",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r160",
+      "from": "solange",
+      "to": "rose2",
+      "kind": "bond",
+      "label": "圖書館之友",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    },
+    {
+      "id": "r161",
+      "from": "hortensia",
+      "to": "solange",
+      "kind": "bond",
+      "label": "同僚",
+      "arrow": "none",
+      "secret": false,
+      "bend": null
+    }
+  ]
+}
