@@ -159,3 +159,10 @@ test('自動排版：大量人物仍在合理時間內完成', () => {
   assert.equal(autoLayout(M.buildView(d)).size, 240);
   assert.ok(Date.now() - t < 4000, `${Date.now() - t}ms`);
 });
+
+test('Mine：依網址判斷 repo，只列出 JSON 檔', async () => {
+  const { repoOf, jsonFiles } = await import('../js/mine.js');
+  assert.deepEqual(repoOf({ hostname: 'amy.github.io', pathname: '/my-map/' }), { owner: 'amy', repo: 'my-map' });
+  assert.equal(repoOf({ hostname: 'localhost', pathname: '/' }).owner, 'k1vink1vin');
+  assert.deepEqual(jsonFiles([{ type: 'file', name: 'd' }, { type: 'file', name: '圖.png' }, { type: 'dir', name: 'a.json' }, { type: 'file', name: '柯南.json' }]), [{ file: '柯南.json', name: '柯南' }]);
+});

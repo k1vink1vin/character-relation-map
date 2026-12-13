@@ -2,6 +2,7 @@ import * as M from './model.js';
 import { autoLayout } from './layout.js';
 import { drawGraph, drawLegend, bounds, exportSVG, COLORS, s } from './render.js';
 import { SAMPLES } from './samples.js';
+import { listMine, readMine } from './mine.js';
 
 const $ = (id) => document.getElementById(id);
 const svg = $('svg'), panel = $('panel'), dlg = $('dlg');
@@ -426,9 +427,20 @@ function fileDialog() {
   const status = h('p', { className: 'status', role: 'status' });
   const act = (t, fn, stay) => h('button', { onclick: async () => { try { await fn(); if (!stay) dlg.close(); } catch (e) { status.textContent = '沒有成功：' + e.message; } } }, t);
   const link = h('input', { readonly: true, hidden: true, 'aria-label': '分享連結' });
+  // GitHub 上 Mine 資料夾的圖；每次打開對話框都重新讀清單
+  const mine = h('div', {}, h('p', { className: 'dim' }, '讀取中…'));
+  listMine().then((list) => fill(mine, list.length
+    ? list.map((f) => h('button', { className: 'choice', onclick: async (e) => {
+      const b = e.currentTarget; b.disabled = true; fill(failed);
+      try { const next = M.normalize(await readMine(f.file)); if (b.isConnected && dlg.open) { load(next); dlg.close(); } } catch (err) { fill(failed, '無法開啟：' + err.message); }
+      b.disabled = false;
+    } }, f.name))
+    : h('p', { className: 'dim' }, '資料夾裡還沒有 JSON 檔。')), (err) => fill(mine, h('p', { className: 'dim' }, '讀不到清單：' + err.message)));
+  const failed = h('p', { className: 'status', role: 'alert' });
   fill(dlg, h('h2', {}, '檔案'),
     h('div', { className: 'wrap' }, act('新的空白圖', () => load(M.emptyDoc())), act('開啟 JSON…', () => $('file').click()), act('下載 JSON', () => download(new Blob([JSON.stringify(doc, null, 2)], { type: 'application/json' }), '.json'))),
-    h('p', { className: 'dim' }, '開新圖或範例會取代目前的內容，可用「復原」找回。'),
+    h('p', { className: 'dim' }, '開啟其他圖會取代目前的內容，可用「復原」找回。'),
+    h('h3', {}, '我的圖（GitHub 的 Mine 資料夾）'), mine, failed,
     h('h3', {}, '輸出圖片'), h('div', { className: 'wrap' }, act('PNG', savePNG), act('SVG', () => download(new Blob([svgText().xml], { type: 'image/svg+xml' }), '.svg'))),
     h('p', { className: 'dim' }, '會照目前的檢視輸出，包括是否合併身分、是否顯示劇透。'),
     h('h3', {}, '分享'), h('div', { className: 'wrap' }, act('產生分享連結', async () => { link.value = await shareURL(); link.hidden = false; link.select(); try { await navigator.clipboard.writeText(link.value); status.textContent = '已複製連結。'; } catch { status.textContent = '請手動複製上方連結。'; } }, true)), link,
