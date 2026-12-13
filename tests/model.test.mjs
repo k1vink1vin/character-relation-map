@@ -107,9 +107,36 @@ test('自動排版品質：梅茵三家緊湊、金線不拉長、長幼順序�
   for (const l of [['eck', 'lam', 'cor'], ['wil', 'cha', 'mel'], ['tuuli', 'myne', 'kamil']]) assert.ok(l.every((i, k) => !k || X(l[k - 1]) < X(i)), l.join('<'));
 });
 
-test('自動排版：黑衣組織待在同一排', () => {
-  const pos = autoLayout(M.buildView(sample('conan')));
-  assert.equal(new Set(['gin', 'sherry', 'rye', 'bourbon'].map((i) => pos.get(i).y)).size, 1);
+test('自動排版：黑衣組織聚成一塊', () => {
+  const v = M.buildView(sample('conan'));
+  for (const [id, p] of autoLayout(v)) Object.assign(v.nodes.get(id), p);
+  assert.equal(regions(v).filter((r) => r.f.id === 'org').length, 1);
+});
+
+test('上下屬：舊檔自動升級，並逐層往下畫成組織圖', () => {
+  const d = M.emptyDoc(), n = ['部長', '課長', '甲', '乙', '友'].map((name) => M.addIdentity(d, { name }).id);
+  for (const [a, b] of [[1, 0], [2, 1], [3, 1]]) M.addRelation(d, n[a], n[b], { kind: 'duty', arrow: 'to', label: '上司' });
+  M.addRelation(d, n[4], n[0], { kind: 'duty', arrow: 'to', label: '師徒' });
+  const e = M.normalize(JSON.parse(JSON.stringify(d)));
+  assert.deepEqual(e.relations.map((r) => r.kind), ['boss', 'boss', 'boss', 'duty']);
+  const v = M.buildView(e);
+  for (const [id, p] of autoLayout(v)) Object.assign(v.nodes.get(id), p);
+  const y = n.map((i) => v.nodes.get(i).y);
+  assert.ok(y[0] < y[1] && y[1] < y[2] && y[2] === y[3], y.join());
+  assert.equal(unionGeometry(v).filter((g) => g.boss).flatMap((g) => g.kids).length, 3);
+});
+
+test('上下屬互為上司（循環）不會讓排版卡死', () => {
+  const d = M.emptyDoc(), [a, b] = 'ab'.split('').map((name) => M.addIdentity(d, { name }).id);
+  M.addRelation(d, a, b, { kind: 'boss' }); M.addRelation(d, b, a, { kind: 'boss' });
+  assert.equal(autoLayout(M.buildView(d)).size, 2);
+});
+
+test('重複的伴侶關係會合併，子女不遺失', () => {
+  const d = M.emptyDoc(), [a, b, c] = 'abc'.split('').map((name) => M.addIdentity(d, { name }).id);
+  for (const children of [[], [{ id: c, kind: 'blood', secret: false }]]) d.unions.push({ id: M.uid('u'), kind: 'marriage', label: '', secret: false, partners: [a, b], children });
+  M.tidy(d);
+  assert.deepEqual(d.unions.map((u) => u.children.length), [1]);
 });
 
 test('自動排版：大量人物仍在合理時間內完成', () => {

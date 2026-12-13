@@ -19,6 +19,7 @@ export const CHILD_KINDS = {
   step: '繼子女', illegit: '私生',
 };
 export const REL_KINDS = {
+  boss: '上下屬（終點是上司）',
   kin: '親族', bond: '友好／同伴', love: '愛慕', hate: '敵對／憎恨',
   duty: '主從／職務', swap: '掉包／交換', other: '其他',
 };
@@ -80,14 +81,23 @@ export function normalize(raw) {
     id: str(r.id, 60), from: r.from, to: r.to, kind: pick(REL_KINDS, r.kind, 'other'), label: str(r.label),
     arrow: pick({ none: 1, to: 1, both: 1 }, r.arrow, 'none'), secret: !!r.secret, bend: bend(r.bend),
   })));
+  // 舊檔用「主從＋上司標籤＋箭頭」表示的，升級成有階層的上下屬
+  for (const r of doc.relations) if (r.kind === 'duty' && r.arrow === 'to' && /^(上司|主管|長官)$/.test(r.label.trim())) Object.assign(r, { kind: 'boss', label: '' });
   return tidy(doc);
 }
 
-// 維持不變量：每人恰有一個主要身分；沒有意義的伴侶關係會移除
+// 維持不變量：每人恰有一個主要身分；沒有意義或重複的伴侶關係會移除
 export function tidy(doc) {
   for (const list of persons(doc).values()) {
     const p = list.find((n) => n.primary) || list[0];
     list.forEach((n) => { n.primary = n === p; });
+  }
+  const pairs = new Map();
+  for (const u of doc.unions) {
+    const k = [u.kind, u.label, u.secret, ...[...u.partners].sort()].join('|'), o = pairs.get(k);
+    if (!o) { pairs.set(k, u); continue; }
+    o.children.push(...u.children.filter((c) => !o.children.some((q) => q.id === c.id)));
+    u.partners = [];
   }
   doc.unions = doc.unions.filter((u) => u.partners.length && u.partners.length + u.children.length > 1);
   return doc;
@@ -224,7 +234,7 @@ export function buildView(doc, { merged = false, spoilers = true } = {}) {
       nodes.set(n.id, node);
       all.forEach((m) => at.set(m.id, n.id));
       if (!merged && known && n !== main) {
-        links.push({ id: n.id, from: main.id, to: n.id, label: n.linkLabel || IDENTITY_KINDS[n.kind], bend: n.linkBend, secret: n.secret });
+        links.push({ id: n.id, from: main.id, to: n.id, label: n.linkLabel || IDENTITY_KINDS[n.kind === 'main' ? main.kind : n.kind], bend: n.linkBend, secret: n.secret });
       }
     }
   }
@@ -240,5 +250,12 @@ export function buildView(doc, { merged = false, spoilers = true } = {}) {
   const relations = doc.relations.filter(show)
     .map((r) => ({ id: r.id, r, from: at.get(r.from), to: at.get(r.to), bend: merged ? null : r.bend }))
     .filter((r) => r.from !== r.to);
-  return { nodes, at, unions, relations, links, families: doc.families, merged };
+  // 上下屬：依上司分組，畫成組織圖（from = 下屬、to = 上司）
+  const orgs = new Map();
+  for (const e of relations) if (e.r.kind === 'boss') {
+    if (!orgs.has(e.to)) orgs.set(e.to, { id: 'boss:' + e.to, partners: [e.to], children: [] });
+    const o = orgs.get(e.to);
+    if (!o.children.some((c) => c.node === e.from)) o.children.push({ node: e.from, kind: 'boss', rel: e.id });
+  }
+  return { nodes, at, unions, relations, orgs: [...orgs.values()], links, families: doc.families, merged };
 }

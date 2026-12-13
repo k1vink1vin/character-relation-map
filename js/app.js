@@ -20,7 +20,7 @@ function h(tag, attrs = {}, ...kids) {
 function fill(el, ...kids) { el.replaceChildren(...kids.flat(4).filter((x) => x != null && x !== false)); return el; }
 
 // ---- 狀態 ----
-let doc = M.emptyDoc(), sel = {}, merged = false, spoilers = true, tab = 'people';
+let doc = M.emptyDoc(), sel = {}, merged = false, spoilers = true, sparse = false, tab = 'people';
 let cam = { x: 0, y: 0, k: 1 }, linking = null, view;
 let undo = [], redo = [], lastKey = '', lastTime = 0, saveFailed = false;
 
@@ -59,7 +59,7 @@ function draw() {
   document.documentElement.dataset.theme = doc.theme;
   const c = COLORS[doc.theme];
   svg.style.background = c.bg;
-  const g = drawGraph(view, doc.theme, sel);
+  const g = drawGraph(view, doc.theme, sel, sparse);
   g.id = 'world';
   svg.replaceChildren(g);
   if (!doc.identities.length) svg.append(s('text', { x: '50%', y: '46%', 'text-anchor': 'middle', fill: c.text, 'font-size': 17 }, '雙擊空白處新增第一位人物'), s('text', { x: '50%', y: '46%', dy: 28, 'text-anchor': 'middle', fill: c.text, 'font-size': 14, opacity: 0.8 }, '或從「檔案」開啟範例'));
@@ -76,7 +76,7 @@ function draw() {
   $('b-undo').disabled = !undo.length; $('b-redo').disabled = !redo.length;
   $('b-split').classList.toggle('on', !merged); $('b-merge').classList.toggle('on', merged);
   $('b-split').setAttribute('aria-pressed', !merged); $('b-merge').setAttribute('aria-pressed', merged);
-  $('c-spoil').checked = spoilers;
+  $('c-spoil').checked = spoilers; $('c-sparse').checked = sparse;
 }
 const moveCam = () => $('world')?.setAttribute('transform', `translate(${cam.x} ${cam.y}) scale(${cam.k})`);
 function fit() {
@@ -220,6 +220,7 @@ function quickAdd(id, what) {
       M.addChild(doc, id, m.id, 'blood', us.length === 1 ? us[0].id : null);
     }
     if (what === 'parent') { m = create(at.x, at.y - 195, { name: '父母', families: main(n) }); M.addChild(doc, m.id, id); }
+    if (what === 'staff') { m = create(at.x, at.y + 195, { name: '下屬', families: main(n).map((f) => ({ ...f, kind: 'member' })) }); M.addRelation(doc, m.id, id, { kind: 'boss', arrow: 'to' }); }
     if (what === 'identity') {
       m = create(at.x + 40, at.y + 195, { name: n.name, personId: n.personId, primary: false, kind: 'alias' });
       merged = false;
@@ -248,16 +249,19 @@ function connectDialog(a, b) {
       opt('union', '伴侶', '結婚、聯姻、婚約、戀人'),
       opt('child', `${who(A)} 是 ${who(B)} 的父母`, '親生、過繼、收養'),
       opt('child2', `${who(B)} 是 ${who(A)} 的父母`, '親生、過繼、收養'),
+      opt('boss', `${who(A)} 是 ${who(B)} 的上司`, '組織、公司、警隊的階層，會畫成組織圖'),
+      opt('boss2', `${who(B)} 是 ${who(A)} 的上司`, '組織、公司、警隊的階層，會畫成組織圖'),
       opt('same', '其實是同一個人', '化名、變裝、臥底、過繼或婚後的新身分'),
-      opt('rel', '其他關係', '朋友、敵人、主從、兄弟…自己寫標籤'),
+      opt('rel', '其他關係', '朋友、敵人、師徒、兄弟…自己寫標籤'),
       mode === 'union' && field('種類', choose(M.UNION_KINDS, st.uKind, set('uKind'))),
       mode.startsWith('child') && [
         field('親子種類', choose(M.CHILD_KINDS, st.cKind, set('cKind'))),
         us.length > 0 && field('算在哪一段關係下', choose({ ...Object.fromEntries(us.map((u) => [u.id, unionName(u)])), '': `只連 ${parent.name} 一人` }, st.union, set('union'))), secret],
       mode === 'same' && [field(`${who(B)} 是什麼身分`, choose(M.IDENTITY_KINDS, st.idKind, set('idKind'))), field('線上的說明（可留空）', h('input', { value: st.label, oninput: set('label'), placeholder: '例如：藥物變小、過繼給叔父' })), secret],
+      mode.startsWith('boss') && [field('說明（可留空）', h('input', { value: st.label, oninput: set('label'), placeholder: '例如：代理、前上司' })), secret],
       mode === 'rel' && [
         field('標籤', h('input', { value: st.label, oninput: set('label'), placeholder: '例如：師徒、宿敵、兄弟' })),
-        h('div', { className: 'row' }, choose(M.REL_KINDS, st.rKind, set('rKind')), choose({ none: '無箭頭', to: `指向 ${B.name}`, both: '雙向' }, st.arrow, set('arrow'))), secret],
+        h('div', { className: 'row' }, choose(Object.fromEntries(Object.entries(M.REL_KINDS).filter(([k]) => k !== 'boss')), st.rKind, set('rKind')), choose({ none: '無箭頭', to: `指向 ${B.name}`, both: '雙向' }, st.arrow, set('arrow'))), secret],
       h('div', { className: 'end' }, h('button', { onclick: () => dlg.close() }, '取消'), h('button', { className: 'strong', onclick: apply }, '建立')));
   };
   const apply = () => {
@@ -271,6 +275,10 @@ function connectDialog(a, b) {
         M.linkSamePerson(doc, a, b);
         if (!B.primary) Object.assign(B, { kind: st.idKind, linkLabel: st.label, secret: st.secret });
         sel = { type: 'node', id: b };
+      }
+      if (mode.startsWith('boss')) {
+        const [from, to] = mode === 'boss' ? [b, a] : [a, b], r = doc.relations.find((x) => x.kind === 'boss' && x.from === from && x.to === to) || M.addRelation(doc, from, to);
+        Object.assign(r, { kind: 'boss', arrow: 'to', label: st.label, secret: st.secret }); sel = { type: 'relation', id: r.id };
       }
       if (mode === 'rel') { const r = M.addRelation(doc, a, b, { label: st.label, kind: st.rKind, arrow: st.arrow, secret: st.secret }); sel = { type: 'relation', id: r.id }; }
     });
@@ -313,7 +321,7 @@ function overview() {
     [...M.persons(doc).values()].flatMap((l) => [...l].sort((a, b) => b.primary - a.primary).map((n) => item(famColor(n), (n.primary ? '' : '└ ') + n.name, n.role, go('node', n.id))))];
   if (tab === 'rel') return [tabs, !doc.unions.length && !doc.relations.length && h('p', { className: 'dim' }, '還沒有任何關係。'),
     doc.unions.map((u) => item(M.birthFamily(doc, u.partners[0])?.color, unionName(u), u.children.length ? `${u.children.length} 名子女` : M.UNION_KINDS[u.kind], go('union', u.id))),
-    doc.relations.map((r) => item(null, `${nameOf(r.from)} – ${nameOf(r.to)}`, r.label, go('relation', r.id)))];
+    doc.relations.map((r) => item(null, `${nameOf(r.from)} – ${nameOf(r.to)}`, r.label || (r.kind === 'boss' ? '上司' : ''), go('relation', r.id)))];
   const al = M.alliances(doc);
   return [tabs, doc.families.map((f) => item(f.color, f.name, `${doc.identities.filter((n) => n.families.some((m) => m.id === f.id)).length} 人`, go('family', f.id))),
     h('p', {}, h('button', { onclick: addFamily }, '＋ 新增家族／陣營')),
@@ -330,7 +338,7 @@ function nodePanel(n) {
   const rs = doc.relations.filter((r) => r.from === n.id || r.to === n.id);
   const q = (t, w) => h('button', { onclick: () => quickAdd(n.id, w) }, t);
   return [back(), text(n, 'name', '名字'), text(n, 'role', '身分／稱號', { ph: '例如：領主養女' }), text(n, 'reading', '讀音或原文'),
-    h('div', { className: 'wrap' }, q('＋ 伴侶', 'spouse'), q('＋ 子女', 'child'), q('＋ 父母', 'parent'), h('button', { onclick: () => startLink(n.id) }, '連線到…')),
+    h('div', { className: 'wrap' }, q('＋ 伴侶', 'spouse'), q('＋ 子女', 'child'), q('＋ 父母', 'parent'), q('＋ 下屬', 'staff'), h('button', { onclick: () => startLink(n.id) }, '連線到…')),
 
     h('h3', {}, '多重身分'),
     multi ? all.map((m) => item(famColor(m), m.name, (m.primary ? '主要・' : '') + (m.role || M.IDENTITY_KINDS[m.kind]), go('node', m.id)))
@@ -347,7 +355,7 @@ function nodePanel(n) {
 
     (us.length > 0 || rs.length > 0) && h('h3', {}, '關係'),
     us.map((u) => item(null, unionName(u), u.partners.includes(n.id) ? M.UNION_KINDS[u.kind] : '父母・' + M.CHILD_KINDS[u.children.find((c) => c.id === n.id).kind], go('union', u.id))),
-    rs.map((r) => item(null, r.label || M.REL_KINDS[r.kind], nameOf(r.from === n.id ? r.to : r.from), go('relation', r.id))),
+    rs.map((r) => item(null, r.kind === 'boss' ? (r.from === n.id ? '上司' : '下屬') + (r.label ? `（${r.label}）` : '') : r.label || M.REL_KINDS[r.kind], nameOf(r.from === n.id ? r.to : r.from), go('relation', r.id))),
 
     h('h3', {}, '其他'), check(n, 'dead', '已故'), text(n, 'note', '備註（不會顯示在圖上）', { area: true }),
     del(multi ? '刪除這個身分' : '刪除人物', () => M.removeIdentity(doc, n.id))];
@@ -369,9 +377,9 @@ function unionPanel(u) {
     check(u, 'secret', '整段關係是劇透'), del('刪除這段關係', () => { doc.unions = doc.unions.filter((x) => x !== u); })];
 }
 function relPanel(r) {
-  return [back(), h('h2', {}, '關係線'), item(famColor(M.byId(doc, r.from)), nameOf(r.from), '起點', go('node', r.from)), item(famColor(M.byId(doc, r.to)), nameOf(r.to), '終點', go('node', r.to)),
+  return [back(), h('h2', {}, '關係線'), item(famColor(M.byId(doc, r.from)), nameOf(r.from), r.kind === 'boss' ? '下屬' : '起點', go('node', r.from)), item(famColor(M.byId(doc, r.to)), nameOf(r.to), r.kind === 'boss' ? '上司' : '終點', go('node', r.to)),
     text(r, 'label', '標籤'), field('種類（影響顏色）', choose(M.REL_KINDS, r.kind, (e) => edit(() => { r.kind = e.target.value; }))),
-    field('箭頭', choose({ none: '無', to: '指向終點', both: '雙向' }, r.arrow, (e) => edit(() => { r.arrow = e.target.value; }))),
+    r.kind !== 'boss' && field('箭頭', choose({ none: '無', to: '指向終點', both: '雙向' }, r.arrow, (e) => edit(() => { r.arrow = e.target.value; }))),
     h('div', { className: 'wrap' }, h('button', { onclick: () => edit(() => { [r.from, r.to] = [r.to, r.from]; }) }, '對調方向'), r.bend && h('button', { onclick: () => edit(() => { r.bend = null; }) }, '重設線條弧度')),
     h('p', { className: 'dim' }, '在畫布上拖曳標籤可以調整線的弧度。'), check(r, 'secret', '這是劇透'), del('刪除這條線', () => { doc.relations = doc.relations.filter((x) => x !== r); })];
 }
@@ -390,7 +398,7 @@ function download(blob, ext) {
   const a = h('a', { href: URL.createObjectURL(blob), download: (doc.title.replace(/[\\/:*?"<>|]/g, '_') || '關係圖') + ext });
   a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 10000);
 }
-const svgText = () => { const o = exportSVG(view, doc); return { ...o, xml: new XMLSerializer().serializeToString(o.svg) }; };
+const svgText = () => { const o = exportSVG(view, doc, sparse); return { ...o, xml: new XMLSerializer().serializeToString(o.svg) }; };
 async function savePNG() {
   const { xml, W, H } = svgText(), img = new Image(), url = URL.createObjectURL(new Blob([xml], { type: 'image/svg+xml' }));
   try {
@@ -460,6 +468,7 @@ const setMerged = (v) => { merged = v; draw(); drawPanel(); };
 $('b-split').onclick = () => setMerged(false);
 $('b-merge').onclick = () => setMerged(true);
 $('c-spoil').onchange = (e) => { spoilers = e.target.checked; draw(); };
+$('c-sparse').onchange = (e) => { sparse = e.target.checked; draw(); };
 $('b-file').onclick = fileDialog;
 $('b-help').onclick = helpDialog;
 const zoomBtn = (f) => () => { const r = svg.getBoundingClientRect(); zoomAt(f, r.width / 2, r.height / 2); };
