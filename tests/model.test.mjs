@@ -166,3 +166,21 @@ test('Mine：依網址判斷 repo，只列出 JSON 檔', async () => {
   assert.equal(repoOf({ hostname: 'localhost', pathname: '/' }).owner, 'k1vink1vin');
   assert.deepEqual(jsonFiles([{ type: 'file', name: 'd' }, { type: 'file', name: '圖.png' }, { type: 'dir', name: 'a.json' }, { type: 'file', name: '柯南.json' }]), [{ file: '柯南.json', name: '柯南' }]);
 });
+
+test('自動排版：一人與多家聯姻時，各家仍各自是一整塊', () => {
+  const d = M.emptyDoc(), N = (name, f, kind = 'birth') => M.addIdentity(d, { name, families: f ? [{ id: f, kind }] : [] }).id;
+  const fams = ['皇', '甲', '乙', '丙', '丁', '戊', '己'];
+  for (const id of fams) d.families.push({ id, name: id, color: '#336699', box: true });
+  const king = N('皇帝', '皇');
+  M.addChild(d, N('先帝', '皇'), king);
+  for (const f of fams.slice(1)) {
+    const [pa, ma, girl, boy, kid, maid] = [N(f + '父', f), N(f + '母', f, 'married'), N(f + '女', f), N(f + '子', f), N(f + '皇子', '皇'), N(f + '侍女')];
+    const u = M.addUnion(d, [pa, ma]); M.addChild(d, pa, girl, 'blood', u.id); M.addChild(d, pa, boy, 'blood', u.id);
+    const w = M.addUnion(d, [king, girl], 'concubine'); M.addChild(d, king, kid, 'blood', w.id);
+    M.addRelation(d, maid, girl, { kind: 'duty' });
+  }
+  const v = M.buildView(d);
+  for (const [id, p] of autoLayout(v)) Object.assign(v.nodes.get(id), p);
+  assert.deepEqual(collisions(v), []);
+  for (const f of fams) assert.equal(new Set(regions(v).filter((r) => r.f.id === f).map((r) => r.group)).size, 1, f);
+});

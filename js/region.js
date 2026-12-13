@@ -1,4 +1,5 @@
 // 陣營底色的形狀：一個陣營盡量是「一整塊」多邊形，遇到外人就缺一角繞過去，不拆開。
+export const REACH = 320; // 血緣家族的兩塊相隔多遠以內要連起來（組織一律連）
 export const box = (n, p = 0) => ({ l: n.x - n.w / 2 - p, r: n.x + n.w / 2 + p, t: n.y - n.h / 2 - p, b: n.y + n.h / 2 + p });
 export const hit = (a, b) => a.l < b.r && a.r > b.l && a.t < b.b && a.b > b.t;
 const merge = (a, b) => ({ l: Math.min(a.l, b.l), r: Math.max(a.r, b.r), t: Math.min(a.t, b.t), b: Math.max(a.b, b.b) });

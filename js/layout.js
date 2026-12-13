@@ -1,9 +1,10 @@
 // 自動排版，回傳 Map(nodeId -> {x,y})
 // 1. 有所屬（學校、警隊、組織…）的人先依所屬分區，同一所屬一定排成一整塊；
+//    許多家族靠聯姻連成一大串時（後宮、各國皇室），也改為一家一區，聯姻只拉線
 //    沒有所屬的父母、配偶自成小家，落單的就近放在最親的人那一區
 // 2. 區內：家庭與組織樹用世代分列，其餘排成方陣
 // 3. 把各區當拼圖拼起來，讓父母在子女上方、連線短、少穿過別人的卡片
-import { blobs, box, isOrg } from './region.js';
+import { blobs, box, isOrg, REACH } from './region.js';
 
 export function autoLayout(view) {
   const { zones, rest } = homes(view), parts = [];
@@ -19,17 +20,21 @@ export function autoLayout(view) {
     const grow = (q, t, b) => ({ l: q.l - 26, r: q.r + 26, t: q.t - t, b: q.b + b });
     const look = (pos) => {
       const at = (i) => ({ id: i, ...box({ ...view.nodes.get(i), ...pos.get(i) }) }), guests = [...pos.keys()].filter((i) => !z.main.has(i)).map(at);
-      const own = blobs([...z.main].map(at), guests);
-      return { pos, n: own.length, rects: [...own.flatMap((g) => g.rects).map((q) => grow(q, 26, 26)), ...guests.map((q) => grow(q, 40, 30))] };
+      const own = blobs([...z.main].map(at), guests, z.house ? REACH : undefined), s = spanOf(view, pos);
+      return { pos, n: own.length, area: s.w * s.h, rects: [...own.flatMap((g) => g.rects).map((q) => grow(q, 26, 26)), ...guests.map((q) => grow(q, 40, 30))] };
     };
-    const keep = parts.length;
-    let best = look(fit(z.ids));
-    // 借住的人把底色切開了 → 自己人先排好，借住的人放到外圍
-    if (best.n > 1) {
-      parts.length = keep;
-      const core = look(fit([...z.main])), guests = z.ids.filter((i) => !z.main.has(i));
-      best = look(packParts(view, [core, ...guests.map((i) => ({ pos: new Map([[i, { x: 0, y: 0 }]]) }))], { x: 30, t: 34, b: 30 }));
-    }
+    // 先排 ids，再把其他人（借住的）一個個放到外圍
+    const around = (ids) => {
+      const keep = parts.length, inner = new Set(ids), core = look(fit(ids));
+      const r = look(packParts(view, [core, ...z.ids.filter((i) => !inner.has(i)).map((i) => ({ pos: new Map([[i, { x: 0, y: 0 }]]) }))], { x: 30, t: 34, b: 30 }));
+      return { ...r, parts: parts.splice(keep) };
+    };
+    const tries = [around(z.ids)];
+    // 借住的人把底色切開了，或家族裡混了只靠關係線相連的人 → 試試把他們移到外圍，取塊數最少、最緊湊的
+    if (z.house && z.kin.length < z.ids.length) tries.push(around(z.kin));
+    if (tries.every((q) => q.n > 1)) tries.push(around([...z.main]));
+    const best = tries.reduce((m, q) => (q.n < m.n || (q.n === m.n && q.area < m.area) ? q : m));
+    parts.push(...best.parts);
     blocks.push(best);
   }
   // 沒有所屬的家庭：同家族的先拼在一起
@@ -61,6 +66,14 @@ function homes(view) {
   const orgs = new Set(view.families.filter((f) => isOrg(view, f)).map((f) => f.id)), home = new Map(), N = (i) => view.nodes.get(i);
   const ids = [...view.nodes.keys()];
   for (const i of ids) { const f = N(i).families[0]?.id; if (orgs.has(f)) home.set(i, f); }
+  const houses = new Set();
+  const kinOnly = { ...view, relations: [], links: [], orgs: [] };
+  for (const c of clusters(kinOnly)) {
+    const n = new Map();
+    for (const i of c.ids) { const f = N(i).families[0]?.id; if (f && !orgs.has(f)) n.set(f, (n.get(f) || 0) + 1); }
+    if (c.ids.length > 24 && [...n.values()].filter((k) => k > 2).length > 2) for (const f of n.keys()) houses.add(f);
+  }
+  for (const i of ids) { const f = N(i).families[0]?.id; if (houses.has(f)) home.set(i, f); }
   if (!home.size) return { zones: [], rest: ids };
   const main = new Set(home.keys());
   for (const e of view.links) if (!home.has(e.to) && !N(e.to).families.length && home.has(e.from)) home.set(e.to, home.get(e.from));
@@ -69,6 +82,12 @@ function homes(view) {
   v.relations = v.relations.filter((e) => e.r.kind === 'kin');
   const ties = [...view.links.map((e) => [e.from, e.to, 6]), ...view.unions.filter((u) => u.partners.length > 1).map((u) => [...u.partners, 5]),
     ...view.orgs.flatMap((o) => o.children.map((c) => [o.partners[0], c.node, 4])), ...view.unions.flatMap((u) => u.children.flatMap((c) => u.partners.map((p) => [p, c.node, 3]))), ...view.relations.map((e) => [e.from, e.to, 1])];
+  // 一家一區時，沒有自己家族的配偶、父母、子女住進對方家
+  if (houses.size) for (let k = 0; k < 4; k++) for (const i of left) {
+    if (home.has(i) || N(i).families.length) continue;
+    const best = ties.filter(([a, b, w]) => w > 2 && w !== 4 && (a === i || b === i)).map(([a, b, w]) => [a === i ? b : a, w]).filter(([o]) => houses.has(home.get(o))).sort((a, b) => b[1] - a[1])[0];
+    if (best) home.set(i, home.get(best[0]));
+  }
   const single = new Set(left.length ? clusters(v).filter((c) => c.ids.length === 1 && !N(c.ids[0]).families.length).map((c) => c.ids[0]) : []);
   for (let k = 0; k < 3; k++) for (const i of single) {
     if (home.has(i)) continue;
@@ -77,7 +96,8 @@ function homes(view) {
   }
   const zones = new Map();
   for (const [i, f] of home) zones.has(f) ? zones.get(f).push(i) : zones.set(f, [i]);
-  return { zones: [...zones.values()].map((z) => { const own = new Set(z); return { ids: ids.filter((i) => own.has(i)), main: new Set(z.filter((i) => main.has(i))) }; }), rest: ids.filter((i) => !home.has(i)) };
+  const wed = new Set([...view.unions.flatMap((u) => [...u.partners, ...u.children.map((c) => c.node)])]);
+  return { zones: [...zones].map(([f, z]) => { const own = new Set(z), mine = ids.filter((i) => own.has(i)); return { ids: mine, house: houses.has(f), kin: mine.filter((i) => main.has(i) || wed.has(i)), main: new Set(z.filter((i) => main.has(i))) }; }), rest: ids.filter((i) => !home.has(i)) };
 }
 
 const sharesFamily = (a, b) => a.families.some((f) => b.families.some((g) => g.id === f.id));
